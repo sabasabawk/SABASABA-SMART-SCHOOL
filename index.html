@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SABASABA Smart School</title>
+</head>
+<body style="font-family:sans-serif; text-align:center; padding:20px">
+  <h1>SABASABA Smart School</h1>
+  <p>Smart Revision: English</p>
+  <h3>She ___ to school every day.</h3>
+  <button onclick="answer('Try again.')">go</button>
+  <button onclick="answer('Correct!')">goes</button>
+  <p id="result"></p>
+  <script>
+    function answer(text) {
+      document.getElementById('result').textContent = text;
+    }
+  </script>
+</body>
+</html>
+
