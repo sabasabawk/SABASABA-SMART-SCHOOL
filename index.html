@@ -1,13 +1,33 @@
 <!DOCTYPE html>
+<html>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SABASABA Smart School</title>
-<body style="font-family:sans-serif; text-align:center; padding:20px">
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;text-align:center;color:#0B3D27}
+header{background:#0B5D3B;color:white;padding:40px 16px}
+.btn{display:inline-block;background:#FFC83D;color:#3A2A00;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px;max-width:600px;margin:auto}
+.card{background:white;border-radius:14px;padding:20px 8px;font-size:30px;text-decoration:none;color:#0B3D27;box-shadow:0 2px 8px #0002}
+.card b{display:block;font-size:15px;margin-top:8px}
+.card small{display:block;font-size:12px;color:#666}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:44px">🎓</div>
 <h1>SABASABA Smart School</h1>
 <p>Learning for Tanzanian schools</p>
-<h2><a href="quiz.html">Smart Revision</a></h2>
-<h2>Digital Notes (coming soon)</h2>
-<h2>Results Management (coming soon)</h2>
-<h2>Exam Generator (coming soon)</h2>
-<h2>Teacher Assistant (coming soon)</h2>
-<h2>School Management (coming soon)</h2>
+<a class="btn" href="quiz.html">Start revision</a>
+</header>
+<main>
+<a class="card" href="quiz.html">✏️<b>Smart Revision</b><small>Open now</small></a>
+<div class="card">📖<b>Digital Notes</b><small>Coming soon</small></div>
+<div class="card">📊<b>Results</b><small>Coming soon</small></div>
+<div class="card">📝<b>Exam Generator</b><small>Coming soon</small></div>
+<div class="card">👩🏾‍🏫<b>Teacher Assistant</b><small>Coming soon</small></div>
+<div class="card">🏫<b>School Management</b><small>Coming soon</small></div>
+</main>
+</body>
+</html>
