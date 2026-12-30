@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Notes</title>
+<body style="margin:0;font-family:sans-serif;background:#F3F8F4;color:#0B3D27">
+<div style="background:#0B5D3B;color:white;padding:20px;text-align:center">
+<h2 id="title"></h2><a href="index.html" style="color:#FFC83D">Home</a></div>
+<div id="page" style="padding:16px;max-width:600px;margin:auto"></div>
+<script>
+const notes = {};
+["One","Two","Three","Four","Five","Six"].forEach(n => notes["Form " + n] = {English: {}, History: {}});
+
+notes["Form One"].English["Greetings and introductions"] = `GREETINGS
+Good morning: before noon
+Good afternoon: noon to evening
+Good evening: when meeting in the evening
+Good night: when parting at night or going to bed
+
+INTRODUCTIONS
+My name is Amina. I am in Form One.
+This is my friend Juma.
+Nice to meet you.
+
+EXERCISE
+Introduce yourself in three sentences.`;
+
+function show() {
+  const path = decodeURIComponent(location.hash.slice(1)).split("/").filter(Boolean);
+  let item = notes;
+  path.forEach(p => item = item[p]);
+  const page = document.getElementById("page");
+  document.getElementById("title").textContent = path.join(" › ") || "Digital Notes";
+  page.innerHTML = "";
+  function add(tag, text) {
+    const e = document.createElement(tag);
+    e.textContent = text;
+    e.style = "display:block;width:100%;box-sizing:border-box;margin:10px 0;padding:16px;font-size:17px;background:white;color:#0B3D27;border:1px solid #cde;border-radius:12px;white-space:pre-line;text-align:left";
+    page.appendChild(e);
+    return e;
+  }
+  if (typeof item === "string") add("div", item);
+  else if (Object.keys(item).length === 0) add("div", "Coming soon");
+  else Object.keys(item).forEach(k => add("button", k).onclick = () => location.hash = [...path, k].join("/"));
+  if (path.length) add("button", "← Back").onclick = () => history.back();
+}
+window.onhashchange = show;
+show();
+</script>
