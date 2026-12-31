@@ -51,6 +51,8 @@ EXERCISE
 1. What does ICT stand for?
 2. Name two search engines.
 3. Give one difference between a browser and a search engine.`;
+notes["Form One"].English["1. Using ICT tools to search for information"] = "ch1.html";
+notes["Form One"].English["1. Using ICT tools to search for information"] = "ch1.html";
 function show() {
   const path = decodeURIComponent(location.hash.slice(1)).split("/").filter(Boolean);
   let item = notes;
@@ -65,7 +67,7 @@ function show() {
     page.appendChild(e);
     return e;
   }
-  if (typeof item === "string") add("div", item);
+  if (typeof item === "string" && item.endsWith(".html")) location.replace(item); else if (typeof item === "string" && item.endsWith(".html")) location.replace(item); else if (typeof item === "string") add("div", item);
   else if (Object.keys(item).length === 0) add("div", "Coming soon");
   else Object.keys(item).forEach(k => add("button", k).onclick = () => location.hash = [...path, k].join("/"));
   if (path.length) add("button", "← Back").onclick = () => history.back();
