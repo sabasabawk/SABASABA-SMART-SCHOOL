@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 2: Listening</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:40px">👂 🎧</div>
+<h1>Listening to Various Types of Information</h1>
+<p>Form One English • Chapter 2</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>📻 Start with a story</h2>
+<p>The head teacher announced, "The debate is on <b>Thursday</b> at <b>two</b> o'clock in the <b>library</b>." Juma was busy whispering to his friend. On <b>Tuesday</b> at <b>ten</b> he stood alone outside the <b>laboratory</b>, wondering where everyone was.</p>
+<p><b>Think:</b> Juma <i>heard</i> the announcement. Why did he miss the debate?</p></section>
+
+<section><h2>🎯 By the end you can</h2>
+<p>✅ listen for the main idea and details<br>✅ take short notes<br>✅ answer questions and join a dialogue<br>✅ pronounce tricky sounds<br>✅ tell what happened, in order<br>✅ write the words you hear</p></section>
+
+<section><h2>1. Hearing or listening?</h2>
+<table><tr><th>Hearing 👂</th><th>Listening 🧠</th></tr>
+<tr><td>Sound reaches your ears</td><td>You pay attention and understand</td></tr>
+<tr><td>Happens without effort</td><td>Needs effort</td></tr>
+<tr><td>A bus passing outside</td><td>Your teacher giving instructions</td></tr></table>
+<h3>What do we listen to?</h3>
+<p>📢 announcements • 📰 news • 📖 stories • 🗣️ speeches and lessons • 💬 conversations • 🧭 directions</p></section>
+
+<section><h2>2. How to listen well</h2>
+<table><tr><th>When</th><th>What to do</th></tr>
+<tr><td><b>Before</b></td><td>Sit still, get a pen, think about the topic</td></tr>
+<tr><td><b>While</b></td><td>Look at the speaker, catch key words, write short notes</td></tr>
+<tr><td><b>After</b></td><td>Check your notes, ask questions, tell someone the main idea</td></tr></table>
+<h3>Listen for the 5 Ws</h3>
+<p><b>Who? What? When? Where? Why?</b></p>
+<p class="tip">💡 Do not write every word. "Debate, Thu, 2 pm, library" is enough.</p></section>
+
+<section><h2>3. Listening practice 🎧</h2>
+<p>Press play, listen twice and take notes. <b>Do not open the text yet.</b></p>
+<button class="play" data-say="talk">▶️ Play the announcement</button>
+<button class="play" data-say="talk" data-rate="0.65">🐢 Play slowly</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+<p><small>No sound? Ask a friend or teacher to open the text and read it aloud to you.</small></p>
+<details><summary>Show the text (after answering)</summary><p id="talk">Good morning, students. This is an announcement from the environment club. On Friday, we will plant trees behind the library. We will start at three o'clock in the afternoon. Each student should bring a bottle of water. Form One students will carry the seedlings, and Form Two students will dig the holes. Please do not be late. Thank you.</p></details>
+<div id="listen"></div><h3 id="s1"></h3></section>
+
+<section><h2>4. Responding in a dialogue 💬</h2>
+<p>Read with a partner, then change roles.</p>
+<div class="mail"><p><b>Rehema:</b> Excuse me, did you catch what the teacher said about the test?</p>
+<p><b>Daudi:</b> Yes. It will be on Monday.</p>
+<p><b>Rehema:</b> Sorry, could you repeat that, please?</p>
+<p><b>Daudi:</b> Monday, during the first period.</p>
+<p><b>Rehema:</b> Do you mean we should revise chapter one?</p>
+<p><b>Daudi:</b> Exactly. Chapters one and two.</p>
+<p><b>Rehema:</b> Thank you for explaining.</p></div>
+<h3>Useful expressions</h3>
+<table><tr><th>You want to</th><th>Say</th></tr>
+<tr><td>hear it again</td><td>Could you repeat that, please?</td></tr>
+<tr><td>understand</td><td>What does that word mean?</td></tr>
+<tr><td>check</td><td>Do you mean...?</td></tr>
+<tr><td>agree</td><td>That is true. / I agree.</td></tr>
+<tr><td>disagree politely</td><td>I see your point, but...</td></tr></table>
+<h3>Question types</h3>
+<p><b>Yes/No:</b> "Are you coming?" → "Yes, I am."<br><b>Wh-:</b> "Where do you live?" → "I live in Arusha."</p></section>
+
+<section><h2>5. Say it clearly 🗣️</h2>
+<p>Tap to hear each pair, then repeat.</p>
+<button data-say="ship. sheep.">🔊 ship / sheep</button>
+<button data-say="live. leave.">🔊 live / leave</button>
+<button data-say="light. right.">🔊 light / right</button>
+<button data-say="think. sink.">🔊 think / sink</button>
+<h3>Tongue twisters 👅</h3>
+<p>Start slowly, then go faster.</p>
+<button data-say="She sells sea shells by the sea shore.">🔊 She sells sea shells by the sea shore.</button>
+<button data-say="Red lorry, yellow lorry, red lorry, yellow lorry.">🔊 Red lorry, yellow lorry.</button>
+<button data-say="Three thin thieves thought a thousand thoughts.">🔊 Three thin thieves thought a thousand thoughts.</button></section>
+
+<section><h2>6. Telling what happened 📝</h2>
+<p>To <b>narrate</b> is to tell events in order. Use the <b>past tense</b>.</p>
+<p class="tip"><b>First</b> → <b>Then</b> → <b>After that</b> → <b>Later</b> → <b>Finally</b></p>
+<div class="mail"><p>Last Saturday our class visited a fish market. <b>First</b>, we met at school at seven. <b>Then</b> we walked to the bus stop. <b>After that</b>, we talked to the fishermen and took notes. <b>Later</b>, it started to rain, so we ran under a roof. <b>Finally</b>, we returned home tired but happy.</p></div>
+<table><tr><th>Present</th><th>Past</th></tr>
+<tr><td>go</td><td>went</td></tr><tr><td>see</td><td>saw</td></tr><tr><td>meet</td><td>met</td></tr><tr><td>run</td><td>ran</td></tr><tr><td>take</td><td>took</td></tr></table></section>
+
+<section><h2>7. Dictation challenge ✏️</h2>
+<p>Tap play, type the word, then tap Check.</p><div id="dict"></div><h3 id="s2"></h3></section>
+
+<section><h2>8. New words 📚</h2>
+<p><b>announcement</b> (noun): information told to many people<br><b>attention</b> (noun): careful listening or watching<br><b>detail</b> (noun): a small piece of information<br><b>respond</b> (verb): answer or react<br><b>pronounce</b> (verb): say the sounds of a word<br><b>narrate</b> (verb): tell a story or events</p></section>
+
+<section><h2>9. Quiz time 🏆</h2><p>Tap an answer.</p><div id="quiz"></div><h3 id="score"></h3></section>
+
+<section><h2>10. Your turn ✍️</h2>
+<p>1. Listen to a news bulletin on radio or TV. Write <b>Who, What, When, Where, Why</b> for one story.<br>2. Tell a partner about something that happened to you this week. Use <b>first, then, finally</b>.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+quiz("listen","s1",[["Who made the announcement?",["The sports club","The environment club"],1],
+["When will the trees be planted?",["On Friday","On Monday"],0],
+["Where will they be planted?",["In front of the office","Behind the library"],1],
+["What should each student bring?",["A bottle of water","A hoe"],0],
+["Who will dig the holes?",["Form One","Form Two"],1]]);
+
+quiz("quiz","score",[["Listening is different from hearing because it needs",["attention","loud sound"],0],
+["You did not understand. You say",["Keep quiet.","Could you repeat that, please?"],1],
+["Which word shows the last event?",["Finally","First"],0],
+["The past tense of 'go' is",["goed","went"],1],
+["Good notes are",["short key words","every single word"],0]]);
+
+const words=["library","announce","Thursday","listen","question"];
+let right=0,checked=0;
+words.forEach((w,i)=>{
+ const d=document.createElement("div");
+ d.innerHTML='<p><b>Word '+(i+1)+'</b></p><button>🔊 Play</button><input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type the word"><button class="play">Check</button><p></p>';
+ const [play,check]=d.querySelectorAll("button"),inp=d.querySelector("input"),res=d.querySelectorAll("p")[1];
+ play.onclick=()=>say(w,0.7);
+ check.onclick=()=>{if(!inp.value.trim())return;
+  const ok=inp.value.trim().toLowerCase()===w.toLowerCase();
+  res.textContent=ok?"✅ Correct!":"❌ The word is: "+w;
+  if(ok)right++;checked++;check.disabled=inp.disabled=true;
+  if(checked===words.length)document.getElementById("s2").textContent="Spelling score: "+right+"/"+words.length};
+ document.getElementById("dict").appendChild(d)});
+</script>
+</body>
+</html>
