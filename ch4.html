@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 4: Vocabulary</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:40px">📚 💡</div>
+<h1>Growing Your Word Power</h1>
+<p>Form One English • Chapter 4</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>🛒 Start with a story</h2>
+<p>A visitor asked Zawadi, "Is the market <b>nearby</b>?" Zawadi did not know the word, so she only smiled. The visitor walked a long way in the wrong direction, yet the market was just behind her house!</p>
+<p><b>Think:</b> Which English word have you wished you knew?</p></section>
+
+<section><h2>🎯 By the end you can</h2>
+<p>✅ pick new words from talk and reading<br>✅ guess a meaning from the context<br>✅ keep a word strip<br>✅ talk about farming, sports and tourism<br>✅ take part in a debate<br>✅ learn words through games</p></section>
+
+<section><h2>1. What is vocabulary? 🔤</h2>
+<p><b>Vocabulary</b> is all the words a person knows and uses. The more words you have, the better you understand and express yourself.</p>
+<h3>Be a word detective 🔍</h3>
+<p>Before opening a dictionary, look at the words around the new word. These are the <b>context</b>.</p>
+<p class="tip">"The road was so <b>slippery</b> after the rain that two people fell."<br>Clues: rain, fell. So <b>slippery</b> means easy to slide on.</p>
+<h3>Your word strip</h3>
+<table><tr><th>Word</th><th>Type</th><th>Meaning</th><th>My sentence</th></tr><tr><td>harvest</td><td>verb</td><td>collect ripe crops</td><td>We harvest maize in June.</td></tr><tr><td>fan</td><td>noun</td><td>a strong supporter</td><td>He is a fan of our team.</td></tr></table>
+<p>Copy this strip and add five words every week.</p></section>
+
+<section><h2>2. Words from a conversation 🌱</h2>
+<p>Read with a partner.</p><div class="mail"><p><b>Upendo:</b> Grandfather, why are these plants so small?</p><p><b>Grandfather:</b> They are <b>seedlings</b>. I moved them from the <b>nursery</b> last week.</p><p><b>Upendo:</b> What is that dark heap?</p><p><b>Grandfather:</b> That is <b>manure</b>. It makes the soil <b>fertile</b>.</p><p><b>Upendo:</b> And why are you pulling out some plants?</p><p><b>Grandfather:</b> These are <b>weeds</b>. They steal water and food from my tomatoes.</p><p><b>Upendo:</b> When will you <b>harvest</b>?</p><p><b>Grandfather:</b> When the tomatoes are <b>ripe</b>. If there are no <b>pests</b>, we shall get a good <b>yield</b>.</p></div>
+<button data-say="talk">▶️ Listen to the conversation</button><button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+<p id="talk" hidden>Grandfather, why are these plants so small? They are seedlings. I moved them from the nursery last week. What is that dark heap? That is manure. It makes the soil fertile. And why are you pulling out some plants? These are weeds. They steal water and food from my tomatoes. When will you harvest? When the tomatoes are ripe. If there are no pests, we shall get a good yield.</p>
+<h3>🃏 Flashcards</h3><p>Guess the meaning, then tap the card.</p><button class="card" id="card"></button><button class="play" id="next">Next word ➜</button></section>
+
+<section><h2>3. Words from reading 📖</h2>
+<h3>A morning in Ngorongoro</h3>
+<p>Our class left Arusha before sunrise. A <b>ranger</b> welcomed us at the gate and told us to stay inside the vehicle. From the rim, the <b>crater</b> looked like a giant green bowl. Down below we saw zebras <b>grazing</b> and a lion resting in the grass. Many <b>tourists</b> had travelled from far countries to enjoy this <b>breathtaking</b> view. Our guide explained that we must <b>protect</b> the animals and their <b>habitat</b>, because <b>tourism</b> brings jobs and income to our country.</p>
+<div id="read"></div><h3 id="s1"></h3></section>
+
+<section><h2>4. Sports words ⚽</h2>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>pitch</td><td>the field for football</td></tr><tr><td>referee</td><td>the person who controls the game</td></tr><tr><td>captain</td><td>the leader of a team</td></tr><tr><td>spectator</td><td>a person who watches</td></tr><tr><td>foul</td><td>an action against the rules</td></tr><tr><td>penalty</td><td>a free shot given after a serious foul</td></tr><tr><td>draw</td><td>both teams have equal points</td></tr><tr><td>trophy</td><td>a prize for the winner</td></tr></table></section>
+
+<section><h2>5. Words with similar and opposite meanings ↔️</h2>
+<p><b>Synonyms</b> mean nearly the same. <b>Antonyms</b> are opposites.</p>
+<table><tr><th>Word</th><th>Synonym</th><th>Antonym</th></tr><tr><td>big</td><td>large</td><td>small</td></tr><tr><td>begin</td><td>start</td><td>finish</td></tr><tr><td>glad</td><td>happy</td><td>sad</td></tr><tr><td>quick</td><td>fast</td><td>slow</td></tr><tr><td>difficult</td><td>hard</td><td>easy</td></tr></table></section>
+
+<section><h2>6. Debate: use your words 🗣️</h2>
+<p>A <b>debate</b> is an organised argument between two sides about a <b>motion</b>. The <b>proposers</b> support it and the <b>opposers</b> are against it. A <b>chairperson</b> leads, a <b>secretary</b> records points and a <b>timekeeper</b> watches the time.</p>
+<p class="tip">Motion: <b>"Students should be allowed to use phones at school."</b></p>
+<table><tr><th>You want to</th><th>Say</th></tr><tr><td>start</td><td>Honourable chairperson, I support / oppose the motion.</td></tr><tr><td>give a reason</td><td>My first point is that...</td></tr><tr><td>give an example</td><td>For example,...</td></tr><tr><td>disagree politely</td><td>I respect my opponent, but...</td></tr><tr><td>finish</td><td>For these reasons, I beg to support / oppose the motion.</td></tr></table></section>
+
+<section><h2>7. Game: Picture match 🖼️</h2><p>Which word fits the picture?</p><div id="pics"></div><h3 id="s2"></h3></section>
+
+<section><h2>8. Game: Word bingo 🎯</h2>
+<p>Read the meaning and tap the correct word. Fill the whole card to shout <b>BINGO!</b></p>
+<p class="tip" id="clue"></p><div class="grid" id="bingo"></div><h3 id="s3"></h3></section>
+
+<section><h2>9. Game: Unscramble 🔀</h2><p>Put the letters in order.</p><div id="mix"></div></section>
+
+<section><h2>10. Quiz time 🏆</h2><p>Tap an answer.</p><div id="quiz"></div><h3 id="score"></h3></section>
+
+<section><h2>11. Your turn ✍️</h2>
+<p>1. Ask a parent or neighbour about their work. Write five new words in your word strip.<br>2. Play charades: act out <i>sweeping, cooking, tired, proud</i> without speaking while friends guess.<br>3. Write five sentences about tourism in your region.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+const W=[["seedling","a young plant"],["nursery","a place where young plants are raised"],["manure","animal or plant waste that feeds the soil"],["fertile","able to grow crops well"],["weed","an unwanted plant"],["harvest","to collect ripe crops"],["pest","an insect or animal that damages crops"],["yield","the amount a farm produces"]];
+let k=0,open=false;const card=document.getElementById("card");
+function show(){card.textContent=open?W[k][1]:W[k][0]+" 🤔"}
+card.onclick=()=>{open=!open;show();if(!open)say(W[k][0])};
+document.getElementById("next").onclick=()=>{k=(k+1)%W.length;open=false;show();say(W[k][0])};show();
+
+quiz("read","s1",[["'Grazing' means",["eating grass","sleeping"],0],
+["A 'ranger' is a person who",["sells tickets for buses","protects a park and its animals"],1],
+["'Breathtaking' means",["very beautiful and surprising","very tiring"],0],
+["A 'habitat' is",["an animal's natural home","a daily habit"],0],
+["Why is tourism important?",["It brings jobs and income","It makes animals tame"],0]]);
+quiz("pics","s2",[["🌋",["crater","river"],0],["🏆",["whistle","trophy"],1],["🌱",["seedling","harvest"],0],["🦒",["cattle","wildlife"],1],["🚜",["tractor","lorry"],0]]);
+
+const B=[["captain","leader of a team"],["referee","controls a game"],["harvest","collect ripe crops"],["tourist","a visitor on holiday"],["ripe","ready to be eaten"],["motion","the topic of a debate"],["draw","equal points"],["ranger","protects a park"],["nearby","not far away"]];
+const order=[4,0,7,2,8,5,1,6,3];let n=0,miss=0;
+const clue=document.getElementById("clue");
+function ask(){clue.textContent=n<9?"Meaning: "+B[order[n]][1]:"🎉 BINGO! Card complete."}
+[2,5,0,7,3,8,6,1,4].forEach(i=>{const b=document.createElement("button");b.textContent=B[i][0];
+ b.onclick=()=>{if(n<9&&i===order[n]){b.className="ok";b.disabled=true;n++;ask();if(n===9)document.getElementById("s3").textContent="Wrong taps: "+miss}
+  else if(!b.disabled){miss++;b.className="no";setTimeout(()=>{if(!b.disabled)b.className=""},500)}};
+ document.getElementById("bingo").appendChild(b)});ask();
+
+[["LDEIF","field","where crops grow or games are played"],["KETARM","market","a place to buy and sell"],["RAMFRE","farmer","a person who grows crops"],["MAET","team","players on one side"]].forEach(([m,a,h])=>{
+ const d=document.createElement("div");d.innerHTML="<p><b>"+m+"</b> ("+h+")</p><input autocomplete='off' autocapitalize='off' spellcheck='false' placeholder='Type the word'><button class='play'>Check</button><p></p>";
+ d.querySelector("button").onclick=()=>{const v=d.querySelector("input").value.trim().toLowerCase();
+  const ok=v===a;
+  d.querySelectorAll("p")[1].textContent=!v?"Type a word first.":ok?"✅ Correct!":"❌ Try again. It starts with "+a[0].toUpperCase()};
+ document.getElementById("mix").appendChild(d)});
+
+quiz("quiz","score",[["Guessing a meaning from nearby words is using",["context","spelling"],0],
+["A synonym of 'begin' is",["finish","start"],1],
+["An antonym of 'difficult' is",["easy","hard"],0],
+["In a debate, the opposers are",["against the motion","the people who keep time"],0],
+["Weeds are harmful because they",["take water and food from crops","make the soil fertile"],0]]);
+</script>
+</body>
+</html>
