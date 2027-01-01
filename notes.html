@@ -63,6 +63,13 @@ notes["Form One"].English["8. Responding through oral and written communication"
 notes["Form One"].English["9. Using appropriate grammar and vocabulary for oral communication"] = "ch9.html";
 notes["Form One"].English["10. Creating a variety of texts using appropriate tone and register"] = "ch10.html";
 notes["Form One"].English["10. Creating a variety of texts using appropriate tone and register"] = "ch10.html";
+// All subjects. A subject with no notes yet shows "Coming soon".
+const oLevel = ["English","History","Historia ya Tanzania na Maadili","Kiswahili","Mathematics","Business Studies","Geography","Biology","Chemistry","Physics","Computer Science","Agriculture","Book Keeping","Bible Knowledge","Elimu ya Dini ya Kiislamu","French Language","Arabic Language","Chinese Language","Fine Art","Music","Theatre Arts","Sport Studies","Food and Human Nutrition","Textiles and Garment Construction"];
+const aLevel = ["English","History","Historia ya Tanzania na Maadili","Academic Communication","Kiswahili","Literature in English","Geography","Economics","Business Studies","Accountancy","Advanced Mathematics","Basic Applied Mathematics","Physics","Chemistry","Biology","Computer Science","Agriculture","Food and Human Nutrition","French Language","Arabic Language","Chinese Language","Divinity","Islamic Knowledge","Fine Art","Music","Theatre Arts","Physical Education"];
+Object.keys(notes).forEach(form => {
+  const list = ["Form Five","Form Six"].includes(form) ? aLevel : oLevel;
+  list.forEach(s => { if (!notes[form][s]) notes[form][s] = {}; });
+});
 function show() {
   const path = decodeURIComponent(location.hash.slice(1)).split("/").filter(Boolean);
   let item = notes;
