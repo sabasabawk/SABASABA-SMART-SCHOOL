@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 2A: Rational, Irrational and Real Numbers</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🔢 ♾️ √</div>
+<h1>Rational, Irrational and Real Numbers</h1>
+<p>Mathematics • Form One • Chapter 2A</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The chapati problem</h2>
+<div id="story"><p>Three friends had two chapatis. "Each gets two thirds," said Neema.</p><p>Baraka typed 2 ÷ 3 into a calculator and saw 0.6666666. "It never ends! Is the calculator broken?"</p><p>"No," said Neema. "Some numbers repeat for ever. Some go on for ever <b>without</b> repeating. Today we learn to tell them apart."</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define rational, irrational and real numbers<br>✅ place fractions on a number line<br>✅ change fractions to decimals and back<br>✅ compare real numbers</p></section>
+
+<section><h2>1. The number family 👨‍👩‍👧‍👦</h2>
+<div class="set" style="background:#fde8df"><b>ℝ Real numbers</b><div class="set" style="background:#e3f4e9"><b>ℚ Rational</b>: ½, −0.75, 0.<span class="o">3</span><div class="set" style="background:#dcecff"><b>ℤ Integers</b>: …−2, −1<div class="set" style="background:#fff2cc"><b>Whole</b>: 0<div class="set" style="background:#ffe3f0"><b>ℕ Natural</b>: 1, 2, 3…</div></div></div></div><div class="set" style="background:#eee3ff"><b>Irrational</b>: √2, π</div></div><p class="tip">💡 A number inside a small box also belongs to every box around it. So 5 is natural, whole, an integer, rational <b>and</b> real.</p></section>
+
+<section><h2>2. Rational numbers ➗</h2>
+<div id="rat" class="mail"><p>A <b>rational number</b> can be written as a over b, where a and b are integers and b is not zero.</p></div><button class="play" data-say="rat">🔊 Listen</button>
+<div class="calc">5 = 5/1     −3 = −3/1     0 = 0/7
+0.75 = 3/4  2½ = 5/2</div><p class="warn">⚠️ Never divide by zero. 7/0 is <b>not defined</b>, but 0/7 = 0.</p></section>
+
+<section><h2>3. Fraction machine 🛠️</h2>
+<p>Enter a fraction. See its decimal and its place on the number line.</p><div class="two"><div><label for="fa">Numerator (top)</label><input id="fa" value="13"></div><div><label for="fb">Denominator (bottom)</label><input id="fb" value="5"></div></div><div id="fm" class="calc"></div><div id="line"></div><p><b>How to draw it:</b> split every whole unit into as many equal parts as the denominator, then count from 0. Right for positive, left for negative.</p></section>
+
+<section><h2>4. Will the decimal end? 🔮</h2>
+<p>Simplify the fraction first. Look at the prime factors of the denominator.</p><table><tr><th>Denominator has</th><th>Decimal</th><th>Example</th></tr><tr><td>only 2s and 5s</td><td>ends (terminates)</td><td>3/8 = 0.375</td></tr><tr><td>any other prime</td><td>repeats</td><td>1/6 = 0.1<span class="o">6</span></td></tr></table><details><summary>Long division: 2 ÷ 3</summary><div><div class="calc">20 ÷ 3 = 6 remainder 2
+20 ÷ 3 = 6 remainder 2
+The same remainder returns,
+so 6 repeats for ever.</div><p>So 2/3 = 0.<span class="o">6</span></p></div></details>
+<p class="tip">💡 A dot or a bar shows what repeats: 0.474747… = 0.<span class="o">47</span></p></section>
+
+<section><h2>5. Repeating decimal to fraction 🔁</h2>
+<h3>The exam method (show these steps)</h3><p><b>Write 0.<span class="o">36</span> as a fraction.</b></p><div class="calc">Let x = 0.363636…        (i)
+Two digits repeat, so × 100
+100x = 36.363636…        (ii)
+(ii) − (i):  99x = 36
+x = 36/99 = 4/11</div><p>Multiply by <b>10</b> for 1 repeating digit, <b>100</b> for 2, <b>1000</b> for 3.</p><h3>⚡ Shortcut to check your answer</h3><table><tr><th>Type</th><th>Rule</th><th>Example</th></tr><tr><td>All digits repeat</td><td>repeating digits over 9s</td><td>0.<span class="o">7</span> = 7/9<br>0.<span class="o">36</span> = 36/99</td></tr><tr><td>Some repeat</td><td>(all digits − fixed digits) over 9s then 0s</td><td>0.2<span class="o">7</span> = (27−2)/90 = 5/18</td></tr><tr><td>With a whole number</td><td>same rule, include it</td><td>4.<span class="o">5</span> = (45−4)/9 = 41/9</td></tr></table><p class="tip">💡 One <b>9</b> for each repeating digit. One <b>0</b> for each fixed digit after the point.</p><h3>Converter 🧮</h3><div class="three"><div><label for="cw">Whole</label><input id="cw" inputmode="numeric" value="0"></div><div><label for="cn">Fixed digits</label><input id="cn" inputmode="numeric" value="2"></div><div><label for="cr">Repeating</label><input id="cr" inputmode="numeric" value="7"></div></div><div id="cm" class="calc"></div></section>
+
+<section><h2>6. Irrational numbers ♾️</h2>
+<div id="irr" class="mail"><p>An <b>irrational number</b> has a decimal that never ends and never repeats. It cannot be written as a fraction of two integers.</p></div><button class="play" data-say="irr">🔊 Listen</button>
+<div class="calc">√2 = 1.41421356…
+√3 = 1.73205080…
+π  = 3.14159265…
+0.1010010001…  (a pattern, but no repeating block)</div><h3>⚡ The square root test</h3><p>Perfect squares: <b>1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144</b>.</p><p>√ of a perfect square is rational: √49 = 7. √ of any other whole number is irrational: √50.</p><p class="warn">⚠️ <b>Exam trap:</b> 22/7 is <b>rational</b>. It is only close to π, not equal to it.<br>22/7 = 3.142857…  π = 3.141592…</p></section>
+
+<section><h2>7. Real numbers and order 📏</h2>
+<p><b>Real numbers</b> are all rational and irrational numbers together. Every real number has one point on the number line.</p><p>The number further <b>right</b> is greater.</p><div class="calc">3 < 7
+−3 > −5   (a debt of 3,000 is better than 5,000)
+12/3 = 4</div><details><summary>⚡ Compare two fractions: cross multiply</summary><div><p>3/5 and 4/7</p><div class="calc">3 × 7 = 21
+4 × 5 = 20
+21 > 20, so 3/5 > 4/7</div><p>Use it when both denominators are positive.</p></div></details>
+</section>
+
+<section><h2>8. Games 🎮</h2>
+<h3>Rational or irrational?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Which is the smallest set it belongs to?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>🚨 Think carefully</h2>
+<p>Are these always true? Decide, then tap.</p><details><summary>Irrational + irrational is always irrational.</summary><div><p>❌ <b>False.</b> √2 + (−√2) = 0, which is rational.</p></div></details>
+<details><summary>Irrational × irrational is always irrational.</summary><div><p>❌ <b>False.</b> √2 × √2 = 2.</p></div></details>
+<details><summary>Every non-ending decimal is irrational.</summary><div><p>❌ <b>False.</b> 0.<span class="o">3</span> never ends, but it is 1/3.</p></div></details>
+<details><summary>Every integer is rational.</summary><div><p>✅ <b>True.</b> n = n/1.</p></div></details>
+</section>
+
+<section><h2>9. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. Write 2.4 as a fraction in simplest form.</summary><div><p>2.4 = 24/10 = 12/5</p></div></details>
+<details><summary>2. Write 0.<span class="o">5</span> as a fraction.</summary><div><p>5/9</p></div></details>
+<details><summary>3. Write 1.<span class="o">18</span> as a fraction.</summary><div><p>(118 − 1)/99 = 117/99 = 13/11</p></div></details>
+<details><summary>4. Add 0.<span class="o">2</span> + 0.<span class="o">5</span>.</summary><div><p>2/9 + 5/9 = 7/9</p></div></details>
+<details><summary>5. Arrange in ascending order: 0.6, 0.<span class="o">6</span>, 5/8.</summary><div><p>0.6 &lt; 5/8 (0.625) &lt; 0.<span class="o">6</span></p></div></details>
+<details><summary>6. A man earns 240,000 shillings. He spends 1/4 on rent and 1/3 of the rest on food. What remains?</summary><div><p>Rent = 60,000. Rest = 180,000.<br>Food = 60,000. Remains = <b>120,000</b>.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Draw a number line and show −7/4, 0.5 and 2⅔.<br>▫️ Convert 5/6, 7/11 and 11/8 to decimals.<br>▫️ Convert 0.<span class="o">8</span>, 0.1<span class="o">6</span> and 3.<span class="o">27</span> to fractions.<br>▫️ List five irrational numbers.</p><details><summary>Check your answers</summary><div><p>0.8<span class="o">3</span>, 0.<span class="o">63</span>, 1.375<br>8/9, 1/6, 36/11</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function decimal(a,b){const w=Math.floor(a/b);let r=a%b,d=[],seen={},i=0;
+ while(r&&!(r in seen)){seen[r]=i++;r*=10;d.push(Math.floor(r/b));r%=b}
+ const at=r?seen[r]:d.length;return {w,fix:d.slice(0,at).join(""),rep:d.slice(at).join("")}}
+function draw(v,d){const lo=Math.floor(v)-1,hi=lo+3,X=x=>20+(x-lo)/3*320;let s='<svg viewBox="0 0 360 80" role="img" aria-label="number line"><line x1="5" y1="40" x2="355" y2="40" stroke="#12291f" stroke-width="2"/>';
+ if(d>1&&d<=20)for(let i=0;i<=3*d;i++){const x=X(lo+i/d);s+='<line x1="'+x+'" y1="35" x2="'+x+'" y2="45" stroke="#789"/>'}
+ for(let n=lo;n<=hi;n++)s+='<line x1="'+X(n)+'" y1="30" x2="'+X(n)+'" y2="50" stroke="#12291f" stroke-width="2"/><text x="'+X(n)+'" y="68" text-anchor="middle" font-size="14">'+n+'</text>';
+ return s+'<circle cx="'+X(v)+'" cy="40" r="7" fill="#C0392B"/></svg>'}
+function fm(){const A=$("fa").value.trim(),B=$("fb").value.trim(),out=$("fm");$("line").innerHTML="";
+ if(!/^-?\d{1,4}$/.test(A)||!/^-?\d{1,3}$/.test(B)){out.textContent="Type whole numbers. Top up to 4 digits, bottom up to 3.";return}
+ let a=+A,b=+B;if(!b){out.textContent="Not defined: we cannot divide by zero.";return}
+ const neg=a*b<0;a=Math.abs(a);b=Math.abs(b);const g=gcd(a,b),p=a/g,q=b/g,m=neg?"−":"";const D=decimal(p,q);
+ const rep=D.rep.length>40?D.rep.slice(0,40)+"…":D.rep;
+ let h="Simplest form: "+m+p+(q>1?"/"+q:"");
+ if(q>1&&p>q)h+="\nMixed number: "+m+Math.floor(p/q)+" and "+(p%q)+"/"+q;
+ h+="\nDecimal: "+m+D.w+(D.fix||D.rep?".":"")+D.fix+(rep?'<span class="o">'+rep+'</span>':"");
+ h+="\n"+(D.rep?"It repeats.":"It terminates.")+" It is rational.";
+ out.innerHTML=h;$("line").innerHTML=draw((neg?-1:1)*p/q,q)}
+$("fa").oninput=$("fb").oninput=fm;fm();
+function cv(){const W=$("cw").value.trim()||"0",N=$("cn").value.trim(),R=$("cr").value.trim(),out=$("cm");
+ if(!/^\d{1,4}$/.test(W)||!/^\d{0,4}$/.test(N)||!/^\d{0,4}$/.test(R)){out.textContent="Digits only, up to 4 in each box.";return}
+ const all=Number(W+N+R),fixed=Number(W+N),top=R?all-fixed:fixed,bot=10**N.length*(R?10**R.length-1:1),g=gcd(top,bot)||1;
+ let h="Number: "+W+(N||R?".":"")+N+(R?'<span class="o">'+R+'</span>':"")+"\n";
+ h+=R?"Top: "+all+" − "+fixed+" = "+top+"\nBottom: "+"9".repeat(R.length)+"0".repeat(N.length)+"\n":"It terminates: "+top+"/"+bot+"\n";
+ h+="Fraction: "+top+"/"+bot+" = "+top/g+(bot/g>1?"/"+bot/g:"");out.innerHTML=h}
+$("cw").oninput=$("cn").oninput=$("cr").oninput=cv;cv();
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>$(q).textContent=k<P.length?P[k][0]:"Finished!";
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+pick("g1q","g1b","g1o",["Rational","Irrational"],[["√36",0],["√10",1],["22/7",0],["π",1],["0.454545…",0],["0.121221222…",1],["−8",0],["3 + √5",1]]);
+pick("g2q","g2b","g2o",["Natural","Whole","Integer","Rational","Irrational"],[["7",0],["0",1],["−4",2],["3/4",3],["√7",4],["12/4",0]]);
+quiz("q2","s2",[["A rational number can be written as a/b where…",["b is not zero","a is not zero"],0],["Which is irrational?",["√25","√26"],1],["0."+"4444… equals…",["4/9","4/10"],0],["How many 9s for 0.515151…?",["one","two"],1],["3/20 as a decimal…",["terminates","repeats"],0],["Which is greater?",["−9","−2"],1],["Real numbers include…",["rational and irrational","only integers"],0],["7/0 is…",["0","not defined"],1],["√2 + (−√2) is…",["rational","irrational"],0],["13/5 lies between…",["1 and 2","2 and 3"],1]]);
+</script>
+</body>
+</html>
