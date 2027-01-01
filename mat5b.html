@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 5B: Simultaneous Equations and Inequalities</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🫓 ☕</div>
+<h1>Simultaneous Equations and Inequalities</h1>
+<p>Mathematics • Form One • Chapter 5B</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The canteen puzzle</h2>
+<div id="story"><p>At break, Asha paid 800 shillings for <b>2 chapati and 1 tea</b>. Juma paid 500 shillings for <b>1 chapati and 1 tea</b>.</p><p>"What is the price of one chapati?" asked the teacher.</p><p>Juma thought. "Asha bought exactly one more chapati than me, and paid 300 more. So a chapati is <b>300</b> and a tea is <b>200</b>!" He had just solved simultaneous equations.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ solve two equations with two unknowns<br>✅ use elimination and substitution<br>✅ solve inequalities and show them on a number line<br>✅ solve word problems</p></section>
+
+<section><h2>1. What are simultaneous equations? 👫</h2>
+<div id="sim" class="mail"><p><b>Simultaneous equations</b> share the same unknowns. We need values of x and y that make <b>both</b> equations true at the same time.</p></div><button class="play" data-say="sim">🔊 Listen</button>
+<div class="calc">x + y = 20
+x − y = 8
+
+x = 14, y = 6 makes BOTH true</div></section>
+
+<section><h2>2. Elimination method ✂️</h2>
+<p>Remove one letter by adding or subtracting the equations.</p><p class="tip">⚡ <b>Memory trick (SSS):</b> <b>S</b>ame <b>S</b>igns <b>S</b>ubtract. Different signs: add.</p><div class="calc">2x + y = 10    (i)
+3x − 2y = 1    (ii)
+
+(i) × 2:   4x + 2y = 20
+(ii):      3x − 2y = 1
+ADD:       7x      = 21
+           x = 3
+
+In (i):    6 + y = 10,  y = 4</div><p class="warn">⚠️ When you multiply an equation, multiply <b>every</b> term, including the right side.</p></section>
+
+<section><h2>3. Substitution method 🔁</h2>
+<p>Make one letter the subject, then put it into the <b>other</b> equation.</p><div class="calc">3y − 2x = −7   (i)
+y + 2x = 11    (ii)
+
+From (ii):  y = 11 − 2x
+Into (i):   3(11 − 2x) − 2x = −7
+            33 − 8x = −7
+            x = 5
+            y = 11 − 10 = 1</div><p class="tip">💡 Use substitution when a letter stands alone (coefficient 1 or −1).</p></section>
+
+<section><h2>4. Solver with steps 🛠️</h2>
+<p>Change the numbers to your own question.</p><p><b>Equation (i):</b> ax + by = c</p><div class="three"><div><label for="sa">a</label><input id="sa" value="2"></div><div><label for="sb">b</label><input id="sb" value="1"></div><div><label for="sc">c</label><input id="sc" value="10"></div></div><p><b>Equation (ii):</b> dx + ey = f</p><div class="three"><div><label for="sd">d</label><input id="sd" value="3"></div><div><label for="se">e</label><input id="se" value="-2"></div><div><label for="sf">f</label><input id="sf" value="1"></div></div><div id="ss" class="calc"></div></section>
+
+<section><h2>5. Three clever tricks 🎩</h2>
+<details><summary>⚡ Fractions: multiply by the LCM first</summary><div><div class="calc">x/2 + y/5 = 4   (× 10)
+→ 5x + 2y = 40
+x/4 + y/2 = 6   (× 4)
+→ x + 2y = 24
+
+Subtract: 4x = 16
+x = 4, y = 10</div></div></details>
+<details><summary>⚡ Decimals: multiply by 10 or 100</summary><div><div class="calc">0.2x + 0.5y = 2
+→ 2x + 5y = 20
+−0.4x + 0.3y = −1.4
+→ −4x + 3y = −14
+
+x = 5, y = 2</div></div></details>
+<details><summary>⚡ Letters at the bottom: rename them</summary><div><div class="calc">2/x − 3/y = −3
+1/x + 6/y = 1
+
+Let a = 1/x and b = 1/y
+2a − 3b = −3
+a + 6b = 1
+
+a = −1, b = 1/3
+so x = −1, y = 3</div></div></details>
+</section>
+
+<section><h2>6. Word problems 🧠</h2>
+<p>Two unknowns need <b>two</b> equations. Read one sentence for each.</p><div class="calc">A father is 4 times as old as his son.
+Their ages add to 60.
+
+y = 4x
+x + y = 60
+5x = 60,  x = 12
+Son 12, father 48</div></section>
+
+<section><h2>7. Solving inequalities ⚖️</h2>
+<div id="ine" class="mail"><p>Solve like an equation, with one special rule: when you multiply or divide by a <b>negative</b> number, <b>turn the sign around</b>.</p></div><button class="play" data-say="ine">🔊 Listen</button>
+<div class="calc">−4x + 3 ≥ 1/2
+−4x ≥ −5/2
+x ≤ 5/8        (divided by −4: sign turns)</div><h3>Solver 🛠️</h3><p>ax + b ? cx + d</p><div class="two"><div><label for="ia">a</label><input id="ia" value="-4"></div><div><label for="ib">b</label><input id="ib" value="3"></div><div><label for="ic">c</label><input id="ic" value="0"></div><div><label for="id">d</label><input id="id" value="11"></div></div><select id="io" aria-label="sign"><option value="<">&lt;</option><option value="≤">≤</option><option value=">">&gt;</option><option value="≥" selected>≥</option></select><div id="il"></div><div id="is" class="calc"></div></section>
+
+<section><h2>8. Absolute value inequalities 📍</h2>
+<table><tr><th>Type</th><th>Means</th><th>Word</th></tr><tr><td>|x| &lt; 3</td><td>−3 &lt; x &lt; 3</td><td><b>AND</b> (between)</td></tr><tr><td>|x| &gt; 3</td><td>x &lt; −3 or x &gt; 3</td><td><b>OR</b> (outside)</td></tr></table><p class="tip">⚡ <b>Trick:</b> "Less th-AND, great-OR." Less than → AND. Greater than → OR.</p><div class="calc">|2x + 1| > 3
+2x + 1 > 3    or   2x + 1 < −3
+x > 1         or   x < −2</div><h3>Solver 🛠️</h3><p>|ax + b| ? c</p><div class="three"><div><label for="ha">a</label><input id="ha" value="2"></div><div><label for="hb">b</label><input id="hb" value="1"></div><div><label for="hc">c</label><input id="hc" value="3"></div></div><select id="ho" aria-label="sign"><option value="<">&lt;</option><option value="≤">≤</option><option value=">" selected>&gt;</option><option value="≥">≥</option></select><div id="hl"></div><div id="hs" class="calc"></div></section>
+
+<section><h2>9. Square root inequalities √</h2>
+<p>Two conditions: the number under the root is <b>not negative</b>, and the inequality itself.</p><div class="calc">√(2x + 3) < 3
+
+Inside:  2x + 3 ≥ 0   →  x ≥ −3/2
+Square:  2x + 3 < 9   →  x < 3
+
+Answer:  −3/2 ≤ x < 3</div></section>
+
+<section><h2>10. Inequality word problems 🎓</h2>
+<p><b>At least</b> → ≥ &nbsp; <b>At most</b> → ≤</p><div class="calc">Pass mark: average of two tests ≥ 61.
+Vivian scored 54 in the first.
+
+(54 + x)/2 ≥ 61
+54 + x ≥ 122
+x ≥ 68
+She needs at least 68.</div></section>
+
+<section><h2>11. Games 🎮</h2>
+<h3>To remove y: add or subtract?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Solve the inequality</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>12. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. x + y = 12 and x − y = 4.</summary><div><p>Add: 2x = 16. <b>x = 8, y = 4</b></p></div></details>
+<details><summary>2. 2x + 3y = 13 and 3x − y = 3.</summary><div><p>(ii) × 3: 9x − 3y = 9. Add: 11x = 22. <b>x = 2, y = 3</b></p></div></details>
+<details><summary>3. y = 2x and x + y = 18.</summary><div><p>3x = 18. <b>x = 6, y = 12</b></p></div></details>
+<details><summary>4. x/2 + y/3 = 4 and x − y = 3.</summary><div><p>3x + 2y = 24 and x = y + 3, so 5y = 15. <b>x = 6, y = 3</b></p></div></details>
+<details><summary>5. 3 pens and 2 books cost 4,500. 5 pens and 4 books cost 8,500. Find each price.</summary><div><p>(i) × 2: 6p + 4b = 9,000. Subtract (ii): p = 500.<br><b>Pen 500, book 1,500</b></p></div></details>
+<details><summary>6. Solve 4 − 3x ≤ 13.</summary><div><p>−3x ≤ 9, so <b>x ≥ −3</b></p></div></details>
+<details><summary>7. Solve |2x − 3| &lt; 7.</summary><div><p>−7 &lt; 2x − 3 &lt; 7, so <b>−2 &lt; x &lt; 5</b></p></div></details>
+<details><summary>8. Solve |x + 1| ≥ 4.</summary><div><p><b>x ≤ −5 or x ≥ 3</b></p></div></details>
+<details><summary>9. Solve √(x − 1) &lt; 3.</summary><div><p>x − 1 ≥ 0 and x − 1 &lt; 9, so <b>1 ≤ x &lt; 10</b></p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Solve x + y = 9 and x − y = 1.<br>▫️ Solve 2x + y = 7 and x + 3y = 11.<br>▫️ Solve 5 − 2x &gt; 11.<br>▫️ Solve |x − 2| ≤ 3.<br>▫️ A ticket costs 1,200 shillings. You have 10,000. How many tickets can you buy at most?<br>▫️ Project: find two real prices at your canteen or market. Write two equations and solve them.</p><details><summary>Check your answers</summary><div><p>x = 5, y = 4<br>x = 2, y = 3<br>x &lt; −3<br>−1 ≤ x ≤ 5<br>8 tickets</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const G=(a,b)=>b?G(b,a%b):(a<0n?-a:a);
+const F=(n,d=1n)=>{if(d<0n){n=-n;d=-d}const g=G(n,d)||1n;return[n/g,d/g]};
+const add=(x,y)=>F(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),neg=x=>[-x[0],x[1]],sub=(x,y)=>add(x,neg(y)),div=(x,y)=>F(x[0]*y[1],x[1]*y[0]),mul=(x,y)=>F(x[0]*y[0],x[1]*y[1]);
+const read=i=>{const m=$(i).value.trim().replace("−","-").match(/^(-?)(\d{1,6})(?:\.(\d{1,3}))?$/);if(!m)return null;const k=(m[3]||"").length;return F(BigInt(m[1]+m[2]+(m[3]||"")),10n**BigInt(k))};
+const S=x=>(x[0]<0n?"−":"")+(x[0]<0n?-x[0]:x[0])+(x[1]>1n?"/"+x[1]:"");
+
+const V=ids=>ids.map(read);
+const term=(k,v)=>(k[1]===1n&&(k[0]===1n||k[0]===-1n)?(k[0]<0n?"−":""):k[1]>1n?"("+S(k)+")":S(k))+v;
+function eq(a,b,c){let t="";if(a[0])t=term(a,"x");if(b[0]){if(t)t+=b[0]<0n?" − "+term(neg(b),"y"):" + "+term(b,"y");else t=term(b,"y")}return(t||"0")+" = "+S(c)}
+const abs=x=>x<0n?-x:x;
+function system(){const v=V(["sa","sb","sc","sd","se","sf"]),o=$("ss");
+ if(v.includes(null)){o.textContent="Type all six numbers.";return}
+ const [a,b,c,d,e,f]=v;if((!a[0]&&!b[0])||(!d[0]&&!e[0])){o.textContent="Each equation needs x or y.";return}
+ let t="(i)  "+eq(a,b,c)+"\n(ii) "+eq(d,e,f)+"\n";
+ const det=sub(mul(a,e),mul(b,d));
+ if(!det[0]){const same=!sub(mul(a,f),mul(c,d))[0]&&!sub(mul(b,f),mul(c,e))[0];
+  o.textContent=t+(same?"\nBoth equations are the same line: many solutions.":"\nThe equations contradict each other: no solution.");return}
+ let x,y;
+ if(!b[0]||!e[0]){const first=!b[0];x=first?div(c,a):div(f,d);t+="\n"+(first?"(i)":"(ii)")+" has no y:\nx = "+S(x)+"\n"}
+ else{const g=(p,q)=>q?g(q,p%q):p;
+  const L=b[1]*e[1],bn=abs(b[0]*e[1]),en=abs(e[0]*b[1]),l=bn/g(bn,en)*en,m1=F(l,bn),m2=F(l,en);
+  const a1=mul(a,m1),b1=mul(b,m1),c1=mul(c,m1),d1=mul(d,m2),e1=mul(e,m2),f1=mul(f,m2),same=(b1[0]<0n)===(e1[0]<0n);
+  if(!(m1[0]===1n&&m1[1]===1n))t+="\n(i) × "+S(m1)+":   "+eq(a1,b1,c1);
+  if(!(m2[0]===1n&&m2[1]===1n))t+="\n(ii) × "+S(m2)+":  "+eq(d1,e1,f1);
+  const A=same?sub(a1,d1):add(a1,d1),C=same?sub(c1,f1):add(c1,f1);
+  x=div(C,A);t+="\n"+(same?"Same signs: SUBTRACT":"Different signs: ADD")+"\n"+term(A,"x")+" = "+S(C)+"\nx = "+S(x)+"\n"}
+ const first=!!b[0];const k=first?[a,b,c]:[d,e,f];y=div(sub(k[2],mul(k[0],x)),k[1]);
+ t+="\nPut x into "+(first?"(i)":"(ii)")+":\ny = "+S(y)+"\n\nAnswer: x = "+S(x)+", y = "+S(y);o.textContent=t}
+const FLIP={"<":">",">":"<","≤":"≥","≥":"≤"};
+const test=(l,op,r)=>{const d=sub(l,r)[0];return op==="<"?d<0n:op===">"?d>0n:op==="≤"?d<=0n:d>=0n};
+function line(el,pts,closed,parts){let s='<svg viewBox="0 0 360 80" role="img" aria-label="number line"><line x1="5" y1="45" x2="355" y2="45" stroke="#12291f" stroke-width="2"/>';
+ const X=pts.length===1?[180]:[120,240],seg=(p,q)=>'<line x1="'+p+'" y1="25" x2="'+q+'" y2="25" stroke="#C0392B" stroke-width="5"/>';
+ const L='<path d="M4 25 L18 16 L18 34 Z" fill="#C0392B"/>',R='<path d="M356 25 L342 16 L342 34 Z" fill="#C0392B"/>';
+ if(parts==="left")s+=seg(8,X[0])+L;else if(parts==="right")s+=seg(X[0],352)+R;else if(parts==="in")s+=seg(X[0],X[1]);else s+=seg(8,X[0])+L+seg(X[1],352)+R;
+ pts.forEach((p,i)=>{s+='<line x1="'+X[i]+'" y1="38" x2="'+X[i]+'" y2="52" stroke="#12291f"/><text x="'+X[i]+'" y="70" text-anchor="middle" font-size="15">'+S(p)+'</text><circle cx="'+X[i]+'" cy="25" r="8" fill="'+(closed?"#C0392B":"#fff")+'" stroke="#C0392B" stroke-width="3"/>'});
+ $(el).innerHTML=s+"</svg>"}
+const E=(a,b)=>{let t=a[0]?term(a,"x"):"";if(!t)return S(b);if(b[0])t+=b[0]<0n?" − "+S(neg(b)):" + "+S(b);return t};
+function ineq(){const v=V(["ia","ib","ic","id"]),o=$("is"),op=$("io").value;$("il").innerHTML="";
+ if(v.includes(null)){o.textContent="Type all four numbers.";return}
+ const [a,b,c,d]=v,A=sub(a,c),D=sub(d,b);let t=E(a,b)+" "+op+" "+E(c,d);
+ if(!A[0]){o.textContent=t+(test(b,op,d)?"\nTrue for every number x.":"\nNo solution.");return}
+ if(c[0]||b[0])t+="\nCollect x on the left, numbers on the right:\n"+term(A,"x")+" "+op+" "+S(D);
+ const x=div(D,A),o2=A[0]<0n?FLIP[op]:op;
+ if(!(A[0]===1n&&A[1]===1n))t+="\nDivide by "+S(A)+(A[0]<0n?" (negative: TURN the sign)":"");
+ o.textContent=t+"\nx "+o2+" "+S(x);line("il",[x],o2==="≤"||o2==="≥",o2[0]==="<"||o2==="≤"?"left":"right")}
+function absineq(){const v=V(["ha","hb","hc"]),o=$("hs"),op=$("ho").value;$("hl").innerHTML="";
+ if(v.includes(null)){o.textContent="Type all three numbers.";return}
+ const [a,b,c]=v;if(!a[0]){o.textContent="a must not be zero.";return}
+ let t="|"+E(a,b)+"| "+op+" "+S(c);const less=op==="<"||op==="≤",closed=op==="≤"||op==="≥";
+ if(c[0]<0n){o.textContent=t+(less?"\nNo solution: an absolute value is never negative.":"\nTrue for every number x.");return}
+ if(!c[0]){const z=S(div(neg(b),a));o.textContent=t+"\n"+(op==="<"?"No solution.":op==="≤"?"x = "+z:op===">"?"Every number except x = "+z:"True for every number x.");return}
+ let p=div(sub(neg(c),b),a),q=div(sub(c,b),a);if(sub(p,q)[0]>0n)[p,q]=[q,p];
+ const s=closed?"≤":"<",g=closed?"≥":">";
+ t+=less?"\n−"+S(c)+" "+s+" "+E(a,b)+" "+s+" "+S(c)+"\n"+S(p)+" "+s+" x "+s+" "+S(q):"\n"+E(a,b)+" "+g+" "+S(c)+"  or  "+E(a,b)+" "+s+" "+S(neg(c))+"\nx "+s+" "+S(p)+"  or  x "+g+" "+S(q);
+ o.textContent=t;line("hl",[p,q],closed,less?"in":"out")}
+["sa","sb","sc","sd","se","sf"].forEach(i=>$(i).oninput=system);
+["ia","ib","ic","id"].forEach(i=>$(i).oninput=ineq);$("io").onchange=ineq;
+["ha","hb","hc"].forEach(i=>$(i).oninput=absineq);$("ho").onchange=absineq;system();ineq();absineq();
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+pick("g1q","g1b","g1o",["Add","Subtract"],[["2x + y = 5  and  4x − y = 7",0],["6x + y = 15  and  3x + y = 9",1],["x + 2y = 8  and  5x − 2y = 16",0],["3p − q = 6  and  5p − q = 8",1],["x − y = 2  and  x + y = 8",0],["4x + 3y = 11  and  x + 3y = 5",1]]);
+pick("g2q","g2b","g2o",["x > 3","x < 3","x > −3","x < −3"],[["2x > 6",0],["−2x > −6",1],["x + 5 > 2",2],["−x > 3",3],["3x < 9",1],["−4x < 12",2]]);
+quiz("q2","s2",[["Simultaneous equations need a solution that fits…",["one equation","both equations"],1],["2x + y = 7 and x + y = 4. x =",["3","11"],0],["Same signs means…",["add","subtract"],1],["y = x + 1 and x + y = 5:",["x = 2, y = 3","x = 3, y = 2"],0],["Best method when y = 3x:",["substitution","guessing"],0],["−3x ≤ 9 gives",["x ≤ −3","x ≥ −3"],1],["|x| < 2 means",["−2 < x < 2","x < −2 or x > 2"],0],["|x| > 5 means",["−5 < x < 5","x < −5 or x > 5"],1],["√(x) needs",["x ≥ 0","x ≤ 0"],0],["'At most 40' is",["x ≥ 40","x ≤ 40"],1]]);
+</script>
+</body>
+</html>

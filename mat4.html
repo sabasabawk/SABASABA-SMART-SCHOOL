@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 4: Ratios and Proportions</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.bar{display:flex;border-radius:8px;overflow:hidden;margin:8px 0;min-height:34px}.bar span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:14px;overflow:hidden}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🥤 ⚖️</div>
+<h1>Ratios and Proportions</h1>
+<p>Mathematics • Form One • Chapter 4</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The juice that changed its taste</h2>
+<div id="story"><p>Mama Rehema made the sweetest passion juice on the street: <b>1 cup</b> of fruit to <b>4 cups</b> of water.</p><p>One day 3 times more customers came. Her son added 3 times more water, but only 1 more cup of fruit. The customers frowned.</p><p>"My son," she said, "to make more juice you must multiply <b>both</b>. 1 : 4 becomes 3 : 12. The taste lives in the <b>ratio</b>."</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ write and simplify ratios<br>✅ join two ratios into one<br>✅ share money or goods in a ratio<br>✅ solve proportions and use map scales</p></section>
+
+<section><h2>1. What is a ratio? ⚖️</h2>
+<div id="rat" class="mail"><p>A <b>ratio</b> compares two or more quantities of the <b>same unit</b>. We write <b>a : b</b> and read "a to b". It can also be written as a fraction.</p></div><button class="play" data-say="rat">🔊 Listen</button>
+<div class="calc">Fruit : water = 1 : 4
+Water : fruit = 4 : 1   ← order matters!</div><h3>⚡ Same unit first</h3><div class="calc">200 cm : 1 m
+= 200 cm : 100 cm
+= 2 : 1</div><p class="tip">💡 1 m = 100 cm, 1 km = 1,000 m, 1 kg = 1,000 g, 1 hour = 60 min, 1 day = 24 hours.</p></section>
+
+<section><h2>2. Simplest form ✂️</h2>
+<p>Multiply or divide <b>every</b> part by the same number and the ratio stays the same.</p><div class="calc">48 : 36   (divide by 12)  = 4 : 3</div><details><summary>⚡ Fractions: multiply by the LCM</summary><div><div class="calc">1/4 : 1/7   (× 28)  = 7 : 4
+3 1/2 : 1 1/4  = 7/2 : 5/4   (× 4)
+               = 14 : 5</div></div></details>
+<details><summary>⚡ Decimals: move the point in both</summary><div><div class="calc">0.17 : 1  (× 100) = 17 : 100
+3.5 : 0.07 (× 100) = 350 : 7 = 50 : 1</div></div></details>
+<h3>Simplifier 🛠️</h3><p>Type a ratio. Fractions like 1/2 or 3 1/2 work too.</p><input id="sr" value="48:36" aria-label="ratio to simplify"><div id="so" class="calc"></div></section>
+
+<section><h2>3. Joining two ratios 🔗</h2>
+<p>Make the <b>shared letter</b> equal in both ratios.</p><div class="calc">a : b = 1 : 2
+b : c = 3 : 5
+
+b is 2 and 3 → make it 6
+a : b = 3 : 6      (× 3)
+b : c = 6 : 10     (× 2)
+
+a : b : c = 3 : 6 : 10</div><h3>⚡ When products are equal</h3><div class="calc">4M = 5N = 6P
+LCM of 4, 5, 6 is 60
+M = 60÷4, N = 60÷5, P = 60÷6
+M : N : P = 15 : 12 : 10</div></section>
+
+<section><h2>4. Sharing in a ratio 🍰</h2>
+<div id="share" class="mail"><p><b>Three steps:</b> add the parts, divide to find one part, then multiply.</p></div><button class="play" data-say="share">🔊 Listen</button>
+<div class="calc">Share 156 in 3 : 4 : 5
+Parts: 3 + 4 + 5 = 12
+One part: 156 ÷ 12 = 13
+Shares: 39, 52, 65
+Check: 39 + 52 + 65 = 156 ✔</div><h3>Sharing machine 🛠️</h3><div class="two"><div><label for="am">Amount</label><input id="am" value="60000" inputmode="decimal"></div><div><label for="pr">Ratio</label><input id="pr" value="5:3:2"></div></div><div id="bar" class="bar"></div><div id="sh" class="calc"></div><h3>⚡ Trick: one share is known</h3><div class="calc">Red : blue : green = 3 : 4 : 5
+Blue = 20 shirts, so one part = 20 ÷ 4 = 5
+Red 15, green 25, total 60</div></section>
+
+<section><h2>5. Proportions 🟰</h2>
+<div id="prop" class="mail"><p>A <b>proportion</b> says two ratios are equal: a : b = c : d. Then <b>a × d = b × c</b> (cross multiply).</p></div><button class="play" data-say="prop">🔊 Listen</button>
+<div class="calc">7 : 12 = x : 1380
+12 × x = 7 × 1380
+x = 805</div><h3>⚡ Unitary method: find ONE first</h3><div class="calc">6 books cost 66,000
+1 book  costs 11,000
+8 books cost 88,000</div><h3>Find x 🛠️</h3><p>a : b = c : x</p><div class="three"><div><label for="pa">a</label><input id="pa" value="42" inputmode="decimal"></div><div><label for="pb">b</label><input id="pb" value="36" inputmode="decimal"></div><div><label for="pc">c</label><input id="pc" value="35" inputmode="decimal"></div></div><div id="px" class="calc"></div><h3>Fourth and third proportional</h3><table><tr><th>Name</th><th>Write</th><th>Example</th></tr><tr><td>Fourth proportional of a, b, c</td><td>a : b = c : x</td><td>6, 9, 12 → 18</td></tr><tr><td>Third proportional of a, b</td><td>a : b = b : x</td><td>4, 6 → 9</td></tr></table><p class="warn">⚠️ Use this only when both grow together (more books, more money). More workers finishing a job means <b>less</b> time, so it does not work there.</p></section>
+
+<section><h2>6. Map scales 🗺️</h2>
+<p>Scale <b>1 : 50,000</b> means 1 cm on the map is 50,000 cm on the ground.</p><div class="calc">Map → ground: MULTIPLY
+8 cm × 50,000 = 400,000 cm = 4 km
+
+Ground → map: DIVIDE
+589 km = 58,900,000 cm
+58,900,000 ÷ 10,000,000 = 5.89 cm</div><p class="tip">💡 100,000 cm = 1 km. Just move the point 5 places.</p></section>
+
+<section><h2>7. Ratios and percentages 💯</h2>
+<p>Ratio → percentage: write as a fraction, × 100%.<br>Percentage → ratio: write over 100, simplify.</p><div class="calc">1 : 20  = 1/20 × 100% = 5%
+72%     = 72 : 100  = 18 : 25
+0.25%   = 0.25 : 100 = 1 : 400</div></section>
+
+<section><h2>8. Games 🎮</h2>
+<h3>Simplest form</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Find x</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>9. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. Write 40 cm : 2 m in simplest form.</summary><div><p>40 : 200 = <b>1 : 5</b></p></div></details>
+<details><summary>2. a : b = 2 : 3 and b : c = 4 : 5. Find a : b : c.</summary><div><p>Make b = 12: 8 : 12 and 12 : 15, so <b>8 : 12 : 15</b></p></div></details>
+<details><summary>3. Share 60,000 shillings in 5 : 3 : 2.</summary><div><p>One part = 60,000 ÷ 10 = 6,000<br><b>30,000, 18,000, 12,000</b></p></div></details>
+<details><summary>4. Girls : boys = 3 : 5. There are 450 boys. Find the total.</summary><div><p>One part = 90. Girls 270. Total <b>720</b></p></div></details>
+<details><summary>5. Two numbers are in the ratio 3 : 7 and differ by 20. Find them.</summary><div><p>Difference in parts = 4, so one part = 5. <b>15 and 35</b></p></div></details>
+<details><summary>6. David : Amina = 7 : 3 and David : Nuru = 4 : 5. Nuru has 21 more oranges than David. How many has Amina?</summary><div><p>Nuru − David = 1 part of the 4 : 5 ratio = 21<br>David = 4 × 21 = 84<br>Amina = 84 ÷ 7 × 3 = <b>36</b></p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Write 18 hours : 2 days in simplest form.<br>▫️ Divide 270 kg in the ratio 1 : 4 : 5.<br>▫️ Find x if x : 9 = 12 : 27.<br>▫️ Write 72% as a ratio.<br>▫️ An athlete runs 200 m in 50 seconds. At the same speed, how long for 1,000 m?<br>▫️ Project: plan food for a graduation of 250 people. Decide how much rice, beans and juice one person needs, then multiply.</p><details><summary>Check your answers</summary><div><p>18 : 48 = 3 : 8<br>27 kg, 108 kg, 135 kg<br>x = 4<br>18 : 25<br>250 seconds</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const show=x=>(Math.round(x*100)/100).toLocaleString("en-US");
+function term(t){t=t.trim();let m=t.match(/^(?:(\d{1,6}) +)?(\d{1,6})\/(\d{1,6})$/);
+ if(m){const d=BigInt(m[3]);if(!d)return null;return[BigInt(m[1]||0)*d+BigInt(m[2]),d]}
+ m=t.replace(/,/g,"").match(/^(\d{1,9})(?:\.(\d{1,6}))?$/);if(!m)return null;const k=(m[2]||"").length;return[BigInt(m[1]+(m[2]||"")),10n**BigInt(k)]}
+function simplify(s){const T=s.split(":").map(term);if(T.length<2||T.length>4||T.some(x=>!x||!x[0]))return null;
+ const L=T.reduce((a,x)=>a*x[1]/gcd(a,x[1]),1n),W=T.map(x=>x[0]*(L/x[1])),g=W.reduce(gcd);
+ return{whole:W.join(" : "),g:g,ans:W.map(x=>x/g).join(" : ")}}
+function sim(){const r=simplify($("sr").value);
+ $("so").textContent=r?"As whole numbers: "+r.whole+"\nDivide by "+r.g+"\nSimplest form: "+r.ans:"Type 2 to 4 parts with : between them, none of them zero."}
+function parts(){const a=term($("am").value),r=$("pr").value.split(":").map(term);
+ $("bar").innerHTML="";const o=$("sh");
+ if(!a||!a[0]||r.length<2||r.length>4||r.some(x=>!x||!x[0])){o.textContent="Type an amount and 2 to 4 parts, for example 60000 and 5:3:2.";return}
+ const A=Number(a[0])/Number(a[1]),R=r.map(x=>Number(x[0])/Number(x[1])),S=R.reduce((x,y)=>x+y,0),col=["#0B5D3B","#C0392B","#1F5FA8","#8E5B00"];
+ R.forEach((p,i)=>{const s=document.createElement("span");s.style.width=p/S*100+"%";s.style.background=col[i];s.textContent=show(p);$("bar").appendChild(s)});
+ const exact=x=>Math.abs(x*100-Math.round(x*100))<1e-6,sign=x=>exact(x)?"= ":"≈ ";
+ o.textContent="Parts: "+R.map(show).join(" + ")+" "+sign(S)+show(S)+"\nOne part "+sign(A/S)+show(A/S)+"\n"+R.map((p,i)=>"Share "+(i+1)+" "+sign(A*p/S)+show(A*p/S)).join("\n")}
+function fx(){const v=["pa","pb","pc"].map(i=>term($(i).value)),o=$("px");
+ if(v.some(x=>!x||!x[0])){o.textContent="Type three numbers that are not zero.";return}
+ const [a,b,c]=v.map(x=>Number(x[0])/Number(x[1])),x=b*c/a,ex=Math.abs(x*100-Math.round(x*100))<1e-6;
+ o.textContent=show(a)+" × x = "+show(b)+" × "+show(c)+"\nx = "+show(b*c)+" ÷ "+show(a)+"\nx "+(ex?"= ":"≈ ")+show(x)}
+$("sr").oninput=sim;$("am").oninput=$("pr").oninput=parts;$("pa").oninput=$("pb").oninput=$("pc").oninput=fx;sim();parts();fx();
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+pick("g1q","g1b","g1o",["1 : 2","2 : 3","3 : 4","4 : 5","5 : 2"],[["12 : 18",1],["40 : 50",3],["75 : 100",2],["30 min : 1 hour",0],["100 : 40",4],["1/2 : 2/3",2],["500 g : 1 kg",0],["48 : 60",3]]);
+pick("g2q","g2b","g2o",["4","10","15","21","30"],[["x : 8 = 1 : 2",0],["3 : 5 = 9 : x",2],["2 : 7 = 6 : x",3],["x : 6 = 5 : 3",1],["42 : 36 = 35 : x",4],["9 : x = 27 : 12",0]]);
+quiz("q2","s2",[["A ratio compares quantities in…",["different units","the same unit"],1],["25 : 100 in simplest form:",["1 : 4","4 : 1"],0],["2 m : 50 cm =",["1 : 25","4 : 1"],1],["1/2 : 1/3 =",["3 : 2","2 : 3"],0],["Share 100 in 7 : 3. The larger share:",["30","70"],1],["If a : b = c : d then…",["a × d = b × c","a × b = c × d"],0],["3 pens cost 1,500. 7 pens cost:",["3,000","3,500"],1],["Third proportional of 2 and 6:",["18","12"],0],["Scale 1 : 100,000. 3 cm is…",["30 km","3 km"],1],["1 : 5 as a percentage:",["20%","15%"],0]]);
+</script>
+</body>
+</html>
