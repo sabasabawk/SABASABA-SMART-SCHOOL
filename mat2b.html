@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 2B: Inequalities and Absolute Value</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style></head>
+<body>
+<header>
+<div style="font-size:40px">⚖️ 📏</div>
+<h1>Inequalities and Absolute Value</h1>
+<p>Mathematics • Form One • Chapter 2B</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The bus that could not leave</h2>
+<div id="story"><p>A bus had a notice: "Maximum 30 passengers." The conductor counted 30 and called for one more.</p><p>A traffic officer stopped him. "Maximum 30 means 30 <b>or fewer</b>."</p><p>Juma, sitting by the window, wrote in his book: p ≤ 30. "So that is what the sign in Mathematics means!"</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ read and write inequality signs<br>✅ show inequalities on a number line<br>✅ handle negative numbers correctly<br>✅ find absolute values and use them in daily life</p></section>
+
+<section><h2>1. The five signs ✍🏾</h2>
+<table><tr><th>Sign</th><th>Read as</th><th>Words in questions</th></tr><tr><td>&lt;</td><td>less than</td><td>below, fewer than</td></tr><tr><td>&gt;</td><td>greater than</td><td>above, more than</td></tr><tr><td>≤</td><td>less than or equal to</td><td><b>at most</b>, maximum, not more than</td></tr><tr><td>≥</td><td>greater than or equal to</td><td><b>at least</b>, minimum, not less than</td></tr><tr><td>≠</td><td>not equal to</td><td>different from</td></tr></table><p class="tip">🐊 The hungry crocodile opens its mouth to the <b>bigger</b> number: 9 &gt; 4.</p><p class="warn">⚠️ <b>Exam trap:</b> "at least 18" means x ≥ 18, not x ≤ 18.</p></section>
+
+<section><h2>2. Comparing numbers 🔍</h2>
+<h3>⚡ Decimals: give them the same length</h3><div class="calc">3.7244  and  3.724
+3.7244  and  3.7240
+44 > 40, so 3.7244 > 3.724</div><h3>⚡ Negatives: the order flips</h3><div class="calc">9 > 4   but   −9 < −4</div><p>Think of money: owing 9,000 is worse than owing 4,000.</p></section>
+
+<section><h2>3. The golden rule 🥇</h2>
+<div id="gold" class="mail"><p>When you multiply or divide both sides by a <b>negative</b> number, the inequality sign <b>reverses</b>.</p></div><button class="play" data-say="gold">🔊 Listen</button>
+<p>Start with <b>2 &lt; 6</b>. Tap and watch the sign.</p><div class="two"><button data-m="3">× 3</button><button data-m="-1">× (−1)</button><button data-m="0.5">÷ 2</button><button data-m="-0.5">÷ (−2)</button></div><div id="flip" class="calc">2 &lt; 6</div></section>
+
+<section><h2>4. Number line builder 🛠️</h2>
+<p>⚪ <b>Open circle</b>: number not included (&lt; or &gt;).<br>⚫ <b>Closed circle</b>: number included (≤ or ≥).</p><select id="kind" aria-label="inequality type"><option value="gt">x &gt; a</option><option value="ge">x ≥ a</option><option value="lt">x &lt; a</option><option value="le">x ≤ a</option><option value="oo">a &lt; x &lt; b</option><option value="cc">a ≤ x ≤ b</option><option value="oc" selected>a &lt; x ≤ b</option><option value="co">a ≤ x &lt; b</option></select><div class="two"><div><label for="na">a</label><input id="na" value="-2"></div><div id="bbox"><label for="nb">b</label><input id="nb" value="3"></div></div><div id="nl"></div><div id="words" class="calc"></div><p class="tip">💡 <b>Count integers</b> from a to b, both included: b − a + 1. From −2 to 6 there are 6 − (−2) + 1 = <b>9</b>.</p></section>
+
+<section><h2>5. Absolute value 📍</h2>
+<div id="abs" class="mail"><p>The <b>absolute value</b> of a number is its distance from zero on the number line. Distance is never negative.</p></div><button class="play" data-say="abs">🔊 Listen</button>
+<div class="calc">|5| = 5      |−5| = 5      |0| = 0
+
+|x| = x    if x ≥ 0
+|x| = −x   if x < 0</div><h3>⚡ Three tricks</h3><details><summary>1. Bars work like brackets: finish inside first</summary><div><div class="calc">|2 − 6| = |−4| = 4
+✘ not |2| − |6| = −4</div></div></details>
+<details><summary>2. A minus outside stays outside</summary><div><div class="calc">−|−34| = −(34) = −34</div></div></details>
+<details><summary>3. Distance between two numbers = |a − b|</summary><div><div class="calc">From −3 to 5:
+|−3 − 5| = |−8| = 8 units</div></div></details>
+</section>
+
+<section><h2>6. "Varies by" problems 🎯</h2>
+<p>Smallest = middle value <b>−</b> change. Largest = middle value <b>+</b> change.</p><div class="calc">A loaf weighs 400 g, varying by 8 g.
+Lightest = 400 − 8 = 392 g
+Heaviest = 400 + 8 = 408 g
+So |m − 400| ≤ 8</div></section>
+
+<section><h2>7. Games 🎮</h2>
+<h3>True or false?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Find the value</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>8. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. List the integers with −3 &lt; x ≤ 4.</summary><div><p>−2, −1, 0, 1, 2, 3, 4 (seven integers)</p></div></details>
+<details><summary>2. Which is greater: −0.7 or −0.65?</summary><div><p>Same length: −0.70 and −0.65. So <b>−0.65</b> is greater.</p></div></details>
+<details><summary>3. Find |−8| − |3 − 9|.</summary><div><p>8 − 6 = 2</p></div></details>
+<details><summary>4. Find −|−15| + |4 × (−2)|.</summary><div><p>−15 + 8 = −7</p></div></details>
+<details><summary>5. Find |3/4 − 5/6|.</summary><div><p>|9/12 − 10/12| = 1/12</p></div></details>
+<details><summary>6. Juma has 90,000 shillings. He spends 12,000 each week and wants at least 25,000 left. For how many full weeks can he spend?</summary><div><p>90,000 − 12,000w ≥ 25,000<br>12,000w ≤ 65,000<br>w ≤ 5.4…, so <b>5 weeks</b> (30,000 left)</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ List the odd numbers with 3 &lt; x ≤ 11.<br>▫️ Draw x &lt; −1 or x ≥ 2 on a number line.<br>▫️ Insert &lt; or &gt;: (−3) × (−4) ☐ 2 × (−4).<br>▫️ Find |2 − 9| + |−4|.<br>▫️ A journey of 45 km varies by 2.5 km. Find the shortest and longest.</p><details><summary>Check your answers</summary><div><p>5, 7, 9, 11<br>Open circle at −1, arrow left; closed circle at 2, arrow right<br>&gt; (12 &gt; −8)<br>11<br>42.5 km and 47.5 km</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const m=+b.dataset.m,L=2*m,R=6*m,f=x=>x<0?"−"+Math.abs(x):""+x;
+ $("flip").textContent="2 < 6\n"+b.textContent+"\n"+f(L)+(L<R?" < ":" > ")+f(R)+"\n"+(m<0?"🔄 Negative: the sign reversed!":"✔️ Positive: the sign stays.")});
+const num=v=>/^-?\d{1,2}(\.\d)?$/.test(v.trim())?+v:null,f=x=>x<0?"−"+Math.abs(x):""+x;
+function nl(){const k=$("kind").value,two=k.length===2&&!["gt","ge","lt","le"].includes(k),a=num($("na").value),b=two?num($("nb").value):a;
+ $("bbox").style.visibility=two?"visible":"hidden";$("nl").innerHTML="";const W=$("words");
+ if(a===null||b===null){W.textContent="Type numbers from −99 to 99 (one decimal place at most).";return}
+ if(two&&!(a<b)){W.textContent="a must be smaller than b.";return}
+ if(b-a>20){W.textContent="Keep a and b within 20 of each other.";return}
+ const lo=Math.floor(a)-3,hi=Math.ceil(b)+3,X=x=>20+(x-lo)/(hi-lo)*320,step=hi-lo>12?2:1;
+ let s='<svg viewBox="0 0 360 90" role="img" aria-label="number line"><line x1="5" y1="55" x2="355" y2="55" stroke="#12291f" stroke-width="2"/>';
+ for(let n=lo;n<=hi;n++){s+='<line x1="'+X(n)+'" y1="50" x2="'+X(n)+'" y2="60" stroke="#12291f"/>';if((n-lo)%step===0)s+='<text x="'+X(n)+'" y="80" text-anchor="middle" font-size="13">'+f(n)+'</text>'}
+ const left=k==="lt"||k==="le",right=k==="gt"||k==="ge",x1=left?8:X(a),x2=right?352:X(b);
+ s+='<line x1="'+x1+'" y1="30" x2="'+x2+'" y2="30" stroke="#C0392B" stroke-width="5"/>';
+ if(left)s+='<path d="M4 30 L18 21 L18 39 Z" fill="#C0392B"/>';
+ if(right)s+='<path d="M356 30 L342 21 L342 39 Z" fill="#C0392B"/>';
+ const dot=(x,c)=>'<circle cx="'+X(x)+'" cy="30" r="8" fill="'+(c?"#C0392B":"#fff")+'" stroke="#C0392B" stroke-width="3"/>';
+ const ca={gt:0,ge:1,lt:0,le:1,oo:0,cc:1,oc:0,co:1}[k],cb={oo:0,cc:1,oc:1,co:0}[k];
+ s+=dot(a,ca);if(two)s+=dot(b,cb);$("nl").innerHTML=s+"</svg>";
+ const S={gt:"x > "+f(a),ge:"x ≥ "+f(a),lt:"x < "+f(a),le:"x ≤ "+f(a),oo:f(a)+" < x < "+f(a===b?a:b),cc:f(a)+" ≤ x ≤ "+f(b),oc:f(a)+" < x ≤ "+f(b),co:f(a)+" ≤ x < "+f(b)}[k];
+ const inc=c=>c?"included":"not included";let t=S+"\n"+f(a)+" is "+inc(ca);if(two)t+=", "+f(b)+" is "+inc(cb);
+ const first=ca?Math.ceil(a):Math.floor(a)+1,last=cb?Math.floor(b):Math.ceil(b)-1;
+ if(two){const L=[];for(let n=first;n<=last;n++)L.push(f(n));t+="\nIntegers ("+L.length+"): "+(L.join(", ")||"none")}
+ else if(right)t+="\nIntegers: "+[0,1,2].map(i=>f(first+i)).join(", ")+", …";
+ else{const e=ca?Math.floor(a):Math.ceil(a)-1;t+="\nIntegers: …, "+[2,1,0].map(i=>f(e-i)).join(", ")}
+ W.textContent=t}
+$("kind").onchange=$("na").oninput=$("nb").oninput=nl;nl();
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+pick("g1q","g1b","g1o",["True","False"],[["−250 < −150",0],["2 ≤ −2",1],["5 > −2",0],["−8 ≥ −4",1],["6 ≥ 6",0],["|−7| < 0",1],["−|3| = |−3|",1],["0.5 > 0.45",0]]);
+pick("g2q","g2b","g2o",["−6","0","4","6","10"],[["|−10|",4],["|2 − 8|",3],["−|−6|",0],["|7 − 7|",1],["|−12| − |8|",2],["|−2| × |3|",3]]);
+quiz("q2","s2",[["'At most 40' means…",["x ≤ 40","x ≥ 40"],0],["A closed circle means the number is…",["not included","included"],1],["Multiply −3 < 5 by −2:",["6 > −10","6 < −10"],0],["Which is greater?",["−12","−5"],1],["|−9| =",["9","−9"],0],["|4 − 11| =",["−7","7"],1],["Integers with 1 < x < 5:",["2, 3, 4","1, 2, 3, 4, 5"],0],["Distance from −4 to 3:",["1","7"],1],["|x| can be…",["zero or positive","negative"],0],["500 g varying by 10 g: the lightest is…",["510 g","490 g"],1]]);
+</script>
+</body>
+</html>
