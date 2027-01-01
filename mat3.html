@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 3: Approximations</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.big-n{font-size:28px;font-family:monospace;letter-spacing:2px;text-align:center;overflow-wrap:anywhere}.big-n b{background:#FFC83D;border-radius:4px}.big-n i{color:#C0392B;font-style:normal;font-weight:bold;text-decoration:underline}.big-n s{color:#999;text-decoration:none}.big-n mark{background:#bfe8cc}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🎯 ≈</div>
+<h1>Approximations</h1>
+<p>Mathematics • Form One • Chapter 3</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Do I have enough money?</h2>
+<div id="story"><p>Neema went to the market with 20,000 shillings. She wanted rice for 6,900, fish for 7,950 and oil for 4,100.</p><p>The seller reached for his calculator. Neema smiled: "About 7,000, and 8,000, and 4,000. That is <b>about 19,000</b>. I have enough."</p><p>The calculator said 18,950. Neema was already packing her basket.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ round off by place value<br>✅ round off to decimal places<br>✅ count and use significant figures<br>✅ estimate answers quickly and spot wrong ones</p></section>
+
+<section><h2>1. What is approximation? ≈</h2>
+<div id="mean" class="mail"><p><b>Approximation</b> means finding a number close to the exact value that is easier to use. The sign <b>≈</b> means "is approximately equal to".</p></div><button class="play" data-say="mean">🔊 Listen</button>
+<div class="calc">18,950 ≈ 19,000</div><p>The <b>rounding digit</b> is the last digit you keep. The digit just after it decides what happens.</p></section>
+
+<section><h2>2. The rounding rule 🥇</h2>
+<table><tr><th>After the rounding digit</th><th>What to do</th></tr><tr><td><b>0, 1, 2, 3, 4</b></td><td>keep it</td></tr><tr><td><b>6, 7, 8, 9</b></td><td>add 1</td></tr><tr><td><b>5</b> followed by any non-zero digit</td><td>add 1</td></tr><tr><td><b>5</b> alone or followed only by zeros</td><td>make it <b>even</b>: add 1 if odd, keep if even</td></tr></table><p class="tip">💡 <b>Memory trick for a lonely 5:</b> "Odd goes up, even stays put."</p><div class="calc">2.635 → 2.64   (3 is odd)
+6.645 → 6.64   (4 is even)
+6.6451 → 6.65  (something after 5)</div><p class="warn">⚠️ Many calculators and some other books always round 5 up. In your Form One exam, use the rule above (TIE textbook).</p></section>
+
+<section><h2>3. Rounding machine 🛠️</h2>
+<p>Type any number and choose how to round it. Watch the <b>yellow</b> rounding digit and the <i style="color:#C0392B">red</i> digit that decides.</p><label for="rn">Number</label><input id="rn" value="38.6450" inputmode="decimal"><select id="how" aria-label="round to"><option value="p3">nearest thousand</option><option value="p2">nearest hundred</option><option value="p1">nearest ten</option><option value="p0">nearest one (whole number)</option><option value="d1">1 decimal place</option><option value="d2" selected>2 decimal places</option><option value="d3">3 decimal places</option><option value="s1">1 significant figure</option><option value="s2">2 significant figures</option><option value="s3">3 significant figures</option><option value="s4">4 significant figures</option></select><div id="show" class="big-n"></div><div id="why" class="calc"></div></section>
+
+<section><h2>4. Place value and decimal places 🔢</h2>
+<h3>Whole-number places: fill with zeros</h3><div class="calc">nearest hundred:
+591,622 → 591,600
+
+nearest thousand:
+63,504 → 64,000</div><h3>Decimal places: drop the rest</h3><div class="calc">0.97381 → 3 decimal places = 0.974</div><p class="tip">💡 <b>The cut trick:</b> draw a line after the place you need, then look only at the first digit past the line (and check for more digits when it is 5).</p><div class="calc">6.23|58  →  6.24</div><p class="warn">⚠️ Do not round step by step. 2.349 to 1 decimal place is <b>2.3</b>. Rounding first to 2.35 and then to 2.4 is wrong.</p></section>
+
+<section><h2>5. Significant figures ⭐</h2>
+<div id="sf" class="mail"><p><b>Significant figures</b> are the digits that show how precise a number is. Count from the left.</p></div><button class="play" data-say="sf">🔊 Listen</button>
+<table><tr><th>Digit</th><th>Counts?</th><th>Example</th></tr><tr><td>1 to 9</td><td>✅ always</td><td>4.72 → 3</td></tr><tr><td>zero between them</td><td>✅</td><td>602 → 3</td></tr><tr><td>zeros in front</td><td>❌ never</td><td>0.025 → 2</td></tr><tr><td>zeros at the end of a decimal</td><td>✅</td><td>0.6700 → 4</td></tr><tr><td>zeros at the end of a whole number</td><td>❌</td><td>72,000 → 2</td></tr><tr><td>end zeros in a measurement</td><td>✅ (textbook rule)</td><td>300 g → 3</td></tr></table><p class="tip">⚡ <b>Trick:</b> walk from the left to the first non-zero digit. Start counting there.</p><h3>Counter 🔎</h3><input id="cn" value="0.004050" inputmode="decimal" aria-label="number to count"><label><input type="checkbox" id="meas" style="width:auto"> It is a measurement (has a unit such as m or g)</label><div id="cshow" class="big-n"></div><div id="cwhy" class="calc"></div><h3>Keep the size!</h3><div class="calc">38,176 to 1 significant figure
+= 40,000   ✔
+= 4        ✘ (much too small)</div></section>
+
+<section><h2>6. Estimating calculations ⚡</h2>
+<p>Round first, then calculate in your head. Choose numbers that are <b>easy to work with</b>.</p><details><summary>Multiply: 38 × 71</summary><div><div class="calc">≈ 40 × 70 = 2,800     (exact: 2,698)</div></div></details>
+<details><summary>Divide: 256.5 ÷ 63.5</summary><div><div class="calc">≈ 256 ÷ 64 = 4        (exact: 4.04…)</div></div></details>
+<details><summary>Fraction: (58.34 × 109.8) ÷ (2.23 × 47.56)</summary><div><div class="calc">≈ (60 × 110) ÷ (2 × 50)
+= 6,600 ÷ 100 = 66</div></div></details>
+<details><summary>Square root: √35.82</summary><div><div class="calc">36 is a perfect square
+√35.82 ≈ √36 = 6</div></div></details>
+<h3>Zero tricks</h3><div class="calc">400 × 3,000:  4 × 3 = 12, add 5 zeros
+              = 1,200,000
+8,000 ÷ 200:  cancel 2 zeros
+              = 80 ÷ 2 = 40</div><p class="tip">🕵🏾 <b>Check your calculator:</b> if it says 38 × 71 = 26,980, your estimate of 2,800 tells you a digit is wrong.</p></section>
+
+<section><h2>7. Real life: think before you round 📦</h2>
+<p>251 pencils go into boxes of 7.</p><div class="calc">251 ÷ 7 = 35 remainder 6
+Full boxes: 35 (6 left over)
+Boxes needed: 36</div><p>The same division gives two answers. Read the question: <b>full</b> boxes → round down; boxes <b>needed</b> → round up.</p></section>
+
+<section><h2>8. Games 🎮</h2>
+<h3>How many significant figures?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Best estimate</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>9. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. Round 856,145 to the nearest thousand.</summary><div><p>The digit after 6 is 1, so keep: <b>856,000</b></p></div></details>
+<details><summary>2. Round 2,500,000 to the nearest million.</summary><div><p>A lonely 5 after an even 2: <b>2,000,000</b></p></div></details>
+<details><summary>3. Round 1.88500 to 2 decimal places.</summary><div><p>8 is even and only zeros follow the 5: <b>1.88</b></p></div></details>
+<details><summary>4. Write 0.0078349 to 3 significant figures.</summary><div><p>Start at 7: 7, 8, 3; next is 4: <b>0.00783</b></p></div></details>
+<details><summary>5. Work out 0.3143 × 6.06 to 3 significant figures.</summary><div><p>1.904658 ≈ <b>1.90</b> (keep the zero: it is the 3rd figure)</p></div></details>
+<details><summary>6. A shop sells 192 shirts at 5,950 shillings each. Estimate the money.</summary><div><p>200 × 6,000 = <b>1,200,000</b> shillings (exact: 1,142,400)</p></div></details>
+<details><summary>7. Estimate the number of 46 cm × 46 cm tiles for a floor 3.84 m × 2.98 m.</summary><div><p>Tile ≈ 0.5 m × 0.5 m. Floor ≈ 4 m × 3 m.<br>8 × 6 = <b>48 tiles</b> (rough estimate).<br>⚠️ To buy tiles, count with real sizes: 9 × 7 = <b>63</b> tiles when cut pieces are not reused.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Round 17,501 to the nearest thousand.<br>▫️ Round 0.2475 to 3 decimal places.<br>▫️ How many significant figures are in 0.001010?<br>▫️ Write 24,582 to 2 significant figures.<br>▫️ Estimate (42.3 × 2.81) ÷ 20.5.<br>▫️ Project: measure round the top of 5 tins with a thread, divide by the width across, and find the average. How close to 3.14 are you?</p><details><summary>Check your answers</summary><div><p>18,000<br>0.248<br>4<br>25,000<br>(40 × 3) ÷ 20 = 6</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const parse=v=>{v=v.replace(/[,\s]/g,"");return /^(\d+(\.\d*)?|\.\d+)$/.test(v)&&v.replace(".","").length<=15?v:null};
+const commas=s=>{const p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,",");return p.join(".")};
+const T=n=>10n**BigInt(n);
+function fmt(q,p){let s=q.toString();if(p>=0)return commas(q?s+"0".repeat(p):"0");s=s.padStart(1-p,"0");return commas(s.slice(0,p)+"."+s.slice(p))}
+function round(v,how){
+ const dot=v.indexOf("."),k=dot<0?0:v.length-dot-1,D=BigInt(v.replace(".","")||"0"),n=+how.slice(1);
+ let p;if(how[0]==="p")p=n;else if(how[0]==="d")p=-n;else{if(!D)return null;p=D.toString().length-1-k-n+1}
+ const m=Math.max(k,-p),N=D*T(m-k),U=T(p+m);let q=N/U;const r=N%U;
+ const kept=q%10n,next=U>1n?r/(U/10n):0n,more=U>1n&&r%(U/10n)>0n;
+ let up=false,why;
+ if(next<5n){why="The next digit is "+next+" (0 to 4): keep "+kept+"."}
+ else if(next>5n){up=true;why="The next digit is "+next+" (6 to 9): add 1 to "+kept+"."}
+ else if(more){up=true;why="The next digit is 5 with a non-zero digit after it: add 1 to "+kept+"."}
+ else if(q%2n){up=true;why="Lonely 5, and "+kept+" is odd: add 1."}
+ else why="Lonely 5, and "+kept+" is even: keep it.";
+ if(up)q++;
+ if(how[0]==="s"&&q.toString().length>n){q/=10n;p++}
+ return{ans:fmt(q,p),why:why,m:m,N:N,at:p,U:U}}
+function mark(v,how){
+ const dot=v.indexOf("."),int=(dot<0?v:v.slice(0,dot))||"0",dec=dot<0?"":v.slice(dot+1),D=BigInt(v.replace(".","")||"0"),n=+how.slice(1);
+ const p=how[0]==="p"?n:how[0]==="d"?-n:D.toString().length-1-dec.length-n+1;
+ const L=Math.max(int.length,p+1),R=Math.max(dec.length,1-p);let out="";
+ for(let e=L-1;e>=-R;e--){if(e===-1)out+=".";
+  let d=e>=0?int[int.length-1-e]:dec[-e-1];if(d===undefined)d="0";
+  out+=e===p?"<b>"+d+"</b>":e===p-1?"<i>"+d+"</i>":d}
+ return out.replace(/\.$/,"")}
+function machine(){const v=parse($("rn").value),how=$("how").value,x=v===null?null:round(v,how);
+ if(!x){$("show").innerHTML="";$("why").textContent=v===null?"Type a positive number (up to 15 digits).":"Zero has no significant figures. Type another number.";return}
+ $("show").innerHTML=mark(v,how);$("why").textContent=x.why+"\nAnswer: "+commas(v)+" ≈ "+x.ans}
+$("rn").oninput=$("how").onchange=machine;machine();
+function count(v,meas){const dig=v.replace(".",""),first=dig.search(/[1-9]/);if(first<0)return null;
+ let last=dig.length-1;if(v.indexOf(".")<0&&!meas)while(dig[last]==="0")last--;
+ return{n:last-first+1,first:first,last:last}}
+function counter(){const v=parse($("cn").value),c=v===null?null:count(v,$("meas").checked);
+ if(!c){$("cshow").innerHTML="";$("cwhy").textContent="Type a number that is not zero.";return}
+ let i=0,out="";for(const ch of v){if(ch===".")out+=".";else{out+=i>=c.first&&i<=c.last?"<mark>"+ch+"</mark>":"<s>"+ch+"</s>";i++}}
+ $("cshow").innerHTML=out;$("cwhy").textContent="Significant figures: "+c.n+"\nGreen digits count. Grey zeros only hold the place."}
+$("cn").oninput=$("meas").onchange=counter;counter();
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+pick("g1q","g1b","g1o",["1","2","3","4","5"],[["602",2],["0.025",1],["72,000",1],["0.6700",3],["10.000",4],["0.00002",0],["2.3004",4],["0.0804",2]]);
+pick("g2q","g2b","g2o",["4","40","400","4,000"],[["19.8 × 20.3",2],["8,095 ÷ 2.02",3],["√15.9",0],["798 ÷ 19.6",1],["0.52 × 81",1],["49.7 × 78.6",3]]);
+quiz("q2","s2",[["The sign ≈ means…",["is not equal to","is approximately equal to"],1],["274 to the nearest ten:",["270","280"],0],["17.82 to the nearest one:",["18","17"],0],["3.485 to 2 decimal places:",["3.49","3.48"],1],["0.65 to 1 decimal place:",["0.6","0.7"],0],["1.2751 to 2 decimal places:",["1.27","1.28"],1],["4.996 to 2 decimal places:",["5.00","4.99"],0],["0.040 has how many significant figures?",["1","2"],1],["5,834,875 to 1 significant figure:",["6,000,000","6"],0],["Best estimate of 61 ÷ 2.9:",["2","20"],1]]);
+</script>
+</body>
+</html>
