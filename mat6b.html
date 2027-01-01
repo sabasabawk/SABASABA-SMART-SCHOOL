@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 6B: Graphs and Simultaneous Equations</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style></head>
+<body>
+<header>
+<div style="font-size:40px">📈 ✖️</div>
+<h1>Graphs and Simultaneous Equations</h1>
+<p>Mathematics • Form One • Chapter 6B</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Who will catch up?</h2>
+<div id="story"><p>Asha already had 2,000 shillings and saved <b>500</b> every week. Juma had nothing, but he saved <b>1,000</b> every week.</p><p>"You will never catch me," laughed Asha.</p><p>Juma drew two lines on graph paper. They <b>crossed at week 4</b>. "In week 4 we both have 4,000," he said. "After that, I am ahead."</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ draw a line using a table of values<br>✅ draw a line using intercepts<br>✅ solve simultaneous equations by graph<br>✅ recognise lines that never meet</p></section>
+
+<section><h2>1. Table of values 📋</h2>
+<div id="tab" class="mail"><p>Make y the subject, choose some values of x, work out y, plot the points and join them with a ruler.</p></div><button class="play" data-say="tab">🔊 Listen</button>
+<div class="calc">x + y = 1  →  y = −x + 1</div><table><tr><th>x</th><td>−2</td><td>−1</td><td>0</td><td>1</td><td>2</td></tr><tr><th>y</th><td>3</td><td>2</td><td>1</td><td>0</td><td>−1</td></tr></table><p class="tip">⚡ Two points draw a line, but plot <b>three</b>. If they are not straight, one is wrong.</p></section>
+
+<section><h2>2. The intercept shortcut ✂️</h2>
+<p>Often the fastest way: find where the line cuts each axis.</p><div class="calc">−2x + 5y = 10
+Put x = 0:  5y = 10   →  (0, 2)
+Put y = 0:  −2x = 10  →  (−5, 0)</div><p class="warn">⚠️ A line through (0, 0), such as y = 2x, gives only one intercept point. Use another value of x.</p></section>
+
+<section><h2>3. Graph maker 🛠️</h2>
+<p>ax + by = c</p><div class="three"><div><label for="ga">a</label><input id="ga" value="2"></div><div><label for="gb">b</label><input id="gb" value="3"></div><div><label for="gc">c</label><input id="gc" value="6"></div></div><div id="gg"></div><div id="gw" class="calc"></div></section>
+
+<section><h2>4. Solving by graph ✖️</h2>
+<div id="int" class="mail"><p>Draw both lines on the same graph. The point where they <b>cross</b> is the solution, because it lies on both lines.</p></div><button class="play" data-say="int">🔊 Listen</button>
+<div class="calc">y = 2x − 1 and y = −x + 2
+cross at (1, 1)
+Check: 1 = 2(1) − 1 ✔
+       1 = −1 + 2  ✔</div><table><tr><th>The lines</th><th>Solutions</th></tr><tr><td>cross once</td><td>one</td></tr><tr><td>parallel</td><td>none</td></tr><tr><td>the same line</td><td>very many</td></tr></table></section>
+
+<section><h2>5. Two-line solver 🛠️</h2>
+<p><b>Line 1 (green):</b> ax + by = c</p><div class="three"><div><label for="sa">a</label><input id="sa" value="1"></div><div><label for="sb">b</label><input id="sb" value="1"></div><div><label for="sc">c</label><input id="sc" value="1"></div></div><p><b>Line 2 (red):</b> dx + ey = f</p><div class="three"><div><label for="sd">d</label><input id="sd" value="1"></div><div><label for="se">e</label><input id="se" value="-3"></div><div><label for="sf">f</label><input id="sf" value="3"></div></div><div id="tg"></div><div id="tw" class="calc"></div></section>
+
+<section><h2>6. Exam marks you must not lose 🥇</h2>
+<p>✅ Use a sharp pencil and a ruler.<br>✅ Label both axes and each line.<br>✅ Use an equal scale along each axis.<br>✅ Write the answer as x = …, y = …<br>✅ Check it in <b>both</b> equations.</p></section>
+
+<section><h2>7. Game 🎮</h2>
+<h3>How many solutions?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>8. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. Complete y = 2x − 1 for x = −1, 0, 1, 2.</summary><div><p>y = <b>−3, −1, 1, 3</b></p></div></details>
+<details><summary>2. Find the intercepts of 2x + 3y = 12.</summary><div><p><b>(6, 0) and (0, 4)</b></p></div></details>
+<details><summary>3. Solve by graph: x + y = 6 and x − y = 2.</summary><div><p>The lines cross at (4, 2): <b>x = 4, y = 2</b></p></div></details>
+<details><summary>4. Solve by graph: y = 2x + 1 and y = −x + 4.</summary><div><p><b>x = 1, y = 3</b></p></div></details>
+<details><summary>5. What happens with y = 3x − 2 and y = 3x + 1?</summary><div><p>Same gradient, different intercepts: parallel, <b>no solution</b></p></div></details>
+<details><summary>6. 2 oranges and 3 mangoes cost 1,900. 4 oranges and 1 mango cost 1,300. Find each price.</summary><div><p>2x + 3y = 1,900 and 4x + y = 1,300 cross at (200, 500).<br><b>Orange 200, mango 500</b></p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Find the intercepts of x + 2y = 8.<br>▫️ Draw y = x + 2 and y = 4 − x. Where do they cross?<br>▫️ How many solutions: x + y = 5 and x + y = 2?<br>▫️ Project: draw a map of your school on an xy-plane. Give the coordinates of the office, library and water tap.</p><details><summary>Check your answers</summary><div><p>(8, 0) and (0, 4)<br>(1, 3)<br>none (parallel)</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const G=(a,b)=>b?G(b,a%b):(a<0n?-a:a);
+const F=(n,d=1n)=>{if(d<0n){n=-n;d=-d}const g=G(n,d)||1n;return[n/g,d/g]};
+const add=(x,y)=>F(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),neg=x=>[-x[0],x[1]],sub=(x,y)=>add(x,neg(y)),div=(x,y)=>F(x[0]*y[1],x[1]*y[0]),mul=(x,y)=>F(x[0]*y[0],x[1]*y[1]);
+const read=i=>{const m=$(i).value.trim().replace("−","-").match(/^(-?)(\d{1,6})(?:\.(\d{1,3}))?$/);if(!m)return null;const k=(m[3]||"").length;return F(BigInt(m[1]+m[2]+(m[3]||"")),10n**BigInt(k))};
+const S=x=>(x[0]<0n?"−":"")+(x[0]<0n?-x[0]:x[0])+(x[1]>1n?"/"+x[1]:"");
+
+const N=x=>Number(x[0])/Number(x[1]);
+function grid(id,R,o){R=Math.max(6,Math.ceil(R));const X=v=>180+v*165/R,Y=v=>180-v*165/R,st=Math.max(1,Math.ceil(R/6));
+ let s='<svg viewBox="0 0 360 360" role="img" aria-label="coordinate graph" style="background:#fff;border-radius:10px"><clipPath id="c'+id+'"><rect x="15" y="15" width="330" height="330"/></clipPath>';
+ const ln=(a,b,c,d,col,w)=>'<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+col+'" stroke-width="'+w+'"/>';
+ const tx=(x,y,t,an,col,sz)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+an+'" font-size="'+(sz||12)+'" fill="'+(col||"#12291f")+'"'+(sz?' stroke="#fff" stroke-width="4" paint-order="stroke"':'')+'>'+t+'</text>';
+ const m=v=>v<0?"−"+-v:""+v;
+ if(R<=20)for(let v=-R;v<=R;v++)s+=ln(X(v),15,X(v),345,"#dbe9e0",1)+ln(15,Y(v),345,Y(v),"#dbe9e0",1);
+ s+=ln(8,180,352,180,"#12291f",1.5)+ln(180,8,180,352,"#12291f",1.5)+tx(354,172,"x","end")+tx(190,14,"y","start")+tx(174,194,"0","end");
+ for(let v=st;v<=R;v+=st)for(const k of[v,-v])s+=ln(X(k),176,X(k),184,"#12291f",1)+ln(176,Y(k),184,Y(k),"#12291f",1)+tx(X(k),196,m(k),"middle")+tx(173,Y(k)+4,m(k),"end");
+ s+='<g clip-path="url(#c'+id+')">';
+ (o.lines||[]).forEach(l=>{const[a,b,c,col]=l;if(b)s+=ln(X(-R),Y((c+a*R)/b),X(R),Y((c-a*R)/b),col,3);else s+=ln(X(c/a),15,X(c/a),345,col,3)});
+ (o.segs||[]).forEach(q=>{s+='<line x1="'+X(q[0])+'" y1="'+Y(q[1])+'" x2="'+X(q[2])+'" y2="'+Y(q[3])+'" stroke="#8E5B00" stroke-width="2" stroke-dasharray="6 4"/>'});
+ s+='</g>';
+ (o.pts||[]).forEach(p=>{s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="6" fill="'+(p[3]||"#C0392B")+'"/>';if(p[2])s+=tx(Math.min(Math.max(X(p[0])+8,20),270),Math.max(Y(p[1])-9,24),p[2],"start",p[3]||"#C0392B",15)});
+ $(id).innerHTML=s+"</svg>";return{R:R,el:$(id).querySelector("svg")}}
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const term=(k,v)=>(k[1]===1n&&(k[0]===1n||k[0]===-1n)?(k[0]<0n?"−":""):k[1]>1n?"("+S(k)+")":S(k))+v;
+function eq(a,b,c){let t="";if(a[0])t=term(a,"x");if(b[0]){if(t)t+=b[0]<0n?" − "+term(neg(b),"y"):" + "+term(b,"y");else t=term(b,"y")}return(t||"0")+" = "+S(c)}
+const pt=(x,y)=>"("+S(x)+", "+S(y)+")";
+
+const dec=x=>x[1]===1n?S(x):S(x)+" ≈ "+(N(x)<0?"−":"")+Math.abs(N(x)).toFixed(2);
+const small=v=>!v.includes(null)&&v.every(x=>Math.abs(N(x))<=10000);
+function cuts(a,b,c){const r=[];if(a[0])r.push([div(c,a),F(0n)]);if(b[0])r.push([F(0n),div(c,b)]);return r}
+function maker(){const v=["ga","gb","gc"].map(read),o=$("gw");$("gg").innerHTML="";
+ if(!small(v)||(!v[0][0]&&!v[1][0])){o.textContent="Type numbers; a and b cannot both be 0.";return}
+ const [a,b,c]=v;let t=eq(a,b,c)+"\n";const cs=cuts(a,b,c);
+ if(a[0])t+="\nx-intercept "+pt(cs[0][0],F(0n));if(b[0])t+="\ny-intercept "+pt(F(0n),div(c,b));
+ if(b[0]){t+="\n\nTable of values:";for(let x=-2;x<=2;x++)t+="\nx = "+S(F(BigInt(x)))+"   y = "+S(div(sub(c,mul(a,F(BigInt(x)))),b))}
+ else t+="\n\nUpright line: x is "+S(div(c,a))+" for every y.";
+ o.textContent=t;grid("gg",Math.max(0,...cs.flat().map(x=>Math.abs(N(x))))+1,{lines:[[N(a),N(b),N(c),"#0B5D3B"]],pts:cs.map(p=>[N(p[0]),N(p[1]),pt(p[0],p[1])])})}
+function two(){const v=["sa","sb","sc","sd","se","sf"].map(read),o=$("tw");$("tg").innerHTML="";
+ if(!small(v)||(!v[0][0]&&!v[1][0])||(!v[3][0]&&!v[4][0])){o.textContent="Type numbers; each line needs x or y.";return}
+ const [a,b,c,d,e,f]=v,det=sub(mul(a,e),mul(b,d)),lines=[[N(a),N(b),N(c),"#0B5D3B"],[N(d),N(e),N(f),"#C0392B"]];
+ let t="Line 1: "+eq(a,b,c)+"\nLine 2: "+eq(d,e,f)+"\n\n",pts=[],R=0;
+ if(det[0]){const x=div(sub(mul(c,e),mul(b,f)),det),y=div(sub(mul(a,f),mul(c,d)),det);
+  t+="They cross at "+pt(x,y)+"\nx = "+dec(x)+"\ny = "+dec(y);pts=[[N(x),N(y),pt(x,y),"#12291f"]];R=Math.max(Math.abs(N(x)),Math.abs(N(y)))+2}
+ else{const same=!sub(mul(a,f),mul(c,d))[0]&&!sub(mul(b,f),mul(c,e))[0];t+=same?"The same line: very many solutions.":"Parallel lines: no solution."}
+ cuts(a,b,c).concat(cuts(d,e,f)).forEach(p=>R=Math.max(R,Math.abs(N(p[0]))+1,Math.abs(N(p[1]))+1));
+ o.textContent=t;grid("tg",R,{lines:lines,pts:pts})}
+["ga","gb","gc"].forEach(i=>$(i).oninput=maker);["sa","sb","sc","sd","se","sf"].forEach(i=>$(i).oninput=two);maker();two();
+pick("g1q","g1b","g1o",["One","None","Very many"],[["y = 2x + 1  and  y = 2x − 3",1],["y = x  and  y = −x + 4",0],["x + y = 3  and  2x + 2y = 6",2],["y = 5  and  x = 2",0],["x − y = 1  and  x − y = 4",1],["y = 3x + 2  and  y = 4x + 2",0],["2y = 4x  and  y = 2x",2]]);
+quiz("q2","s2",[["The solution on a graph is where lines…",["cross","end"],0],["Parallel lines give",["one solution","no solution"],1],["For the x-intercept put",["y = 0","x = 0"],0],["y = 2x + 3 cuts the y-axis at",["(3, 0)","(0, 3)"],1],["x = 4 is a line that is",["upright","flat"],0],["y = −1 is a line that is",["upright","flat"],1],["Is (1, 1) on y = 2x − 1?",["yes","no"],0],["Is (2, 5) on y = x + 2?",["yes","no"],1],["x + y = 4 cuts the x-axis at",["(0, 4)","(4, 0)"],1],["A third plotted point is for",["checking","decoration"],0]]);
+</script>
+</body>
+</html>

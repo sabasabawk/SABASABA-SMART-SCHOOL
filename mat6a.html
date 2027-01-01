@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Chapter 6A: Points, Gradient and Equations</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style></head>
+<body>
+<header>
+<div style="font-size:40px">📍 ⛰️</div>
+<h1>Points, Gradient and Equations</h1>
+<p>Mathematics • Form One • Chapter 6A</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The new student's seat</h2>
+<div id="story"><p>Baraka joined the class late. The teacher said, "Your seat is <b>(3, 2)</b>."</p><p>He walked 2 rows across and sat down. A girl laughed: "That is <b>my</b> seat! You read it the wrong way."</p><p>"First walk <b>3 along</b>," said the teacher, "then <b>2 forward</b>. The order matters. That is coordinate geometry."</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ plot and read points<br>✅ name the quadrants<br>✅ calculate the gradient of a line<br>✅ find the equation of a straight line<br>✅ find x and y-intercepts</p></section>
+
+<section><h2>1. The xy-plane 🗺️</h2>
+<div id="plane" class="mail"><p>Two number lines cross at right angles. The flat one is the <b>x-axis</b>, the upright one is the <b>y-axis</b>. They meet at the <b>origin</b> (0, 0). A point is written <b>(x, y)</b>.</p></div><button class="play" data-say="plane">🔊 Listen</button>
+<p class="tip">⚡ <b>Walk, then climb.</b> x first (left or right), y second (up or down). x comes before y in the alphabet too.</p><table><tr><th>Quadrant</th><th>x</th><th>y</th><th>Example</th></tr><tr><td><b>I</b> top right</td><td>+</td><td>+</td><td>(2, 3)</td></tr><tr><td><b>II</b> top left</td><td>−</td><td>+</td><td>(−2, 3)</td></tr><tr><td><b>III</b> bottom left</td><td>−</td><td>−</td><td>(−2, −3)</td></tr><tr><td><b>IV</b> bottom right</td><td>+</td><td>−</td><td>(2, −3)</td></tr></table><p class="warn">⚠️ A point on an axis is in <b>no</b> quadrant.</p></section>
+
+<section><h2>2. Point hunter 🎯</h2>
+<p>Tap the grid where you think the point is.</p><div class="mail"><p id="target" class="big"></p></div><div id="hunt"></div><p id="hout" class="big"></p></section>
+
+<section><h2>3. Gradient: how steep? ⛰️</h2>
+<div id="grad" class="mail"><p>The <b>gradient</b> or slope, m, is the change in y divided by the change in x. Think: <b>rise over run</b>.</p></div><button class="play" data-say="grad">🔊 Listen</button>
+<div class="calc">m = (y₂ − y₁) / (x₂ − x₁)
+
+C(2, 7), D(6, 1)
+m = (1 − 7) / (6 − 2)
+  = −6/4 = −3/2</div><p class="warn">⚠️ Start from the <b>same point</b> on top and bottom.</p><table><tr><th>Line</th><th>Gradient</th></tr><tr><td>goes up to the right ↗</td><td>positive</td></tr><tr><td>goes down to the right ↘</td><td>negative</td></tr><tr><td>flat →</td><td><b>0</b></td></tr><tr><td>upright ↑</td><td><b>undefined</b></td></tr></table><details><summary>⚡ Real life: a road engineer</summary><div><div class="calc">Slope 0.04 over 600 m
+Rise = 0.04 × 600 = 24 m</div></div></details>
+<details><summary>⚡ Find a missing value</summary><div><div class="calc">Gradient of (3, 5) and (x, 1) is 4/3
+(1 − 5)/(x − 3) = 4/3
+−12 = 4x − 12
+x = 0</div></div></details>
+</section>
+
+<section><h2>4. Line explorer 🛠️</h2>
+<p>Type two points. See the line, the rise and run, and its equation.</p><div class="two"><div><label for="x1">x₁</label><input id="x1" value="-2"></div><div><label for="y1">y₁</label><input id="y1" value="-1"></div></div><div class="two"><div><label for="x2">x₂</label><input id="x2" value="2"></div><div><label for="y2">y₂</label><input id="y2" value="5"></div></div><div id="lg"></div><div id="lw" class="calc"></div></section>
+
+<section><h2>5. Equation of a straight line ✏️</h2>
+<table><tr><th>You know</th><th>Use</th></tr><tr><td>two points</td><td>(y − y₁)/(x − x₁) = (y₂ − y₁)/(x₂ − x₁)</td></tr><tr><td>gradient and a point</td><td>y − y₁ = m(x − x₁)</td></tr><tr><td>gradient and y-intercept</td><td>y = mx + c</td></tr></table><p>The <b>general form</b> is ax + by + c = 0.</p><div class="calc">Through A(3, 7) and B(−2, −3)
+m = (−3 − 7)/(−2 − 3) = 2
+y − 7 = 2(x − 3)
+y = 2x + 1
+General form: 2x − y + 1 = 0</div><h3>⚡ Read m and c quickly</h3><div class="calc">4x + y + 6 = 0
+y = −4x − 6
+gradient −4, y-intercept (0, −6)</div><p class="tip">💡 <b>Intercepts:</b> on the y-axis put x = 0. On the x-axis put y = 0.</p><p class="tip">💡 Parallel lines have the <b>same</b> gradient. For perpendicular slanted lines, m₁ × m₂ = −1.</p><p class="warn">⚠️ Flat line: y = a number. Upright line: x = a number.</p></section>
+
+<section><h2>6. Game 🎮</h2>
+<h3>Name the place</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>7. Worked practice ✍🏾</h2>
+<p>Try on paper first. Then tap.</p><details><summary>1. In which quadrant is (−3, 5)?</summary><div><p>x negative, y positive: <b>quadrant II</b></p></div></details>
+<details><summary>2. Gradient through (2, 1) and (6, 9).</summary><div><p>(9 − 1)/(6 − 2) = <b>2</b></p></div></details>
+<details><summary>3. Gradient through (−1, 5) and (3, −3).</summary><div><p>(−3 − 5)/(3 + 1) = <b>−2</b></p></div></details>
+<details><summary>4. Equation through (1, 4) and (3, 10).</summary><div><p>m = 3, so y − 4 = 3(x − 1): <b>y = 3x + 1</b></p></div></details>
+<details><summary>5. Gradient 1/2 through (4, −1), in general form.</summary><div><p>y + 1 = ½(x − 4)<br>2y + 2 = x − 4<br><b>x − 2y − 6 = 0</b></p></div></details>
+<details><summary>6. Intercepts of 3x + 4y = 12.</summary><div><p><b>(4, 0) and (0, 3)</b></p></div></details>
+<details><summary>7. The gradient through (1, p) and (4, 2p) is 1/3. Find p.</summary><div><p>(2p − p)/3 = 1/3, so <b>p = 1</b></p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ In which quadrant is (4, −2)?<br>▫️ Find the gradient through (0, 3) and (2, 7).<br>▫️ Write the equation with gradient −3 and y-intercept (0, 5).<br>▫️ What kind of line joins (2, 1) and (2, 9)? Write its equation.<br>▫️ Find the intercepts of 2x + y = 8.</p><details><summary>Check your answers</summary><div><p>IV<br>2<br>y = −3x + 5<br>upright, x = 2<br>(4, 0) and (0, 8)</p></div></details>
+</section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+const G=(a,b)=>b?G(b,a%b):(a<0n?-a:a);
+const F=(n,d=1n)=>{if(d<0n){n=-n;d=-d}const g=G(n,d)||1n;return[n/g,d/g]};
+const add=(x,y)=>F(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),neg=x=>[-x[0],x[1]],sub=(x,y)=>add(x,neg(y)),div=(x,y)=>F(x[0]*y[1],x[1]*y[0]),mul=(x,y)=>F(x[0]*y[0],x[1]*y[1]);
+const read=i=>{const m=$(i).value.trim().replace("−","-").match(/^(-?)(\d{1,6})(?:\.(\d{1,3}))?$/);if(!m)return null;const k=(m[3]||"").length;return F(BigInt(m[1]+m[2]+(m[3]||"")),10n**BigInt(k))};
+const S=x=>(x[0]<0n?"−":"")+(x[0]<0n?-x[0]:x[0])+(x[1]>1n?"/"+x[1]:"");
+
+const N=x=>Number(x[0])/Number(x[1]);
+function grid(id,R,o){R=Math.max(6,Math.ceil(R));const X=v=>180+v*165/R,Y=v=>180-v*165/R,st=Math.max(1,Math.ceil(R/6));
+ let s='<svg viewBox="0 0 360 360" role="img" aria-label="coordinate graph" style="background:#fff;border-radius:10px"><clipPath id="c'+id+'"><rect x="15" y="15" width="330" height="330"/></clipPath>';
+ const ln=(a,b,c,d,col,w)=>'<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+col+'" stroke-width="'+w+'"/>';
+ const tx=(x,y,t,an,col,sz)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+an+'" font-size="'+(sz||12)+'" fill="'+(col||"#12291f")+'"'+(sz?' stroke="#fff" stroke-width="4" paint-order="stroke"':'')+'>'+t+'</text>';
+ const m=v=>v<0?"−"+-v:""+v;
+ if(R<=20)for(let v=-R;v<=R;v++)s+=ln(X(v),15,X(v),345,"#dbe9e0",1)+ln(15,Y(v),345,Y(v),"#dbe9e0",1);
+ s+=ln(8,180,352,180,"#12291f",1.5)+ln(180,8,180,352,"#12291f",1.5)+tx(354,172,"x","end")+tx(190,14,"y","start")+tx(174,194,"0","end");
+ for(let v=st;v<=R;v+=st)for(const k of[v,-v])s+=ln(X(k),176,X(k),184,"#12291f",1)+ln(176,Y(k),184,Y(k),"#12291f",1)+tx(X(k),196,m(k),"middle")+tx(173,Y(k)+4,m(k),"end");
+ s+='<g clip-path="url(#c'+id+')">';
+ (o.lines||[]).forEach(l=>{const[a,b,c,col]=l;if(b)s+=ln(X(-R),Y((c+a*R)/b),X(R),Y((c-a*R)/b),col,3);else s+=ln(X(c/a),15,X(c/a),345,col,3)});
+ (o.segs||[]).forEach(q=>{s+='<line x1="'+X(q[0])+'" y1="'+Y(q[1])+'" x2="'+X(q[2])+'" y2="'+Y(q[3])+'" stroke="#8E5B00" stroke-width="2" stroke-dasharray="6 4"/>'});
+ s+='</g>';
+ (o.pts||[]).forEach(p=>{s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="6" fill="'+(p[3]||"#C0392B")+'"/>';if(p[2])s+=tx(Math.min(Math.max(X(p[0])+8,20),270),Math.max(Y(p[1])-9,24),p[2],"start",p[3]||"#C0392B",15)});
+ $(id).innerHTML=s+"</svg>";return{R:R,el:$(id).querySelector("svg")}}
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const term=(k,v)=>(k[1]===1n&&(k[0]===1n||k[0]===-1n)?(k[0]<0n?"−":""):k[1]>1n?"("+S(k)+")":S(k))+v;
+function eq(a,b,c){let t="";if(a[0])t=term(a,"x");if(b[0]){if(t)t+=b[0]<0n?" − "+term(neg(b),"y"):" + "+term(b,"y");else t=term(b,"y")}return(t||"0")+" = "+S(c)}
+const pt=(x,y)=>"("+S(x)+", "+S(y)+")";
+
+const targets=[[3,2],[-4,1],[-2,-5],[5,-3],[0,4],[-5,0],[2,-2],[-3,4]];let ti=0,score=0,done=false,last=null;
+const f=v=>v<0?"−"+-v:""+v;
+function hunt(show){const t=targets[ti%targets.length],pts=[];if(show){pts.push([t[0],t[1],"("+f(t[0])+", "+f(t[1])+")","#0B5D3B"]);if(last&&(last[0]!==t[0]||last[1]!==t[1]))pts.push([last[0],last[1],"you","#C0392B"])}
+ const g=grid("hunt",6,{pts:pts});$("target").textContent=done?"Finished! Tap the grid to play again.":"Find ("+f(t[0])+", "+f(t[1])+")";
+ g.el.onclick=e=>{if(done){done=false;ti=0;score=0;$("hout").textContent="";hunt();return}
+  const r=g.el.getBoundingClientRect(),x=Math.round(((e.clientX-r.left)*360/r.width-180)*g.R/165),y=Math.round((180-(e.clientY-r.top)*360/r.height)*g.R/165);
+  if(Math.abs(x)>6||Math.abs(y)>6)return;last=[x,y];const ok=x===t[0]&&y===t[1];if(ok)score++;
+  const msg=(ok?"✅ Correct!":"❌ You tapped ("+f(x)+", "+f(y)+"). The green dot is right.")+" Score: "+score+"/"+(ti+1);
+  hunt(true);g2=$("hunt").querySelector("svg");g2.onclick=null;$("hout").textContent=msg;
+  setTimeout(()=>{last=null;if(ti===targets.length-1){done=true}else ti++;hunt()},1600)}}
+let g2;hunt();
+function explore(){const v=["x1","y1","x2","y2"].map(read),o=$("lw");$("lg").innerHTML="";
+ if(v.includes(null)||v.some(x=>Math.abs(N(x))>100)){o.textContent="Type numbers from −100 to 100.";return}
+ const [a,b,c,d]=v,dx=sub(c,a),dy=sub(d,b);if(!dx[0]&&!dy[0]){o.textContent="The two points must be different.";return}
+ let t="change in y = "+S(dy)+"\nchange in x = "+S(dx)+"\n";let A,B,C;
+ if(!dx[0]){t+="Gradient is undefined: upright line\nEquation: x = "+S(a)+"\nx-intercept "+pt(a,F(0n))+(a[0]?"\nIt never meets the y-axis.":"\nThis line is the y-axis.");A=F(1n);B=F(0n);C=a}
+ else{const m=div(dy,dx),k=sub(b,mul(m,a));A=neg(m);B=F(1n);C=k;
+  t+="m = "+S(m)+" ("+(m[0]>0n?"positive ↗":m[0]<0n?"negative ↘":"zero: flat line")+")\n";
+  let e=m[0]?term(m,"x"):"";if(!e)e=S(k);else if(k[0])e+=k[0]<0n?" − "+S(neg(k)):" + "+S(k);t+="Equation: y = "+e;
+  const L=m[1]*k[1]/G(m[1],k[1]);let p=m[0]*(L/m[1]),q=-L,r=k[0]*(L/k[1]);if(p<0n||(!p&&q<0n)){p=-p;q=-q;r=-r}
+  const g=G(G(p,q),r);p/=g;q/=g;r/=g;
+  const part=(n,v,first)=>!n?"":(first?(n<0n?"−":""):(n<0n?" − ":" + "))+((n===1n||n===-1n)&&v?"":(n<0n?-n:n))+v;
+  let gf=part(p,"x",true);gf+=part(q,"y",!gf);gf+=part(r,"",false);t+="\nGeneral form: "+gf+" = 0";
+  t+="\ny-intercept "+pt(F(0n),k);t+=m[0]?"\nx-intercept "+pt(div(neg(k),m),F(0n)):(k[0]?"\nIt never meets the x-axis.":"\nThis line is the x-axis.")}
+ o.textContent=t;const pts=[[N(a),N(b),pt(a,b)],[N(c),N(d),pt(c,d)]];
+ grid("lg",Math.max(...v.map(x=>Math.abs(N(x))))+1,{lines:[[N(A),N(B),N(C),"#0B5D3B"]],segs:[[N(a),N(b),N(c),N(b)],[N(c),N(b),N(c),N(d)]],pts:pts})}
+["x1","y1","x2","y2"].forEach(i=>$(i).oninput=explore);explore();
+pick("g1q","g1b","g1o",["Quadrant I","Quadrant II","Quadrant III","Quadrant IV","On an axis"],[["(5, 2)",0],["(−1, 6)",1],["(0, −3)",4],["(−4, −4)",2],["(7, −1)",3],["(−8, 0)",4],["(−3, 2)",1],["(1, −9)",3]]);
+quiz("q2","s2",[["In (x, y) we move first…",["up or down","left or right"],1],["The origin is",["(0, 0)","(1, 1)"],0],["(−2, −7) is in quadrant",["II","III"],1],["Gradient is",["rise over run","run over rise"],0],["A flat line has gradient",["undefined","zero"],1],["An upright line has gradient",["undefined","zero"],0],["In y = 5x − 2, c is",["5","−2"],1],["On the y-axis",["x = 0","y = 0"],0],["Parallel lines have",["opposite gradients","equal gradients"],1],["y − 3 = 2(x − 1) simplifies to",["y = 2x + 1","y = 2x − 1"],0]]);
+</script>
+</body>
+</html>
