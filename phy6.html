@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 6: Mechanical Properties of Matter</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🪀 💧</div>
+<h1>Mechanical Properties of Matter</h1>
+<p>Physics • Form One • Chapter 6</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The insect that walks on water</h2>
+<div id="story"><p>Juma watched a small insect at the pond. It walked <b>on top of</b> the water without sinking.</p><p>Then he saw round drops on a cocoyam leaf, and water creeping up into his handkerchief.</p><p>Stretch, stick, skin and climb: these are the <b>mechanical properties of matter</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ explain elasticity and use Hooke's law<br>✅ distinguish cohesion and adhesion<br>✅ explain surface tension<br>✅ explain capillarity and its uses</p></section>
+
+<section><h2>1. Elasticity and Hooke's law 🪀</h2>
+<div id="el" class="mail"><p><b>Elasticity</b> is the ability of a material to return to its original shape and size after the force that deformed it is removed.</p></div><button class="play" data-say="el">🔊 Listen</button>
+<div id="hk" class="mail"><p><b>Hooke's law:</b> the extension of a spring is directly proportional to the force applied, as long as the limit of proportionality is not passed.</p></div><button class="play" data-say="hk">🔊 Listen</button>
+<p class="tip">⚡ <b>F = k × e</b>. F in newtons, e = new length − original length, k = spring constant (N/m). A stiff spring has a big k.</p><h3>Spring laboratory</h3><p>Add load. Go past 5 N, then take the load off and see what happens.</p><label for="ld">Load on the spring: <b id="ldv"></b></label><input type="range" id="ld" min="0" max="8" step="1" value="0"><svg viewBox="0 0 300 230" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Spring and graph of extension"><rect x="20" y="5" width="70" height="6" fill="#555"/><path id="spr" fill="none" stroke="#1565c0" stroke-width="3"/><rect id="wt" x="38" width="34" height="24" fill="#8d6e63"/><path d="M130 200 H290 M130 200 V20" stroke="#333" stroke-width="2" fill="none"/><polyline points="130,200 230,100 290,25" fill="none" stroke="#bbb" stroke-width="2" stroke-dasharray="5 4"/><circle id="dot" r="6" fill="#c62828"/><circle cx="230" cy="100" r="4" fill="#333"/><text x="170" y="95" font-size="11">elastic limit</text><text x="200" y="218" font-size="11">load (N) →</text><text x="132" y="15" font-size="11">extension (cm)</text></svg><div id="ho6" class="calc" aria-live="polite"></div><button id="newspr">🔄 New spring</button><p><b>Elastic:</b> rubber band, bow, spring. <b>Used in:</b> vehicle shock absorbers, spring balances, mattresses, bridge cables. Beyond the elastic limit the change is <b>plastic</b> (permanent).</p><h3>Calculator 🧮</h3><label for="hf">Force F (N)</label><input type="number" id="hf" value="40" inputmode="decimal"><label for="hk2">Spring constant k (N/m)</label><input type="number" id="hk2" value="100" inputmode="decimal"><div id="he" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Cohesion and adhesion 🤝</h2>
+<div id="co" class="mail"><p><b>Cohesion</b> is attraction between molecules of the <b>same</b> substance. <b>Adhesion</b> is attraction between molecules of <b>different</b> substances.</p></div><button class="play" data-say="co">🔊 Listen</button>
+<p class="tip">⚡ <b>Co</b>hesion = <b>co</b>mpany of your own kind. <b>Ad</b>hesion = <b>ad</b>ded to something else.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center"><div><svg viewBox="0 0 100 120" style="width:100%;max-width:130px;display:block;margin:auto;background:#fff" role="img" aria-label="Water meniscus curving down in the middle"><path d="M20 35 Q50 70 80 35 V110 H20Z" fill="#90caf9"/><path d="M18 5 V112 H82 V5" fill="none" stroke="#455a64" stroke-width="3"/></svg><b>Water: concave</b><br><small>adhesion to glass wins</small></div><div><svg viewBox="0 0 100 120" style="width:100%;max-width:130px;display:block;margin:auto;background:#fff" role="img" aria-label="Mercury meniscus curving up in the middle"><path d="M20 60 Q50 25 80 60 V110 H20Z" fill="#9e9e9e"/><path d="M18 5 V112 H82 V5" fill="none" stroke="#455a64" stroke-width="3"/></svg><b>Mercury: convex</b><br><small>cohesion wins</small></div></div><p class="warn">☠️ Mercury is poisonous. Never touch it; study it from pictures only.</p><p>Uses: glue and tape, ink on paper, paint on walls, chalk on a board.</p><h3>Cohesion or adhesion?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>3. Surface tension 🦟</h2>
+<div id="st" class="mail"><p><b>Surface tension</b> makes a liquid surface behave like a stretched skin, so that it takes the smallest area it can.</p></div><button class="play" data-say="st">🔊 Listen</button>
+<p>A molecule inside the liquid is pulled equally on all sides. A molecule at the surface is pulled mainly sideways and <b>downwards</b>.</p><h3>Float a steel needle</h3><svg viewBox="0 0 240 130" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Needle on water surface"><path id="surf6" fill="#90caf9"/><circle id="ndl" cx="120" r="9" fill="#546e7a" style="transition:cy 1s"/><path d="M30 20 V122 H210 V20" fill="none" stroke="#455a64" stroke-width="3"/></svg><button id="soap">🧼 Add a drop of soap</button><div id="no" class="calc" aria-live="polite"></div><p><small>The needle is seen end-on.</small></p><p><b>Lower surface tension:</b> soap and detergent, higher temperature, some impurities.<br><b>Uses:</b> detergents wet dirty cloth better; round raindrops and bubbles; oil on stagnant water stops mosquito larvae breathing and hanging at the surface.</p></section>
+
+<section><h2>4. Capillarity 🌱</h2>
+<div id="cp" class="mail"><p><b>Capillarity</b> is the rise or fall of a liquid in a very narrow tube or tiny spaces.</p></div><button class="play" data-say="cp">🔊 Listen</button>
+<p>Water climbs because its adhesion to glass is stronger than its cohesion. Mercury is pushed down. The <b>narrower</b> the tube, the bigger the rise or fall.</p><label for="cl">Liquid</label><select id="cl" style="width:100%;padding:10px;font-size:16px"><option value="w">Water</option><option value="o">Cooking oil</option><option value="e">Ethanol</option><option value="m">Mercury (picture only!)</option></select><label for="cd">Tube diameter (mm): <b id="cdv"></b></label><input type="range" id="cd" min="0.3" max="3" step="0.1" value="0.5"><svg viewBox="0 0 200 220" style="width:100%;max-width:260px;display:block;margin:auto;background:#fff" role="img" aria-label="Capillary tube in a beaker"><rect id="bk" x="22" y="140" width="156" height="70"/><rect id="tin" x="90" width="20" fill="#fff"/><rect id="col" x="90" width="20"/><path id="tb" stroke="#455a64" stroke-width="2" fill="none"/><path d="M20 120 V212 H180 V120" fill="none" stroke="#455a64" stroke-width="3"/></svg><div id="co6" class="calc" aria-live="polite"></div><p><small>Calculated for perfectly clean glass. Real results are often smaller.</small></p><p class="tip">⚡ Rise of clean water (cm) ≈ <b>0.3 ÷ diameter in cm</b>. Diameter 0.05 cm gives 6 cm.</p><p><b>Daily life:</b> towels and tissue soak up water, paraffin climbs a lamp wick, soil water rises to roots, plants carry water up narrow vessels. ❌ Damp can climb house walls, so builders lay a waterproof layer.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. State Hooke's law.</summary><div><p>Extension is directly proportional to the applied force, provided the limit of proportionality is not passed.</p></div></details>
+<details><summary>2. A 40 N force acts on a spring of constant 100 N/m. Find the extension.</summary><div><p>e = 40 ÷ 100 = <b>0.4 m</b> (40 cm).</p></div></details>
+<details><summary>3. 9.6 N stretches a spring 6 cm. What force stretches it 15 cm (within the limit)?</summary><div><p>k = 1.6 N/cm. F = 1.6 × 15 = <b>24 N</b>.</p></div></details>
+<details><summary>4. A 500 g mass hangs on a spring with k = 20 N/m. Find the extension (g = 10 N/kg).</summary><div><p>F = 5 N. e = 5 ÷ 20 = 0.25 m = <b>25 cm</b>.</p></div></details>
+<details><summary>5. A rubber band of length 20 cm is stretched to 25 cm. Find the percentage change.</summary><div><p>5 ÷ 20 × 100 = <b>25%</b>.</p></div></details>
+<details><summary>6. Why does water wet glass but mercury does not?</summary><div><p>Water: adhesion to glass is stronger than cohesion. Mercury: cohesion is much stronger.</p></div></details>
+<details><summary>7. Why does soap help wash clothes?</summary><div><p>It lowers surface tension, so water spreads into the cloth and around the dirt.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Hang a plastic bag from a rubber band. Add one cup of water at a time and measure the length. Draw a graph.<br>▫️ Put a paper clip gently on water, then add a drop of soap. Explain what you see.<br>▫️ Dip the corners of tissue, newspaper and plastic in coloured water. Which one draws water up?</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const n=i=>parseFloat($(i).value);let mx=0;
+const ext=f=>f<=5?2*f:10+(f-5)*5;
+function sp(){const f=n("ld");mx=Math.max(mx,f);const set=mx>5?ext(mx)-2*mx:0,e=f>=mx?ext(f):set+2*f,len=70+e*4;$("ldv").textContent=f+" N";let d="M55 11";for(let i=1;i<=14;i++)d+=" L"+(55+(i%2?14:-14))+" "+(11+len*i/15);d+=" L55 "+(11+len);$("spr").setAttribute("d",d);$("wt").setAttribute("y",11+len);$("dot").setAttribute("cx",130+f*20);$("dot").setAttribute("cy",200-e*7);
+$("ho6").textContent="Extension = "+e.toFixed(0)+" cm\n"+(mx<=5?"✅ Elastic: F ÷ e is constant (2 cm for each newton, k = 50 N/m).":"⚠️ Elastic limit passed! Permanent stretch = "+set.toFixed(0)+" cm.")}
+$("ld").oninput=sp;$("newspr").onclick=()=>{mx=0;$("ld").value=0;sp()};sp();
+function he(){const f=n("hf"),k=n("hk2");$("he").textContent=f>=0&&k>0?"e = F ÷ k = "+f+" ÷ "+k+" = "+(+(f/k).toFixed(4))+" m\n= "+(+(f/k*100).toFixed(2))+" cm":"Type F, and k above zero."}$("hf").oninput=$("hk2").oninput=he;he();
+let so=false;function nd(){$("surf6").setAttribute("d",so?"M30 60 H210 V122 H30Z":"M30 60 H100 C112 60 108 72 120 72 C132 72 128 60 140 60 H210 V122 H30Z");$("ndl").setAttribute("cy",so?111:62);$("soap").textContent=so?"💧 Use clean water again":"🧼 Add a drop of soap";$("no").textContent=so?"Surface tension is now weaker: the needle SINKS.":"The surface bends like a skin and HOLDS the needle, although steel is far denser than water."}$("soap").onclick=()=>{so=!so;nd()};nd();
+const LQ={w:["Water",.072,1,1000,"#90caf9"],o:["Cooking oil",.032,1,920,"#fff176"],e:["Ethanol",.022,1,790,"#ce93d8"],m:["Mercury",.485,-0.766,13600,"#9e9e9e"]};
+function cp(){const q=LQ[$("cl").value],d=n("cd"),h=4*q[1]*q[2]/(q[3]*10*d/1000)*100,top=Math.max(15,Math.min(200,140-h*12)),w=8+d*10,x=100-w/2;$("cdv").textContent=d.toFixed(1)+" mm";$("bk").setAttribute("fill",q[4]);$("tin").setAttribute("x",x);$("tin").setAttribute("width",w);$("tin").setAttribute("y",10);$("tin").setAttribute("height",195);$("col").setAttribute("x",x);$("col").setAttribute("width",w);$("col").setAttribute("y",top);$("col").setAttribute("height",205-top);$("col").setAttribute("fill",q[4]);$("tb").setAttribute("d","M"+x+" 10 V205 M"+(x+w)+" 10 V205");
+$("co6").textContent=q[0]+": "+(h>0?"RISES about "+h.toFixed(1)+" cm":"FALLS about "+(-h).toFixed(1)+" cm below the outside level")}$("cl").onchange=$("cd").oninput=cp;cp();
+pick("g1q","g1b","g1o",["Cohesion","Adhesion"],[["Water drops join into one bigger drop",0],["Chalk sticks to the board",1],["Glue holds paper to wood",1],["Mercury pulls itself into balls",0],["A raindrop clings to a window",1],["Water molecules hold to each other",0]]);
+quiz("q2","s2",[["A material that returns to its shape is…",["elastic","plastic"],0],["In F = ke, k is measured in…",["N","N/m"],1],["Extension means…",["new length − original length","new length"],0],["Beyond the elastic limit the spring…",["returns fully","stays stretched"],1],["Water to water attraction is…",["cohesion","adhesion"],0],["The meniscus of mercury is…",["concave","convex"],1],["Soap makes surface tension…",["smaller","bigger"],0],["Water rises higher in a…",["wide tube","narrow tube"],1],["In clean glass tubes of equal size, which rises higher?",["water","ethanol"],0],["A lamp wick works by…",["elasticity","capillarity"],1]]);
+</script>
+</body>
+</html>

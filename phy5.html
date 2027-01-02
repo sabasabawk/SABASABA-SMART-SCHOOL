@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 5: Sinking and Floating</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🛶 🎈</div>
+<h1>Sinking and Floating</h1>
+<p>Physics • Form One • Chapter 5</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The stone that became light</h2>
+<div id="story"><p>At the river, Neema lifted a big stone under water. "Easy!" she laughed.</p><p>As she raised it into the air, it suddenly felt heavy and she almost dropped it.</p><p>The stone did not change. Something in the water was helping her: <b>upthrust</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ explain sinking, floating and upthrust<br>✅ state Archimedes' principle and the law of flotation<br>✅ calculate upthrust and apparent weight<br>✅ find relative density using a spring balance<br>✅ explain ships, submarines, balloons and hydrometers</p></section>
+
+<section><h2>1. Why things sink or float 🛶</h2>
+<div id="u" class="mail"><p><b>Upthrust</b> (buoyant force) is the <b>upward</b> force a fluid exerts on an object that is partly or wholly in it. A fluid is a liquid or a gas.</p></div><button class="play" data-say="u">🔊 Listen</button>
+<table><tr><th>If…</th><th>then the object…</th></tr><tr><td>weight is greater than the largest upthrust</td><td>sinks</td></tr><tr><td>upthrust equals weight at the surface</td><td>floats</td></tr><tr><td>object density equals fluid density</td><td>stays suspended</td></tr><tr><td>object is less dense than the fluid</td><td>rises and floats</td></tr></table><p class="tip">⚡ A floating object at rest: <b>upthrust = weight</b>. The two forces balance.</p></section>
+
+<section><h2>2. Archimedes' principle 🏺</h2>
+<div id="ar" class="mail"><p><b>Archimedes' principle:</b> when a body is wholly or partly immersed in a fluid, the upthrust on it equals the weight of the fluid it displaces.</p></div><button class="play" data-say="ar">🔊 Listen</button>
+<h3>Lower the stone</h3><p>Stone: weight 5 N, volume 200 cm³. Slide it into the water and watch the spring balance.</p><label for="dp">How much of the stone is under water: <b id="dpv"></b></label><input type="range" id="dp" min="0" max="100" step="25" value="0"><svg viewBox="0 0 240 200" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Stone on a spring balance lowered into water"><rect x="95" y="8" width="50" height="45" rx="6" fill="#e3f2fd" stroke="#455a64"/><text id="rd5" x="120" y="36" text-anchor="middle" font-size="14" font-weight="bold"></text><line id="str" x1="120" x2="120" y1="53" stroke="#333" stroke-width="2"/><rect id="wat" x="62" width="116" fill="#90caf9"/><rect id="stn" x="100" width="40" height="40" rx="8" fill="#6d4c41" opacity=".9"/><path d="M60 80 V192 H180 V80" fill="none" stroke="#455a64" stroke-width="3"/></svg><div id="ao" class="calc" aria-live="polite"></div><p><b>Apparent weight</b> = real weight − upthrust. The weight lost equals the upthrust.</p><p class="tip">⚡ <b>U = ρ × V × g</b> (ρ of the <b>fluid</b>, V of the part <b>under</b> the surface)</p><h3>Upthrust calculator 🧮</h3><label for="uf">Fluid</label><select id="uf" style="width:100%;padding:10px;font-size:16px"><option value="1000">Water (1000 kg/m³)</option><option value="1030">Sea water (1030)</option><option value="700">Petrol (700)</option><option value="1.2">Air (1.2)</option></select><label for="uv">Volume under the fluid (cm³)</label><input type="number" id="uv" value="800" inputmode="decimal"><div id="uo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>3. Law of flotation and the submarine 🚤</h2>
+<div id="lf" class="mail"><p><b>Law of flotation:</b> a floating body displaces its own weight of the fluid in which it floats.</p></div><button class="play" data-say="lf">🔊 Listen</button>
+<p class="tip">⚡ Fraction under the surface = density of object ÷ density of liquid. Ice in sea water: 919 ÷ 1025 = about <b>90% hidden</b>.</p><h3>Drive a submarine</h3><p>Fill the ballast tanks with sea water to dive. Push the water out with air to rise.</p><label for="bw">Water in ballast tanks (%): <b id="bwv"></b></label><input type="range" id="bw" min="0" max="100" step="10" value="20"><svg viewBox="0 0 300 170" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Submarine in the sea"><rect width="300" height="40" fill="#e1f5fe"/><rect y="40" width="300" height="118" fill="#4fc3f7"/><rect y="158" width="300" height="12" fill="#a1887f"/><g id="sub" style="transition:transform 1.2s"><rect x="138" y="-16" width="22" height="16" fill="#37474f"/><ellipse cx="150" cy="12" rx="55" ry="15" fill="#546e7a"/><circle cx="132" cy="12" r="4" fill="#fff"/><circle cx="150" cy="12" r="4" fill="#fff"/></g></svg><div id="so" class="calc" aria-live="polite"></div></section>
+
+<section><h2>4. Relative density with a spring balance ⚖️</h2>
+<h3>A solid that sinks</h3><p><b>RD = weight in air ÷ (weight in air − weight in water)</b></p><label for="w1">Weight in air (N)</label><input type="number" id="w1" value="25" inputmode="decimal"><label for="w2">Weight in water (N)</label><input type="number" id="w2" value="17" inputmode="decimal"><div id="ro" class="calc" aria-live="polite"></div><h3>A liquid</h3><p><b>RD = upthrust in liquid ÷ upthrust in water</b> (same solid for both).<br><b>Example:</b> air 8.6 N, water 6.0 N, liquid 5.4 N. RD = 3.2 ÷ 2.6 = <b>1.23</b>.</p><h3>A solid that floats (cork)</h3><p>Tie a heavy <b>sinker</b> below the cork.<br>W₁: sinker under water, cork in air.<br>W₂: both under water.<br>W₃: sinker alone under water.<br><b>RD of cork = (W₁ − W₃) ÷ (W₁ − W₂)</b></p></section>
+
+<section><h2>5. The hydrometer 🌡️</h2>
+<p>A hydrometer is a floating tube with a narrow marked stem, a wide bulb and a weight at the bottom to keep it upright. It reads relative density directly. It sinks <b>deeper</b> in a <b>less dense</b> liquid.</p><label for="hl">Put it in…</label><select id="hl" style="width:100%;padding:10px;font-size:16px"><option value="0.8">Petrol or paraffin (RD 0.8)</option><option value="0.92">Cooking oil (RD 0.92)</option><option value="1.0">Water (RD 1.00)</option><option value="1.03">Milk (RD about 1.03)</option><option value="1.25">Battery acid (RD 1.25)</option></select><svg viewBox="0 0 140 210" style="width:100%;max-width:170px;display:block;margin:auto;background:#fff" role="img" aria-label="Hydrometer floating in a jar"><rect x="30" y="50" width="80" height="155" fill="#bbdefb"/><path d="M28 20 V207 H112 V20" fill="none" stroke="#455a64" stroke-width="3"/><g id="hyd" style="transition:transform 1s"><rect x="65" y="0" width="10" height="110" fill="#fff" stroke="#333"/><ellipse cx="70" cy="130" rx="16" ry="28" fill="#eceff1" stroke="#333"/><circle cx="70" cy="148" r="8" fill="#555"/></g></svg><div id="ho" class="calc" aria-live="polite"></div><p><small>Numbers on a real stem: small at the top, large at the bottom.</small></p></section>
+
+<section><h2>6. Floating at work 🚢</h2>
+<p>🚢 <b>Ship:</b> hollow, so its average density is less than water. The <b>Plimsoll line</b> shows how deep it may safely be loaded.<br>🎈 <b>Hot-air balloon:</b> heating the air makes it less dense, so the balloon weighs less than the cool air it displaces.<br>🐟 <b>Fish:</b> many use a swim bladder full of gas to stay at one depth.<br>🤿 <b>Divers:</b> adjust an air jacket to stay still under water.<br>🏊 <b>Swimmers:</b> float more easily in the sea than in a lake.</p><h3>Floats or sinks?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. State Archimedes' principle.</summary><div><p>The upthrust on a body wholly or partly in a fluid equals the weight of fluid displaced.</p></div></details>
+<details><summary>2. A body weighs 4.9 N in air and 3.1 N in water. Find the upthrust and relative density.</summary><div><p>U = 4.9 − 3.1 = <b>1.8 N</b>. RD = 4.9 ÷ 1.8 = <b>2.72</b>.</p></div></details>
+<details><summary>3. A cube of volume 800 cm³ is fully under water. Find the upthrust (g = 10 N/kg).</summary><div><p>V = 0.0008 m³. U = 1000 × 0.0008 × 10 = <b>8 N</b>.</p></div></details>
+<details><summary>4. An 80 kg man floats with 92% of his volume under fresh water. Find his average density.</summary><div><p>0.92 × 1000 = <b>920 kg/m³</b>.</p></div></details>
+<details><summary>5. Why does a steel ship float but a steel nail sink?</summary><div><p>The ship is hollow and full of air, so its average density is less than water's. The nail is solid steel.</p></div></details>
+<details><summary>6. Why does a ship rise a little when it moves from a river into the sea?</summary><div><p>Sea water is denser, so less volume must be displaced to equal the same weight.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Shape a piece of foil into a boat, then into a tight ball. Which floats? Why?<br>▫️ Put a fresh egg in water, then stir in salt little by little. Record what happens and wash your hands.<br>▫️ Lift a stone tied with string, first in air and then in a bucket of water. Describe the difference.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const n=i=>parseFloat($(i).value);
+function ar(){const f=n("dp")/100,U=2*f,top=70+55*f,rise=16*f;$("dpv").textContent=f*100+"%";$("stn").setAttribute("y",top);$("str").setAttribute("y2",top);$("wat").setAttribute("y",125-rise);$("wat").setAttribute("height",192-125+rise);$("rd5").textContent=(5-U).toFixed(1)+" N";
+$("ao").textContent="Real weight = 5.0 N\nWater displaced = "+200*f+" cm³, weighing "+U.toFixed(1)+" N\nUpthrust = "+U.toFixed(1)+" N\nSpring reads 5.0 − "+U.toFixed(1)+" = "+(5-U).toFixed(1)+" N"}$("dp").oninput=ar;ar();
+function up(){const d=+$("uf").value,v=n("uv");$("uo").textContent=v>0?"U = "+d+" × "+v+"/1 000 000 × 10\n= "+(+(d*v/1e5).toFixed(4))+" N":"Type a volume above zero."}$("uf").onchange=$("uv").oninput=up;up();
+function sb(){const p=n("bw");$("bwv").textContent=p+"%";let y,t;if(p<50){y=40;t="🔼 Lighter than the water it can displace: FLOATS at the surface."}else if(p==50){y=85;t="⏸️ Average density = sea water: HOVERS under water."}else{y=143;t="🔽 Denser than sea water: SINKS."}$("sub").style.transform="translateY("+(y-(p<50?12-p/4:0))+"px)";$("so").textContent=t}$("bw").oninput=sb;sb();
+function rd(){const a=n("w1"),b=n("w2"),u=a-b;$("ro").textContent=a>0&&u>0&&b>=0?"Upthrust = "+(+u.toFixed(2))+" N\nRD = "+a+" ÷ "+(+u.toFixed(2))+" = "+(a/u).toFixed(3):"Weight in water must be less than weight in air."}$("w1").oninput=$("w2").oninput=rd;rd();
+function hy(){const d=+$("hl").value,y=60/d-48;$("hyd").style.transform="translateY("+y+"px)";$("ho").textContent="Reading: "+d.toFixed(2)+(d<1?"\nSinks DEEPER than in water.":d>1?"\nFloats HIGHER than in water.":"\nThe water mark.")}$("hl").onchange=hy;$("hl").value="1.0";hy();
+pick("g1q","g1b","g1o",["Floats","Sinks"],[["Steel nail in water",1],["Steel nail in mercury",0],["Empty sealed bottle in water",0],["Bottle full of sand in water",1],["Ice in water",0],["Stone in sea water",1]]);
+quiz("q2","s2",[["Upthrust acts…",["upwards","downwards"],0],["Upthrust equals the weight of…",["the object","the fluid displaced"],1],["For a floating body at rest, upthrust is…",["equal to its weight","greater than its weight"],0],["Apparent weight equals weight…",["plus upthrust","minus upthrust"],1],["U equals…",["ρVg","m/V"],0],["It is easier to float in…",["fresh water","sea water"],1],["A submarine dives by…",["taking in water","pumping out water"],0],["A hydrometer measures…",["mass","relative density"],1],["It sinks deeper in a…",["less dense liquid","denser liquid"],0],["The safe loading mark on a ship is the…",["meniscus","Plimsoll line"],1]]);
+</script>
+</body>
+</html>
