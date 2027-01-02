@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agriculture Chapter 8: Production of Tomato</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🍅 🗓️</div>
+<h1>Production of Tomato</h1>
+<p>Agriculture • Form One • Chapter 8</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Tomatoes in the expensive month</h2>
+<div id="story"><p>In September the market was red with tomatoes and Aisha's father earned almost nothing.</p><p>The next year Aisha counted backwards. She chose the month she wanted to <b>sell</b>, then worked out when to sow.</p><p>Her tomatoes came when there were few. <b>The calendar</b> was as important as the hoe.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ group tomatoes by growth habit<br>✅ plan production for the market<br>✅ raise and transplant seedlings<br>✅ water, feed, support, prune and mulch<br>✅ identify pests, diseases and disorders<br>✅ judge ripeness, harvest and handle fruit</p></section>
+
+<section><h2>1. Meet the tomato 🍅</h2>
+<div id="a2" class="mail"><p><b>Tomato</b> is a fruit vegetable that can grow all year. It has vitamins A, B and C, iron, phosphorus and <b>lycopene</b>, a red pigment that may help protect health.</p></div><button class="play" data-say="a2">🔊 Listen</button>
+<p>Fruit shapes include <b>globe, beefsteak, plum and cherry</b>. Tap each growth habit.</p><div class="flow"><button data-ty="0">🟢 Determinate</button><button data-ty="1">🔵 Indeterminate</button><button data-ty="2">🟡 Semi</button></div><div id="ty" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>2. Plan for the price 📅</h2>
+<p>Talk to buyers: which type, how much and when? Check your water. The book says prices in Tanzania are often <b>low from August to October</b> and <b>high from December to May</b>; local markets differ.</p><h3>Harvest date planner</h3><label for="sd">Sowing date</label><input type="date" id="sd" value="2027-09-15"><div id="hp" class="calc" aria-live="polite"></div></section>
+
+<section><h2>3. Right place 🌄</h2>
+<p>Well-drained sandy loam or clay loam, pH <b>5.5 to 6.5</b>, days <b>20 to 25 °C</b>, nights 15 to 17 °C, at least <b>6 hours of sun</b>, over 600 mm of water in a season. Above 35 °C or below 10 °C harms plants.</p><h3>Check your site ✅</h3><label for="tp">Day temperature (°C)</label><input type="number" id="tp" value="24" inputmode="decimal"><label for="sn">Hours of direct sun</label><input type="number" id="sn" value="8" inputmode="decimal"><label for="ph">Soil pH</label><input type="number" id="ph" value="6" inputmode="decimal"><div id="fit" class="calc" aria-live="polite"></div><p>Clear the land, plough 20 to 25 cm deep, break the lumps and make the bed to suit your water and season.</p></section>
+
+<section><h2>4. Seed and nursery 🌱</h2>
+<table><tr><th>Variety</th><th>Type</th><th>Days</th><th>Yield (book)</th></tr><tr><td>Uwezo RZ F1</td><td>hybrid</td><td>65 to 75</td><td>70 to 90 t/ha</td></tr><tr><td>Assila F1</td><td>hybrid, resists leaf curl virus</td><td>75</td><td>23 t/acre</td></tr><tr><td>Anna F1</td><td>hybrid, firm oval fruit</td><td>75</td><td>74 t/acre</td></tr><tr><td>Rio Grande</td><td>open-pollinated</td><td>75 to 80</td><td>12 to 25 t/acre</td></tr><tr><td>Cal J</td><td>open-pollinated</td><td>100 to 120</td><td>20 to 45 t/acre</td></tr></table><p class="tip">🔍 1 acre is about 4,047 m². So 74 t per acre is about <b>18 kg per m²</b>, not the "80 to 90 kg per m²" printed in the book.</p><p><b>Trays:</b> fill with compost or peat moss, one seed per cell 0.5 cm deep, shelter from sun and rain, spray to keep moist.<br><b>Soil nursery:</b> bed 50 to 100 cm wide and 15 to 20 cm high, rows 15 to 20 cm apart, mulch until sprouting, then shade.</p><label for="pn">Plants needed</label><input type="number" id="pn" value="1000" inputmode="decimal"><label for="tc">Cells per tray</label><select id="tc" style="width:100%;padding:10px;font-size:16px"><option value="105">105</option><option value="128">128</option><option value="200">200</option></select><div id="tr" class="calc" aria-live="polite"></div></section>
+
+<section><h2>5. Transplant and space 📏</h2>
+<p>Move at <b>20 to 30 days</b>, about 12 to 15 cm tall with 2 to 4 true leaves. Water less for a week first to <b>harden off</b>. Plant in the cool of the day, water at once and fill gaps after 10 days.</p><label for="sm">System</label><select id="sm" style="width:100%;padding:10px;font-size:16px"><option value="75,55">Raised or flat bed (rows 75 cm, plants 55 cm)</option><option value="135,40">Drip (rows 135 cm, plants 40 cm)</option><option value="150,50">Drip, indeterminate (rows 150 cm, plants 50 cm)</option></select><label for="ar">Area (m²)</label><input type="number" id="ar" value="1000" inputmode="decimal"><div id="sp" class="calc" aria-live="polite"></div><p>The book's ranges: beds 60 to 90 by 50 to 60 cm; drip 120 to 150 by 30 to 50 cm; indeterminate drip 150 by 50 cm.</p></section>
+
+<section><h2>6. Water and food 💧</h2>
+<p>In the dry season water <b>3 to 4 times a week</b> at the base, by furrow, drip or can. Uneven watering damages fruit.</p><p>Manure: 12 to 25 t per hectare each crop. Place fertiliser 10 cm from the stem and 5 cm deep, never on wet leaves. Use the maker's rate or an extension officer's advice.</p><div class="flow"><button data-fz="0">Week 1</button><button data-fz="1">Week 2 to 3</button><button data-fz="2">Week 4 to 6</button></div><div id="fz" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>7. Support, prune, mulch ✂️</h2>
+<p><b>Trellising:</b> lines on 3 m posts set every 1.5 to 2 m, good for indeterminate types. <b>Staking:</b> a stick 15 cm from the plant, good for semi-determinate types. Support keeps fruit off the ground, lets in air and light and makes picking easy.</p><p><b>Pruning:</b> pinch or cut extra side shoots of <b>indeterminate</b> plants only. <b>Mulch</b> with seed-free grass to save water and stop weeds.</p><h3>What does it need?</h3><div class="mail"><p id="gaq" class="big"></p></div><div class="pick" id="gab"></div><p id="gao" class="big"></p><p><b>Weeds:</b> keep the field clean, especially for the first 4 to 5 weeks. Rotate: grow other crops for at least three seasons before tomatoes return.</p></section>
+
+<section><h2>8. Crop doctor 🩺</h2>
+<table><tr><th>Problem</th><th>Signs</th><th>Action</th></tr><tr><td>Aphids</td><td>curled leaves, virus spread</td><td>soapy water, intercropping</td></tr><tr><td>Whiteflies</td><td>tiny white insects under leaves</td><td>resistant types, natural enemies</td></tr><tr><td>Bollworms</td><td>holes in fruit and leaves</td><td>hand pick, recommended insecticide</td></tr><tr><td>Spider mites</td><td>pale dots, webbing</td><td>weed control, recommended product</td></tr><tr><td>Nematodes</td><td>knotted, swollen roots</td><td>rotate away from tomato family</td></tr><tr><td>Cutworms</td><td>stems cut at ground</td><td>weed control, recommended insecticide</td></tr><tr><td>Late blight</td><td>spreading dark patches on leaves</td><td>preventive fungicide, airflow</td></tr><tr><td>Fusarium wilt</td><td>yellowing from the bottom up</td><td>resistant seed, rotation, no over-watering</td></tr><tr><td>Blossom end rot</td><td>sunken dark patch at fruit bottom</td><td>even watering, calcium, mulch</td></tr><tr><td>Sunscald</td><td>pale patch on fruit</td><td>keep leaf cover</td></tr></table><h3>Diagnose it</h3><div class="mail"><p id="gbq" class="big"></p></div><div class="pick" id="gbb"></div><p id="gbo" class="big"></p><p class="warn">⚠️ The book suggests kerosene with soap, or animal urine, as sprays. Do <b>not</b> put kerosene on food crops: it can burn leaves and taint fruit. Use clean soapy water, test it on a few leaves first, and follow Chapter 4 safety rules.</p></section>
+
+<section><h2>9. Pick at the right colour 🍅</h2>
+<p>Ready in about <b>70 to 90 days</b>, depending on variety and weather.</p><svg viewBox="0 0 320 195" style="width:100%;max-width:360px;display:block;margin:auto;background:#fff" role="img" aria-label="six ripeness stages of tomato"><circle cx="55" cy="40" r="30" fill="#558b2f"/><path d="M55 6l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="55" y="86" font-size="12" text-anchor="middle">I Mature green</text><circle cx="160" cy="40" r="30" fill="#7cb342"/><path d="M134 55A30 30 0 0 0 186 55Z" fill="#fdd835"/><path d="M160 6l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="160" y="86" font-size="12" text-anchor="middle">II Breaker</text><circle cx="265" cy="40" r="30" fill="#c0ca33"/><path d="M239 55A30 30 0 0 0 291 55Z" fill="#ff8f00"/><path d="M265 6l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="265" y="86" font-size="12" text-anchor="middle">III Turning</text><circle cx="55" cy="135" r="30" fill="#fb8c00"/><path d="M29 150A30 30 0 0 0 81 150Z" fill="#ec6a6a"/><path d="M55 101l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="55" y="181" font-size="12" text-anchor="middle">IV Pink</text><circle cx="160" cy="135" r="30" fill="#ef5350"/><path d="M134 150A30 30 0 0 0 186 150Z" fill="#e53935"/><path d="M160 101l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="160" y="181" font-size="12" text-anchor="middle">V Light red</text><circle cx="265" cy="135" r="30" fill="#b71c1c"/><path d="M265 101l-10 8 10 -2 10 2z" fill="#1b5e20"/><text x="265" y="181" font-size="12" text-anchor="middle">VI Red ripe</text></svg><table><tr><th>Stage</th><th>Colour</th></tr><tr><td>Mature green</td><td>all green</td></tr><tr><td>Breaker</td><td>first break to yellowish</td></tr><tr><td>Turning</td><td>more colour change showing</td></tr><tr><td>Pink</td><td>about 30 to 60% pink or red</td></tr><tr><td>Light red</td><td>60 to 90% pinkish red or red</td></tr><tr><td>Red ripe</td><td>more than 90% red</td></tr></table><h3>Name the stage</h3><div class="mail"><p id="gcq" class="big"></p></div><div class="pick" id="gcb"></div><p id="gco" class="big"></p><p class="tip">🚚 Far market: pick earlier. Near market: pick riper.</p></section>
+
+<section><h2>10. Handle and sell 🧺</h2>
+<p>Pick in the cool morning or evening, twisting gently. Do not drop fruit. <b>Sort in the shade</b>, pack in stackable, airy crates without over-filling, and transport covered and ventilated. Store best at <b>12 to 15 °C</b>, for about 2 to 14 days.</p><h3>Money planner 💰</h3><label for="cr">Crates to sell</label><input type="number" id="cr" value="60" inputmode="decimal"><label for="pr">Price per crate (TSh)</label><input type="number" id="pr" value="20000" inputmode="decimal"><label for="cs">All costs (TSh)</label><input type="number" id="cs" value="700000" inputmode="decimal"><label for="ls">Crates lost or spoiled</label><input type="number" id="ls" value="5" inputmode="decimal"><div id="inc" class="calc" aria-live="polite"></div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Differentiate determinate from indeterminate tomatoes.</summary><div><p>Determinate plants stop growing when fruiting; indeterminate keep growing and need support and pruning.</p></div></details>
+<details><summary>2. Give the suitable pH and day temperature.</summary><div><p>pH 5.5 to 6.5; 20 to 25 °C.</p></div></details>
+<details><summary>3. State two advantages of staking.</summary><div><p>Less disease and rot, cleaner fruit, easier picking, more plants in small space (any two).</p></div></details>
+<details><summary>4. What causes blossom end rot?</summary><div><p>Shortage of calcium reaching the fruit, often made worse by uneven watering.</p></div></details>
+<details><summary>5. Why rotate tomatoes with other crops?</summary><div><p>To break the life cycles of pests, nematodes and diseases.</p></div></details>
+<details><summary>6. Mention three ways to reduce losses after harvest.</summary><div><p>Gentle picking, sorting in shade, airy crates, cool storage, careful transport (any three).</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Ask a trader which months tomato prices are highest in your area.<br>▫️ Work backwards from that month to a sowing date.<br>▫️ Grow one tomato plant, support it and keep a weekly diary.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const addD=(v,n)=>{const d=new Date(v+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"})};
+const nf=x=>(+x.toFixed(2)).toLocaleString("en-US"),val=i=>Number($(i).value);
+const T_ty=["DETERMINATE\nBushy. Stops growing taller when it starts fruiting. Usually not pruned.", "INDETERMINATE\nKeeps growing and flowering. Needs support and pruning. Good in screen houses.", "SEMI-DETERMINATE\nIn between. Lives longer than determinate types. Stake it; pruning is not necessary."];document.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ty]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ty").textContent=T_ty[+b.dataset.ty]});
+const T_fz=["1 WEEK AFTER TRANSPLANTING\nNPK high in phosphorus, e.g. 10:40:10, for roots. Repeat in week 3.", "NEW LEAVES\nNPK high in nitrogen, e.g. 20:10:10.", "FLOWERING\nA complete NPK as the maker advises, for flowers and fruit."];document.querySelectorAll("[data-fz]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-fz]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("fz").textContent=T_fz[+b.dataset.fz]});
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function hp(){const v=$("sd").value;if(!v){$("hp").textContent="Choose a date.";return}const t=new Date(v+"T00:00:00Z");t.setUTCDate(t.getUTCDate()+25);const tv=t.toISOString().slice(0,10),h=new Date(t);h.setUTCDate(h.getUTCDate()+80);const m=h.getUTCMonth();$("hp").textContent="🌱 Transplant about "+addD(v,25)+"\n🍅 First harvest about "+addD(tv,70)+" to "+addD(tv,90)+"\n"+(m>=7&&m<=9?"⚠️ "+MON[m]+": often a low-price month.":m===11||m<=4?"💰 "+MON[m]+": often a high-price month.":"ℹ️ "+MON[m]+": ask your market.")}$("sd").oninput=hp;hp();
+function fit(){const t=val("tp"),s=val("sn"),p=val("ph"),bad=[];if(!(t>=20&&t<=25))bad.push("day temperature outside 20 to 25 °C");if(!(s>=6&&s<=24))bad.push("needs at least 6 hours of sun");if(!(p>=5.5&&p<=6.5))bad.push("pH outside 5.5 to 6.5");$("fit").textContent=bad.length?"⚠️ "+bad.join("\n⚠️ "):"✅ Good conditions for tomato."}["tp","sn","ph"].forEach(i=>$(i).oninput=fit);fit();
+function tr(){const n=val("pn"),c=val("tc"),s=Math.ceil(n*1.1-1e-9);$("tr").textContent=n>0?"Sow "+s.toLocaleString("en-US")+" cells (10% spare)\n= "+Math.ceil(s/c)+" trays":"Type the number of plants."}$("pn").oninput=$("tc").onchange=tr;tr();
+function sp(){const[r,p]=$("sm").value.split(",").map(Number),a=val("ar");$("sp").textContent=a>0?"About "+Math.floor(a/(r/100*p/100)+1e-9).toLocaleString("en-US")+" plants":"Type the area."}$("ar").oninput=$("sm").onchange=sp;sp();
+function inc(){const[n,p,c,l]=["cr","pr","cs","ls"].map(val);if(!(n>=0&&p>=0&&c>=0&&l>=0&&l<=n)){$("inc").textContent="Check the numbers: losses cannot be more than crates.";return}const s=(n-l)*p,d=s-c;$("inc").textContent="Sales: TSh "+nf(s)+"\n"+(d>0?"✅ Profit: TSh "+nf(d):d<0?"❌ Loss: TSh "+nf(-d):"Break even.")+"\nSpoiled fruit cost you TSh "+nf(l*p)}["cr","pr","cs","ls"].forEach(i=>$(i).oninput=inc);inc();
+pick("gaq","gab","gao",["Trellis and prune", "Stake only", "No pruning"],[["An indeterminate tomato in a screen house", 0], ["A semi-determinate plant beginning to lean", 1], ["A low, bushy determinate variety", 2]]);
+pick("gbq","gbb","gbo",["Late blight", "Wilt", "End rot", "Sunscald", "Nematodes", "Cutworm"],[["Dark patches spread fast on leaves in cool wet weather", 0], ["Yellowing starts low and climbs the plant", 1], ["A sunken dark patch at the bottom of the fruit", 2], ["A pale patch on the side facing the hot sun", 3], ["Roots are full of knots", 4], ["New seedlings are cut at soil level", 5]]);
+pick("gcq","gcb","gco",["Mature green", "Breaker", "Turning", "Pink", "Light red", "Red ripe"],[["The whole surface is green but full size", 0], ["A first small break from green to yellowish", 1], ["About half the fruit is pink or red", 3], ["Almost the whole fruit, over 90%, is red", 5], ["About three quarters is pinkish red", 4]]);
+quiz("q2","s2",[["Keeps growing and needs pruning:", ["indeterminate", "determinate"], 0], ["Red pigment in tomato:", ["chlorophyll", "lycopene"], 1], ["Suitable pH:", ["5.5 to 6.5", "8 to 9"], 0], ["Transplant seedlings at…", ["5 days", "20 to 30 days"], 1], ["High phosphorus fertiliser helps first…", ["roots", "storage"], 0], ["Blossom end rot relates to…", ["iron", "calcium"], 1], ["A stick to hold one plant:", ["staking", "mulching"], 0], ["First colour change stage:", ["red ripe", "breaker"], 1], ["Sort tomatoes…", ["in the shade", "in hot sun"], 0], ["Best storage:", ["35 °C", "12 to 15 °C"], 1]]);
+</script>
+</body>
+</html>
