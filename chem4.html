@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemistry Chapter 4: Matter</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🧊 💨</div>
+<h1>Matter</h1>
+<p>Chemistry • Form One • Chapter 4</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Where did the water go?</h2>
+<div id="story"><p>Baraka left a cup of water on the window. Two days later the cup was dry.</p><p>That same morning his mother's ice melted, his father welded a gate, and the smell of chapati reached him from three houses away.</p><p>All these have one answer: <b>matter is made of tiny particles that are always moving</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ describe the states of matter<br>✅ name the changes of state<br>✅ explain the particle and kinetic nature of matter<br>✅ tell physical changes from chemical changes<br>✅ state what causes rusting</p></section>
+
+<section><h2>1. States of matter 🧊💧💨</h2>
+<p><b>Matter</b> has mass and occupies space.</p><p>Heat or cool water and watch its particles. <small>(A simple model at normal sea-level pressure; not to scale.)</small></p><svg viewBox="0 0 200 150" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Particles of water"><rect x="2" y="2" width="196" height="146" fill="none" stroke="#455a64" stroke-width="3"/><g id="pts"></g></svg><label for="tmp">Temperature: <b id="tmpv"></b></label><input type="range" id="tmp" min="-30" max="130" value="-10"><div id="tmpo" class="calc" aria-live="polite"></div><table><tr><th>Property</th><th>Solid</th><th>Liquid</th><th>Gas</th></tr><tr><td>Shape</td><td>fixed</td><td>of container</td><td>of container</td></tr><tr><td>Volume</td><td>fixed</td><td>fixed</td><td>fills container</td></tr><tr><td>Particles</td><td>very close, in order</td><td>close, no order</td><td>far apart</td></tr><tr><td>Movement</td><td>vibrate</td><td>slide past</td><td>fast, random</td></tr><tr><td>Squash it?</td><td>hardly</td><td>hardly</td><td>easily</td></tr></table><h3>Plasma ⚡</h3><p>A gas heated so strongly (or given so much electrical energy) that particles break into <b>ions and free electrons</b>. Found in lightning, stars and plasma screens. Liquids, gases and plasma can flow, so they are called <b>fluids</b>.</p><h3>Solid, liquid, gas or plasma?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Changes of state 🔄</h2>
+<table><tr><th>Change</th><th>From → to</th><th>Energy</th><th>Example</th></tr><tr><td><b>Melting</b></td><td>solid → liquid</td><td>taken in</td><td>ice to water</td></tr><tr><td><b>Freezing</b></td><td>liquid → solid</td><td>given out</td><td>water to ice</td></tr><tr><td><b>Vaporisation</b></td><td>liquid → gas</td><td>taken in</td><td>boiling, drying</td></tr><tr><td><b>Condensation</b></td><td>gas → liquid</td><td>given out</td><td>dew, drops on a lid</td></tr><tr><td><b>Sublimation</b></td><td>solid → gas</td><td>taken in</td><td>dry ice, camphor</td></tr><tr><td><b>Deposition</b></td><td>gas → solid</td><td>given out</td><td>frost</td></tr><tr><td><b>Ionisation</b></td><td>gas → plasma</td><td>taken in</td><td>lightning</td></tr><tr><td><b>Deionisation</b></td><td>plasma → gas</td><td>given out</td><td>after lightning</td></tr></table><p>🌡️ <b>Melting point:</b> the temperature at which a solid turns to liquid (ice: 0 °C). The temperature stays the same until all of it melts.<br>🫧 <b>Boiling point:</b> the temperature at which the vapour pressure of a liquid equals the pressure around it (water: 100 °C at sea level; lower on mountains).</p><p class="tip">⚡ <b>Evaporation</b> happens at the surface at any temperature. <b>Boiling</b> happens throughout the liquid at the boiling point.</p><h3>Name the change</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>3. Why changes of state matter 🌍</h2>
+<div class="flow"><button data-use="0">🌧️ Water cycle</button><button data-use="1">🧊 Fridge</button><button data-use="2">🏭 Refinery</button><button data-use="3">⚙️ Metals</button><button data-use="4">🚂 Steam</button><button data-use="5">👕 Drying</button></div><div id="use" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>4. Matter is made of particles 🔬</h2>
+<p>In 1827 the botanist <b>Robert Brown</b> saw tiny particles from pollen in water moving in a zigzag. This is <b>Brownian motion</b>: moving water particles keep hitting them from all sides.</p><svg viewBox="0 0 200 150" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Brownian motion"><rect x="2" y="2" width="196" height="146" fill="none" stroke="#455a64" stroke-width="3"/><g id="brw"></g></svg><button id="brb">▶ Watch the zigzag</button><p><b>Diffusion</b> is the movement of particles from a region of <b>high</b> concentration to a region of <b>low</b> concentration. That is why you smell food or perfume from far away. It is faster when warmer.</p><h3>Dilution experiment 🟣</h3><p>0.5 g of potassium permanganate is dissolved in 100 cm³ (beaker A). For each new beaker, take 20 cm³ and add water to 100 cm³.</p><svg viewBox="0 0 120 120" style="width:130px;display:block;margin:auto" role="img" aria-label="Beaker of purple solution"><rect id="pm" x="20" y="30" width="80" height="80" fill="#6a1b9a"/><path d="M18 15 V112 H102 V15" fill="none" stroke="#455a64" stroke-width="3"/></svg><label for="dil">Beaker: <b id="dilv"></b></label><input type="range" id="dil" min="0" max="4" value="0"><div id="dilo" class="calc" aria-live="polite"></div><p>The colour gets fainter but is still there: even a tiny crystal contains a huge number of particles.</p><p class="warn">🧤 Teacher supervision: permanganate stains and harms skin and eyes. <b>Ether</b> is very flammable and its vapour causes drowsiness: use <b>perfume</b> or watch a teacher demonstration, never near a flame.</p></section>
+
+<section><h2>5. Physical and chemical changes ⚗️</h2>
+<div id="pc" class="mail"><p>A <b>physical change</b> makes no new substance. A <b>chemical change</b> makes one or more new substances.</p></div><button class="play" data-say="pc">🔊 Listen</button>
+<table><tr><th>Physical</th><th>Chemical</th></tr><tr><td>no new substance</td><td>new substance formed</td></tr><tr><td>usually easy to reverse</td><td>usually hard to reverse</td></tr><tr><td>change of state, shape or size</td><td>burning, rusting, rotting, cooking</td></tr><tr><td>energy may be taken in or given out</td><td>energy may be taken in or given out</td></tr></table><p>🔎 Signs of a chemical change: new colour, gas bubbles, new smell, heat or light, a solid appearing. One sign alone does not prove it (boiling also makes bubbles).</p><div class="flow"><button data-ph="0">🧊 Melting ice</button><button data-ph="1">✂️ Cutting foil</button><button data-ph="2">🏺 Moulding clay</button><button data-ph="3">🪵 Burning wood</button><button data-ph="4">🥭 Rotting mango</button><button data-ph="5">🦷 Tooth decay</button></div><div id="ph" class="calc" aria-live="polite">Tap a button.</div><h3>Physical or chemical?</h3><div class="mail"><p id="g3q" class="big"></p></div><div class="pick" id="g3b"></div><p id="g3o" class="big"></p></section>
+
+<section><h2>6. Rusting 🟤</h2>
+<p><b>Rusting</b> is a chemical change in which iron forms a reddish-brown coating called <b>rust</b>.</p><p class="tip">⚡ <b>Iron + oxygen + water → rust.</b> Salt makes it faster.</p><h3>The four test tubes</h3><p>Guess first, then tap. Wait about three days in a real experiment.</p><div class="flow"><button data-rt="0">Tube A: wet cotton</button><button data-rt="1">Tube B: boiled water + oil</button><button data-rt="2">Tube C: drying agent + stopper</button><button data-rt="3">Tube D: nails in open air</button></div><div id="rt" class="calc" aria-live="polite">Tap a button.</div><p>🛡️ <b>Prevent rust:</b> paint, oil or grease, galvanising (coating with zinc), plastic coating, keeping iron dry.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. What makes something matter?</summary><div><p>It has mass and occupies space.</p></div></details>
+<details><summary>2. Why are solids not called fluids?</summary><div><p>Their particles are held in fixed positions and cannot flow past one another.</p></div></details>
+<details><summary>3. Why do gases expand more than solids when heated equally?</summary><div><p>Their particles are far apart with very weak attraction, so they move farther apart easily.</p></div></details>
+<details><summary>4. Why does hot food smell from far but cold food hardly does?</summary><div><p>Hot particles move faster and more escape as vapour, so they diffuse farther.</p></div></details>
+<details><summary>5. What happens to a balloon put in a freezer?</summary><div><p>It shrinks: particles move more slowly and hit the walls less strongly.</p></div></details>
+<details><summary>6. Copper expands when heated. Explain.</summary><div><p>Its particles vibrate more and move slightly farther apart. The particles themselves do not get bigger.</p></div></details>
+<details><summary>7. Differentiate physical and chemical changes with one example each.</summary><div><p>Physical: no new substance, e.g. melting ice. Chemical: new substance, e.g. burning wood.</p></div></details>
+<details><summary>8. State the conditions for rusting.</summary><div><p>Iron, oxygen and water.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Put ice in a closed clear bottle and write every change you see for one hour.<br>▫️ Find three examples of diffusion at home.<br>▫️ List five physical and five chemical changes in your kitchen.<br>▫️ With a parent, put a nail in water and another in a dry closed jar. Compare after a week.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_use=["WATER CYCLE\nSun evaporates water → vapour cools and condenses into clouds → rain.", "REFRIGERATION\nA liquid refrigerant evaporates and takes in heat, so the inside becomes cold.", "DISTILLATION\nBoil, then cool the vapour. Fractional distillation separates petrol, kerosene and diesel.", "METALLURGY\nMelt metals, shape them, let them solidify; make alloys.", "STEAM ENGINES AND ELECTRICITY\nSteam pushes engines and turns turbines.", "DRYING\nWater evaporates from wet clothes, maize and fish."];document.querySelectorAll("[data-use]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-use]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("use").textContent=T_use[+b.dataset.use]});
+const T_ph=["PHYSICAL\nStill water. No new substance.", "PHYSICAL\nOnly size changed.", "PHYSICAL\nOnly shape changed.", "CHEMICAL\nAsh, smoke and gases are new substances.", "CHEMICAL\nNew substances form; smell and colour change.", "CHEMICAL\nAcids from bacteria attack the tooth."];document.querySelectorAll("[data-ph]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ph]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ph").textContent=T_ph[+b.dataset.ph]});
+const T_rt=["A: iron nails + air + water\n✅ RUSTS", "B: boiling removes dissolved air; oil stops air entering.\nWater, but no oxygen.\n❌ No rust", "C: anhydrous calcium chloride absorbs water. The tube MUST be closed with a stopper.\nAir, but no water.\n❌ No rust", "D: open air holds some water vapour.\n⏳ Little or slow rust; more in humid places such as the coast."];document.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-rt]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("rt").textContent=T_rt[+b.dataset.rt]});
+const NS="http://www.w3.org/2000/svg",R=()=>Math.random();
+function dot(p,r,f){const c=document.createElementNS(NS,"circle");c.setAttribute("r",r);c.setAttribute("fill",f);p.appendChild(c);return c}
+const P=[];for(let i=0;i<30;i++)P.push({c:dot($("pts"),8,"#1e88e5"),x:10+R()*180,y:10+R()*130,a:R()*6.28});
+function state(){const t=+$("tmp").value;return t<0?0:t<100?1:2}
+function move(){const t=+$("tmp").value,s=state();P.forEach((p,i)=>{if(s===0){const j=0.5+(t+30)/25;p.x=55+(i%6)*18+(R()-.5)*j;p.y=68+Math.floor(i/6)*17+(R()-.5)*j}
+else{const v=s===1?1+t/40:6+(t-100)/6;p.a+=(R()-.5)*(s===1?1.6:.4);p.x+=Math.cos(p.a)*v;p.y+=Math.sin(p.a)*v;const top=s===1?78:11;if(p.x<11||p.x>189){p.a=3.14-p.a;p.x=Math.max(11,Math.min(189,p.x))}if(p.y<top||p.y>139){p.a=-p.a;p.y=Math.max(top,Math.min(139,p.y))}}p.c.setAttribute("cx",p.x);p.c.setAttribute("cy",p.y)})}
+function info(){const t=+$("tmp").value;$("tmpv").textContent=t+" °C";$("tmpo").textContent=t<0?"SOLID (ice): close, in order, only vibrating.":t===0?"0 °C: melting or freezing point. Ice and water can exist together.":t<100?"LIQUID (water): close, no order, sliding past each other.\nSome particles evaporate from the surface.":t===100?"100 °C: boiling point at sea level. Water turns to steam.":"GAS (water vapour): far apart, fast, filling the box."}
+$("tmp").oninput=()=>{info();move()};info();move();setInterval(move,90);
+const W=[];for(let i=0;i<35;i++)W.push({c:dot($("brw"),3,"#90caf9"),x:5+R()*190,y:5+R()*140});
+const big=dot($("brw"),8,"#d32f2f"),path=document.createElementNS(NS,"polyline");path.setAttribute("fill","none");path.setAttribute("stroke","#d32f2f");$("brw").appendChild(path);
+let bx=100,by=75,pts=[],tm=null;const draw=()=>{big.setAttribute("cx",bx);big.setAttribute("cy",by);W.forEach(w=>{w.c.setAttribute("cx",w.x);w.c.setAttribute("cy",w.y)})};draw();
+$("brb").onclick=()=>{if(tm){clearInterval(tm);tm=null;$("brb").textContent="▶ Watch the zigzag";return}$("brb").textContent="⏸ Stop";tm=setInterval(()=>{bx=Math.max(10,Math.min(190,bx+(R()-.5)*22));by=Math.max(10,Math.min(140,by+(R()-.5)*22));pts.push(bx+","+by);if(pts.length>30)pts.shift();path.setAttribute("points",pts.join(" "));W.forEach(w=>{w.x=Math.max(5,Math.min(195,w.x+(R()-.5)*16));w.y=Math.max(5,Math.min(145,w.y+(R()-.5)*16))});draw()},250)};
+function dil(){const k=+$("dil").value,m=[0.5,0.1,0.02,0.004,0.0008];$("dilv").textContent="ABCDE"[k];$("pm").setAttribute("fill-opacity",[1,.7,.42,.2,.08][k]);$("dilo").textContent="Permanganate in 100 cm³: "+m[k]+" g"+(k?"\n5 times weaker than beaker "+"ABCDE"[k-1]:"\nThe strongest solution.")}
+$("dil").oninput=dil;dil();
+pick("g1q","g1b","g1o",["Solid","Liquid","Gas","Plasma"],[["Charcoal",0],["Milk",1],["Oxygen",2],["Lightning",3],["Sand",0],["Air in a tyre",2],["Kerosene",1]]);
+pick("g2q","g2b","g2o",["Melting","Freezing","Vaporisation","Condensation","Sublimation","Deposition"],[["Butter becomes liquid in the pan",0],["Drops form outside a cold soda bottle",3],["Wet clothes dry in the sun",2],["Juice becomes an ice lolly",1],["Mothballs slowly get smaller",4],["Frost forms directly from water vapour",5]]);
+pick("g3q","g3b","g3o",["Physical","Chemical"],[["Drying wet clothes",0],["Lighting a match",1],["Grinding chalk",0],["Digesting food",1],["Dissolving sugar in tea",0],["Cooking an egg",1],["Magnetising iron",0],["Food scraps turning into compost",1]]);
+quiz("q2","s2",[["Which has a fixed shape?",["solid","liquid"],0],["Gas particles are…",["tightly packed","far apart"],1],["Liquid to gas is…",["vaporisation","condensation"],0],["Solid straight to gas is…",["melting","sublimation"],1],["Brownian motion is…",["random zigzag","straight and orderly"],0],["Diffusion goes from…",["low to high concentration","high to low concentration"],1],["A new substance forms in a…",["chemical change","physical change"],0],["Burning paper is a…",["physical change","chemical change"],1],["Rusting needs iron, water and…",["oxygen","oil"],0],["Galvanising coats iron with…",["salt","zinc"],1]]);
+</script>
+</body>
+</html>
