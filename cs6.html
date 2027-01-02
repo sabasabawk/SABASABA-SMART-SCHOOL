@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 6: Computer System Maintenance</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🧰 ⚙️</div>
+<h1>Computer System Maintenance</h1>
+<p>Computer Science • Form One • Chapter 6</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Kode's careful Saturday</h2>
+<div id="story"><p>Kode designs posters at home. His computer feeds his family, so he cannot afford a breakdown.</p><p>Every Saturday he updates his software, scans for viruses, backs up his work and removes files he does not need.</p><p>His friend waits until things break. Guess who loses more money.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ explain computer system maintenance<br>✅ tell preventive, corrective and routine maintenance apart<br>✅ use maintenance tools safely<br>✅ clean and replace basic parts with guidance<br>✅ use disk cleanup, defragmentation and check disk</p></section>
+
+<section><h2>1. What is maintenance? 🧰</h2>
+<div id="h6" class="mail"><p><b>Computer system maintenance</b> is the set of activities that keep a computer system working smoothly, reliably and securely over time.</p></div><button class="play" data-say="h6">🔊 Listen</button>
+<div class="flow"><button data-ty="0">🛡️ Preventive</button><button data-ty="1">🔧 Corrective</button><button data-ty="2">🗓️ Routine</button></div><div id="ty" class="calc" aria-live="polite">Tap a button.</div><h3>Before or after the fault?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Tools and static electricity ⚡</h2>
+<p><b>ESD (electrostatic discharge)</b> is a sudden flow of static electricity. A spark too small to feel can destroy a chip.</p><div class="flow"><button data-to="0">🖌️ Soft brush</button><button data-to="1">💨 Air</button><button data-to="2">🧴 Alcohol</button><button data-to="3">🧻 Cloth</button><button data-to="4">🔗 Wrist strap</button><button data-to="5">🟦 Mat</button></div><div id="to" class="calc" aria-live="polite">Tap a button.</div><p class="warn">⚠️ Never open a <b>power supply unit</b> or an old <b>CRT monitor</b>: they can hold dangerous charge even when unplugged. Replace the unit or call a technician. Never wear the wrist strap near live mains.</p></section>
+
+<section><h2>3. Preventive maintenance 🛡️</h2>
+<p><b>Hardware:</b> airflow, power connections, temperature, disk health, cleaning.<br><b>Software:</b> updates, performance checks, backups, antivirus scans.</p><h3>Clean RAM (only if needed) 🧠</h3><p>Tap the steps in the correct order.</p><div class="flow" id="rm"><button data-n="3">Blow and brush gently; do not touch the gold contacts</button><button data-n="0">Shut down and unplug</button><button data-n="5">Push it back until the clips click</button><button data-n="2">Release the clips and lift the module by its edges</button><button data-n="4">Let it dry completely</button><button data-n="1">Put on the antistatic strap and open the case</button></div><div id="rmo" class="calc" aria-live="polite">Which comes first?</div><button id="rmr">🔄 Start again</button><h3>My weekly maintenance checklist ✅</h3><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="wk" style="width:22px;height:22px;flex:none;margin:0"><span>Install updates</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="wk" style="width:22px;height:22px;flex:none;margin:0"><span>Run a virus scan</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="wk" style="width:22px;height:22px;flex:none;margin:0"><span>Back up important files</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="wk" style="width:22px;height:22px;flex:none;margin:0"><span>Delete files I no longer need</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="wk" style="width:22px;height:22px;flex:none;margin:0"><span>Check that fans and vents are clear</span></label><div id="wo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>4. Corrective maintenance 🔧</h2>
+<p>Examples: replacing a dead disk, RAM, screen or power supply; clearing a paper jam. <b>Back up first</b> where you can.</p><h3>Replace a hard disk</h3><p>Tap the steps in the correct order.</p><div class="flow" id="hd"><button data-n="4">SATA data cable to the motherboard; SATA power cable from the power supply</button><button data-n="2">Unplug the data and power cables from the old disk</button><button data-n="0">Back up the data if the disk still works</button><button data-n="5">Close up, switch on and check that BIOS sees the disk</button><button data-n="3">Fit the new disk and screw it in</button><button data-n="1">Shut down, unplug and open the case</button></div><div id="hdo" class="calc" aria-live="polite">Which comes first?</div><button id="hdr">🔄 Start again</button><p><b>New motherboard?</b> It must suit the CPU, RAM and case. Photograph the cables first, and put fresh thermal paste under the CPU cooler.</p><h3>BIOS and CMOS battery 🕰️</h3><div id="bi" class="mail"><p><b>BIOS</b> (on newer computers, <b>UEFI</b>) is firmware that starts the computer and holds hardware settings. A small coin battery keeps the clock and settings.</p></div><button class="play" data-say="bi">🔊 Listen</button>
+<ul><li>Enter setup by pressing F2, Delete, F10, F12 or Esc at start-up; it depends on the maker.</li><li>Wrong date and time every start-up often means a weak battery (often CR2032).</li><li>Change only settings you understand. A failed BIOS update can stop the computer.</li></ul><h3>Printer care 🖨️</h3><p>Switch off and unplug; wipe the outside; remove paper dust; pull jammed paper gently along the paper path; use suitable paper and ink.</p></section>
+
+<section><h2>5. Routine maintenance 🗓️</h2>
+<p><b>Disk Cleanup:</b> search "disk cleanup" → choose the drive → tick file types → OK.<br><b>Defragment and Optimize Drives:</b> choose the drive → Optimize.<br><b>Check disk:</b> File Explorer → right-click drive → Properties → Tools → Check.</p><h3>See defragmentation 🧩</h3><p>Each colour is one file scattered on a hard disk.</p><div id="dk" style="display:grid;grid-template-columns:repeat(8,1fr);gap:4px" role="img" aria-label="disk blocks"></div><button id="df">🧲 Defragment</button><button id="sc">🔀 Scatter again</button><div id="do" class="calc" aria-live="polite"></div><p class="warn">⚠️ Defragment <b>hard disks</b> only. An SSD does not need it; Windows "Optimize" gives an SSD a different, suitable command (TRIM).</p><h3>Updates 🔄</h3><p>Windows: Start → Settings → Windows Update. Keep drivers, programs and antivirus current too.</p></section>
+
+<section><h2>6. Project: plan your own PC 🖥️</h2>
+<p>Tick each part you have chosen, and check that they fit each other.</p><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>Motherboard</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>CPU (fits the motherboard socket)</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>CPU cooler and thermal paste</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>RAM (right type)</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>SSD or hard disk</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>Power supply (enough watts)</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>Case (fits the board)</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>Monitor, keyboard and mouse</span></label><label style="display:flex;gap:10px;align-items:center;padding:8px 0;font-weight:400"><input type="checkbox" class="pc" style="width:22px;height:22px;flex:none;margin:0"><span>Operating system</span></label><div id="pco" class="calc" aria-live="polite"></div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define computer system maintenance.</summary><div><p>Activities that keep a computer system working smoothly, reliably and securely.</p></div></details>
+<details><summary>2. Differentiate preventive from corrective maintenance.</summary><div><p>Preventive is done before a fault to stop it; corrective repairs a fault after it happens.</p></div></details>
+<details><summary>3. Why wear an antistatic wrist strap?</summary><div><p>To stop static electricity damaging sensitive components.</p></div></details>
+<details><summary>4. Why must RAM be dry before refitting?</summary><div><p>Liquid can cause a short circuit when power is applied.</p></div></details>
+<details><summary>5. What does a disk defragmenter do?</summary><div><p>Puts the pieces of each file together on a hard disk so they are read faster.</p></div></details>
+<details><summary>6. What are the signs of a weak CMOS battery?</summary><div><p>Wrong date and time, and BIOS settings returning to default.</p></div></details>
+<details><summary>7. State three routine software tasks.</summary><div><p>Updates, virus scans, backups, disk cleanup, password changes after a breach (any three).</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Write a one-month maintenance plan for a school computer.<br>▫️ With your teacher, run Disk Cleanup and note the space freed.<br>▫️ Plan a desktop computer: list each part, its specification and price.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_ty=["PREVENTIVE\nDone BEFORE a problem: cleaning, checks, updates, backups.", "CORRECTIVE\nDone AFTER a fault: repair or replace. Also called breakdown or run-to-failure maintenance.", "ROUTINE\nDone on a TIMETABLE: disk cleanup, checking fans, updates."];document.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ty]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ty").textContent=T_ty[+b.dataset.ty]});
+const T_to=["SOFT-BRISTLE BRUSH\nSweeps off stubborn dust. Use a clean, unused one.", "COMPRESSED AIR or BLOWER\nBlows dust out. Keep a little distance and hold fans still.", "ISOPROPYL ALCOHOL (90%+)\nCleans residue and dries fast. Flammable: no flames.", "LINT-FREE CLOTH\nLeaves no threads behind.", "ANTISTATIC WRIST STRAP\nClip it to bare metal of the unplugged case. It carries static safely away.", "ANTISTATIC MAT\nA safe surface for parts."];document.querySelectorAll("[data-to]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-to]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("to").textContent=T_to[+b.dataset.to]});
+let n_rm=0;const B_rm=[...document.querySelectorAll("#rm button")];B_rm.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_rm){n_rm++;b.disabled=true;b.textContent=n_rm+". "+b.textContent;$("rmo").textContent=n_rm===B_rm.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("rmo").textContent="❌ Not yet. Think: what must happen first?"});$("rmr").onclick=()=>{n_rm=0;B_rm.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("rmo").textContent="Which comes first?"};
+let n_hd=0;const B_hd=[...document.querySelectorAll("#hd button")];B_hd.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_hd){n_hd++;b.disabled=true;b.textContent=n_hd+". "+b.textContent;$("hdo").textContent=n_hd===B_hd.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("hdo").textContent="❌ Not yet. Think: what must happen first?"});$("hdr").onclick=()=>{n_hd=0;B_hd.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("hdo").textContent="Which comes first?"};
+function cnt(c,o,done){const a=[...document.querySelectorAll("."+c)];const f=()=>{const n=a.filter(x=>x.checked).length;$(o).textContent=n+" of "+a.length+(n===a.length?"\n🎉 "+done:" done")};a.forEach(x=>x.onchange=f);f()}cnt("wk","wo","Well maintained this week!");cnt("pc","pco","Your parts list is complete!");
+const C=["#e53935","#1e88e5","#43a047","#fdd835","#eceff1"],base=[];C.forEach((c,i)=>{for(let k=0;k<(i<4?7:4);k++)base.push(i)});const MIX=base.map((v,i)=>base[(i*13)%32]);
+function dk(a,msg){const d=$("dk");d.textContent="";a.forEach(v=>{const e=document.createElement("div");e.style.cssText="height:28px;border-radius:4px;border:1px solid #90a4ae;background:"+C[v];d.append(e)});$("do").textContent=msg}
+$("df").onclick=()=>dk([...MIX].sort((a,b)=>a-b),"Tidy: each file is in one piece, and free space is together.");$("sc").onclick=()=>dk(MIX,"Scattered: the disk head must jump around.");dk(MIX,"Scattered: the disk head must jump around.");
+pick("g1q","g1b","g1o",["Before (preventive)","After (corrective)"],[["Blowing out dust every few months",0],["Replacing a dead power supply",1],["Backing up files on Friday",0],["Clearing a paper jam",1],["Installing security updates",0],["Replacing a cracked screen",1]]);
+quiz("q2","s2",[["Maintenance done before a fault:",["preventive","corrective"],0],["Run-to-failure is another name for…",["routine","corrective"],1],["ESD means…",["static discharge","a disk type"],0],["Never open a…",["desktop side panel","power supply unit"],1],["Do not touch RAM on its…",["gold contacts","edges"],0],["SATA power comes from the…",["motherboard data port","power supply"],1],["Removes unneeded files:",["Disk Cleanup","BIOS"],0],["Do not defragment an…",["HDD","SSD"],1],["The CMOS battery keeps…",["date and settings","your documents"],0],["Best before replacing a disk:",["format your backup","back up data"],1]]);
+</script>
+</body>
+</html>

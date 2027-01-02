@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 5: Computer Handling and Care</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🛡️ 🔌</div>
+<h1>Computer Handling and Care</h1>
+<p>Computer Science • Form One • Chapter 5</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 One cup of tea</h2>
+<div id="story"><p>The school secretary placed her tea beside the computer. The phone rang. She turned quickly, and the cup tipped over the keyboard.</p><p>At the same moment the lights flickered and went off. A week of typed exam questions had not been saved.</p><p>One cup and one power cut. Both could have been prevented.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ explain computer handling and care<br>✅ clean a computer safely<br>✅ protect it from heat, humidity, liquids and power problems<br>✅ shut down and move a computer correctly<br>✅ protect it with passwords, updates and antivirus</p></section>
+
+<section><h2>1. Why care for a computer? 🛡️</h2>
+<div id="h5" class="mail"><p><b>Computer handling and care</b> means the habits and precautions that keep hardware and software safe, working well and lasting long.</p></div><button class="play" data-say="h5">🔊 Listen</button>
+<p>Good care saves repair money, protects data and keeps work going. It has three parts: <b>hardware care</b>, <b>software care</b> and <b>safe handling</b>.</p><h3>Safe or risky?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Dust and cleaning 🧹</h2>
+<p>Tap to see what dust does:</p><div class="flow"><button data-du="0">🌡️ Heat</button><button data-du="1">🔊 Noise</button><button data-du="2">💥 Crashes</button><button data-du="3">⏳ Short life</button><button data-du="4">🔌 Bad contact</button><button data-du="5">🔥 Fire</button></div><div id="du" class="calc" aria-live="polite">Tap a button.</div><p class="warn">⚠️ <b>Before cleaning:</b> shut down and unplug. Use <b>isopropyl alcohol (90% or higher)</b> on a cloth, only where needed, and let it dry. Never use water, household cleaners or hydrogen peroxide inside a computer. Do not use a household vacuum cleaner inside: it can build up static.</p><h3>Clean inside a desktop: order the steps 🔧</h3><p>Tap the steps in the correct order.</p><div class="flow" id="cl"><button data-n="2">Blow out dust, holding the fans still</button><button data-n="4">Close the case and reconnect</button><button data-n="0">Shut down and unplug</button><button data-n="5">Switch on and test</button><button data-n="1">Open the side panel</button><button data-n="3">Brush and wipe gently</button></div><div id="clo" class="calc" aria-live="polite">Which comes first?</div><button id="clr">🔄 Start again</button><table><tr><th>Part</th><th>How to clean</th></tr><tr><td>keyboard</td><td>turn upside down, blow or brush, wipe with a slightly damp soft cloth</td></tr><tr><td>optical mouse</td><td>unplug, wipe the feet and sensor with a cotton swab</td></tr><tr><td>screen</td><td>switch off, dry microfiber first; then damp the cloth, never spray the screen</td></tr></table><p class="tip">🗓️ A good habit: clean inside every three to six months, more often in a dusty room.</p></section>
+
+<section><h2>3. Heat, humidity and liquids 🌡️💧</h2>
+<h3>Check your computer room</h3><label for="tc">Temperature: <b id="tcv">24</b> °C</label><input type="range" id="tc" min="5" max="45" value="24" style="width:100%"><label for="hu">Humidity: <b id="huv">50</b> %</label><input type="range" id="hu" min="10" max="95" value="50" style="width:100%"><div id="ro" class="calc" aria-live="polite"></div><p><b>Keep it cool:</b> open vents, clean fans, no direct sun, laptop on a hard flat surface.<br><b>Keep it dry:</b> air conditioner or dehumidifier, silica gel in storage. Moving from cold to warm and damp air makes water drops: wait before switching on.</p><h3>Something spilled! What first? 🚨</h3><p>Tap the steps in the correct order.</p><div class="flow" id="sp"><button data-n="2">Dab up the liquid with an absorbent cloth</button><button data-n="0">Switch off and unplug at once</button><button data-n="4">Take it to a technician if much went inside</button><button data-n="1">Disconnect mouse, drives and other devices</button><button data-n="3">Let it dry fully; do not switch on to test</button></div><div id="spo" class="calc" aria-live="polite">Which comes first?</div><button id="spr">🔄 Start again</button><p class="warn">⚠️ If liquid reaches a plug or extension cable, switch off the power at the wall or main switch first. Do not touch anything wet while it is live. Never dry a computer with a stove or very hot air.</p></section>
+
+<section><h2>4. Power problems ⚡</h2>
+<div id="pw" class="mail"><p>A <b>brownout</b> is a period of low voltage. A <b>spike</b> or <b>surge</b> is a sudden rise. A <b>blackout</b> is a total power cut.</p></div><button class="play" data-say="pw">🔊 Listen</button>
+<h3>Power protection simulator 🔌</h3><p>Choose a problem and a protector.</p><label for="ev">Power problem</label><select id="ev" style="width:100%;padding:10px;font-size:16px"><option value="0">Blackout</option><option value="1">Brownout (low voltage)</option><option value="2">Power surge</option></select><label for="pr">Protection</label><select id="pr" style="width:100%;padding:10px;font-size:16px"><option value="0">Nothing</option><option value="1">Surge protector</option><option value="2">Voltage stabiliser</option><option value="3">UPS</option></select><svg viewBox="0 0 320 110" style="width:100%;max-width:360px;display:block;margin:auto;background:#fff" role="img" aria-label="voltage graph"><path d="M0 55H320" stroke="#b0bec5" stroke-dasharray="4 4"/><text x="4" y="48" font-size="11">normal</text><path id="wv" fill="none" stroke="#c62828" stroke-width="3"/></svg><div id="po" class="calc" aria-live="polite"></div><table><tr><th>Device</th><th>Main job</th></tr><tr><td>surge protector</td><td>cuts off sudden high voltage</td></tr><tr><td>voltage stabiliser</td><td>corrects low or high voltage</td></tr><tr><td>UPS</td><td>battery gives time to save and shut down</td></tr></table><h3>Will the UPS carry it? 🔋</h3><label for="w1">Computer (watts)</label><input type="number" id="w1" value="200" inputmode="decimal"><label for="w2">Monitor (watts)</label><input type="number" id="w2" value="40" inputmode="decimal"><label for="up">UPS rating (watts)</label><input type="number" id="up" value="360" inputmode="decimal"><div id="uo" class="calc" aria-live="polite"></div><p class="tip">Read the <b>watts</b> on the UPS label, not only VA. Do not plug a laser printer into the battery sockets.</p></section>
+
+<section><h2>5. Software care 🦠</h2>
+<p>Update the operating system and programs. Keep one good antivirus switched on, let it update <b>automatically</b>, scan flash drives before use, and back up your files.</p><h3>Password strength tester 🔐</h3><p class="warn">Type a made-up example only, <b>never your real password</b>.</p><label for="pwd">Example password</label><input type="text" id="pwd" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;box-sizing:border-box;padding:10px;font-size:16px"><div id="ps" class="calc" aria-live="polite"></div><p class="tip">💡 Length matters most. Join unrelated words, for example <b>Mango-Taa-Ngalawa-92</b> (now that it is printed here, do not use it). Use a different password for each account and turn on two-step verification. Change a password at once if you think someone knows it.</p></section>
+
+<section><h2>6. Shut down, move and handle 📦</h2>
+<h3>Shut down properly</h3><p>Tap the steps in the correct order.</p><div class="flow" id="sd"><button data-n="3">Choose Start, Power, Shut down</button><button data-n="1">Close all programs</button><button data-n="5">Switch off at the socket</button><button data-n="0">Save your work</button><button data-n="4">Wait until it is fully off</button><button data-n="2">Log out of your account</button></div><div id="sdo" class="calc" aria-live="polite">Which comes first?</div><button id="sdr">🔄 Start again</button><ul><li>Unplug before moving; carry a laptop closed, in its bag, not by the screen.</li><li>Hold the plug, not the cable. Do not bend or crush cables.</li><li>Type gently; do not eat or drink over the keyboard.</li><li>Keep computers in a locked room; use a cable lock.</li></ul></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define computer handling and care.</summary><div><p>The practices and precautions that protect hardware and software and keep them working properly.</p></div></details>
+<details><summary>2. Give three effects of dust.</summary><div><p>Overheating, noisy fans, crashes, shorter life, poor contact (any three).</p></div></details>
+<details><summary>3. What is the difference between a UPS and a voltage stabiliser?</summary><div><p>A UPS supplies battery power when electricity fails. A stabiliser keeps voltage steady but cannot supply power in a blackout.</p></div></details>
+<details><summary>4. What should you do first when liquid spills on a laptop?</summary><div><p>Switch it off and unplug it at once.</p></div></details>
+<details><summary>5. Why shut down properly?</summary><div><p>To save data and avoid damaged files and system errors.</p></div></details>
+<details><summary>6. Give two ways humidity harms a computer.</summary><div><p>It causes corrosion and condensation that leads to short circuits.</p></div></details>
+<details><summary>7. State three ways to keep a computer safe from malware.</summary><div><p>Updated antivirus, updated software, scanning removable drives, avoiding unknown downloads (any three).</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Draw a poster of five rules for your school computer room.<br>▫️ With your teacher, clean one keyboard and one screen safely.<br>▫️ List the power protection devices at your home or school.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_du=["LESS COOLING\nDust blocks vents, fans and heat sinks.", "MORE NOISE\nClogged fans spin harder.", "INSTABILITY\nHot parts make the computer freeze or shut down.", "SHORTER LIFE\nHeat wears parts out early.", "POOR PERFORMANCE\nDirt disturbs connections.", "FIRE RISK\nRare, but heavy dust near hot or sparking parts can burn."];document.querySelectorAll("[data-du]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-du]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("du").textContent=T_du[+b.dataset.du]});
+let n_cl=0;const B_cl=[...document.querySelectorAll("#cl button")];B_cl.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_cl){n_cl++;b.disabled=true;b.textContent=n_cl+". "+b.textContent;$("clo").textContent=n_cl===B_cl.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("clo").textContent="❌ Not yet. Think: what must happen first?"});$("clr").onclick=()=>{n_cl=0;B_cl.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("clo").textContent="Which comes first?"};
+let n_sp=0;const B_sp=[...document.querySelectorAll("#sp button")];B_sp.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_sp){n_sp++;b.disabled=true;b.textContent=n_sp+". "+b.textContent;$("spo").textContent=n_sp===B_sp.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("spo").textContent="❌ Not yet. Think: what must happen first?"});$("spr").onclick=()=>{n_sp=0;B_sp.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("spo").textContent="Which comes first?"};
+let n_sd=0;const B_sd=[...document.querySelectorAll("#sd button")];B_sd.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_sd){n_sd++;b.disabled=true;b.textContent=n_sd+". "+b.textContent;$("sdo").textContent=n_sd===B_sd.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("sdo").textContent="❌ Not yet. Think: what must happen first?"});$("sdr").onclick=()=>{n_sd=0;B_sd.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("sdo").textContent="Which comes first?"};
+function rm(){const t=+$("tc").value,h=+$("hu").value;$("tcv").textContent=t;$("huv").textContent=h;const m=[];if(t>30)m.push("🔥 Too hot: ventilate or cool the room.");else if(t<15)m.push("🥶 Cold: let the computer warm to room temperature.");if(h>60)m.push("💧 Too damp: risk of rust and short circuits.");else if(h<30)m.push("⚡ Very dry: static builds up easily.");$("ro").textContent=m.length?m.join("\n"):"✅ Comfortable for a computer."}$("tc").oninput=$("hu").oninput=rm;rm();
+const W=["M0 55H120V100H320","M0 55H90V80H230V55H320","M0 55H140L150 8L160 55H320"];
+const R=[["❌ It switches off. Unsaved work is lost.","❌ It switches off. A surge protector gives no power.","❌ It switches off. A stabiliser has no battery.","✅ The battery takes over. Save and shut down."],["❌ It may restart or misbehave.","❌ A surge protector does not raise low voltage.","✅ The stabiliser raises the voltage.","✅ Many UPS models switch to battery or correct the voltage."],["❌ Parts may be damaged.","✅ The extra voltage is blocked (within its rating).","⚠️ It corrects slow rises, but may be too slow for a sharp surge.","✅ Protected if the UPS has surge protection (most do)."]];
+function pw(){const e=+$("ev").value;$("wv").setAttribute("d",W[e]);$("po").textContent=R[e][+$("pr").value]}$("ev").onchange=$("pr").onchange=pw;pw();
+function up(){const a=parseFloat($("w1").value),c=parseFloat($("w2").value),u=parseFloat($("up").value);if(!(a>=0&&c>=0&&u>0)){$("uo").textContent="Type all three numbers.";return}const s=a+c,p=Math.round(s/u*100);$("uo").textContent="Load = "+a+" + "+c+" = "+s+" W\n"+p+"% of the UPS\n"+(p>100?"❌ Too much. Get a bigger UPS.":p>80?"⚠️ Nearly full: very short backup.":"✅ It can carry this load.")}["w1","w2","up"].forEach(i=>$(i).oninput=up);up();
+$("pwd").oninput=()=>{const v=$("pwd").value;if(!v){$("ps").textContent="Waiting for an example.";return}const k=[/[a-z]/,/[A-Z]/,/\d/,/[^a-zA-Z0-9]/].filter(r=>r.test(v)).length,bad=/password|1234|qwerty|abcd|2020|2027|admin|michael/i.test(v)||/^(.)\1+$/.test(v);$("ps").textContent=v.length+" characters, "+k+" of 4 kinds\n"+(bad?"❌ WEAK: it has a common pattern or name.":v.length<8?"❌ WEAK: too short.":v.length<12||k<2?"⚠️ FAIR: make it longer.":"✅ STRONG")};$("ps").textContent="Waiting for an example.";
+pick("g1q","g1b","g1o",["Safe","Risky"],[["A soda bottle beside the keyboard",1],["Shutting down before moving the computer",0],["Pulling a plug out by its cable",1],["Scanning a friend's flash drive first",0],["Covering the air vents with a cloth while it runs",1],["Saving work often",0]]);
+quiz("q2","s2",[["Before cleaning inside, you must…",["unplug it","switch it on"],0],["Dust inside causes…",["faster speed","overheating"],1],["For electronics use…",["isopropyl alcohol","hydrogen peroxide"],0],["High humidity causes…",["more memory","corrosion"],1],["Power during a blackout comes from a…",["UPS","stabiliser"],0],["Low voltage for a while:",["surge","brownout"],1],["First step after a spill:",["switch off and unplug","type to test it"],0],["Stronger password:",["Michael@12345","Mango-Taa-Ngalawa-92"],1],["Carry a laptop…",["closed, in its bag","by its screen"],0],["Antivirus should update…",["once a year","automatically"],1]]);
+</script>
+</body>
+</html>
