@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 9: Work, Energy and Power</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">⚡ 🏃</div>
+<h1>Work, Energy and Power</h1>
+<p>Physics • Form One • Chapter 9</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Who did more work?</h2>
+<div id="story"><p>Baraka pushed against a wall for an hour. He sweated and got very tired.</p><p>His sister Upendo lifted one bucket of water onto the table in two seconds.</p><p>In Physics, <b>she</b> did work and he did none on the wall. To find out why, meet <b>work, energy and power</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define work, energy and power<br>✅ know when work is done<br>✅ calculate kinetic and potential energy<br>✅ use the law of conservation of energy<br>✅ name transducers<br>✅ calculate power</p></section>
+
+<section><h2>1. Work 🧱</h2>
+<div id="w" class="mail"><p><b>Work</b> is done when a force moves an object in the direction of the force: <b>W = F × d</b>. The SI unit is the <b>joule (J)</b>. 1 J = 1 N × 1 m.</p></div><button class="play" data-say="w">🔊 Listen</button>
+<p class="tip">⚡ Two checks: Is there a <b>force</b>? Did the object <b>move along that force</b>? If either is "no", the work is zero.</p><label for="wf">Force (N)</label><input type="number" id="wf" value="80" inputmode="decimal"><label for="wd">Distance moved along the force (m)</label><input type="number" id="wd" value="5" inputmode="decimal"><div id="wo9" class="calc" aria-live="polite"></div><p>Lifting something at steady speed: force = weight = mg. A 7 kg object raised 2 m needs 70 × 2 = <b>140 J</b>. Holding it still needs no more work on it, although your muscles still use energy.</p><h3>Is work done on the object?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Energy and its forms ⚡</h2>
+<div id="e" class="mail"><p><b>Energy</b> is the ability to do work. It is also measured in joules. 1 kJ = 1000 J.</p></div><button class="play" data-say="e">🔊 Listen</button>
+<div class="flow"><button data-fm="0">⚙️ Mechanical</button><button data-fm="1">🔥 Heat</button><button data-fm="2">💡 Light</button><button data-fm="3">🔊 Sound</button><button data-fm="4">🔋 Chemical</button><button data-fm="5">🔌 Electrical</button><button data-fm="6">⚛️ Nuclear</button></div><div id="fm" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>3. Kinetic energy 🏃</h2>
+<div id="ke" class="mail"><p><b>Kinetic energy</b> is the energy of a moving object: <b>KE = ½mv²</b>.</p></div><button class="play" data-say="ke">🔊 Listen</button>
+<label for="km">Mass of car (kg): <b id="kmv"></b></label><input type="range" id="km" min="500" max="3000" step="100" value="1000"><label for="kv">Speed (m/s): <b id="kvv"></b></label><input type="range" id="kv" min="0" max="45" step="1" value="15"><div id="ko" class="calc" aria-live="polite"></div><p class="warn">🚗 Three times the speed means <b>nine</b> times the energy that brakes or a crash must remove. Slow down.</p></section>
+
+<section><h2>4. Potential energy ⛰️</h2>
+<h3>Gravitational</h3><p><b>PE = mgh</b>. You choose the level where h = 0.</p><label for="pm">Mass (kg)</label><input type="number" id="pm" value="2" inputmode="decimal"><label for="ph">Height above the chosen level (m)</label><input type="number" id="ph" value="25" inputmode="decimal"><div id="peo" class="calc" aria-live="polite"></div><h3>Elastic</h3><p>A stretched or squeezed spring stores <b>PE = ½kx²</b>, where x is the extension or compression.</p><label for="sk">Spring constant k (N/m)</label><input type="number" id="sk" value="50" inputmode="decimal"><label for="sx">Extension x (m)</label><input type="number" id="sx" value="0.2" inputmode="decimal"><div id="so9" class="calc" aria-live="polite"></div></section>
+
+<section><h2>5. Conservation of energy 🔄</h2>
+<div id="c" class="mail"><p><b>Law of conservation of energy:</b> energy is neither created nor destroyed. It only changes from one form to another.</p></div><button class="play" data-say="c">🔊 Listen</button>
+<h3>Drop a 3 kg ball from 5 m</h3><p>Slide to let it fall (air resistance ignored).</p><label for="fall">Distance fallen (m): <b id="fallv"></b></label><input type="range" id="fall" min="0" max="5" step="0.5" value="0"><svg viewBox="0 0 300 200" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Falling ball with energy bars"><line x1="10" y1="185" x2="110" y2="185" stroke="#5d4037" stroke-width="3"/><circle id="fb" cx="60" r="11" fill="#c62828"/><rect id="bp" x="150" width="40" fill="#1565c0"/><rect id="bk" x="220" width="40" fill="#ef6c00"/><line x1="140" y1="170" x2="280" y2="170" stroke="#333"/><text x="170" y="190" text-anchor="middle" font-size="13">PE</text><text x="240" y="190" text-anchor="middle" font-size="13">KE</text></svg><div id="fo" class="calc" aria-live="polite"></div><h3>The swinging pendulum 🕰️</h3><svg viewBox="0 0 240 170" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Swinging pendulum"><line x1="80" y1="10" x2="160" y2="10" stroke="#555" stroke-width="5"/><line id="st9" x1="120" y1="10" stroke="#333" stroke-width="2"/><circle id="bob" r="13" fill="#546e7a"/></svg><button id="sw">⏸ Pause</button><div id="pno" class="calc" aria-live="polite"></div><p>At the ends: most PE, no KE. At the bottom: most KE. In real life it slows down because air and friction turn some energy into heat and sound.</p></section>
+
+<section><h2>6. Transducers 🔌</h2>
+<p>A <b>transducer</b> changes energy from one form to another.</p><table><tr><th>Device</th><th>Energy change</th></tr><tr><td>bulb</td><td>electrical → light + heat</td></tr><tr><td>generator</td><td>mechanical → electrical</td></tr><tr><td>motor</td><td>electrical → mechanical</td></tr><tr><td>solar panel</td><td>light → electrical</td></tr><tr><td>battery in use</td><td>chemical → electrical</td></tr><tr><td>microphone</td><td>sound → electrical</td></tr><tr><td>loudspeaker</td><td>electrical → sound</td></tr><tr><td>heater</td><td>electrical → heat</td></tr></table><h3>Which device?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>7. Power 🚀</h2>
+<div id="p" class="mail"><p><b>Power</b> is the rate of doing work, or of changing energy: <b>P = W ÷ t</b>. The SI unit is the <b>watt (W)</b>. 1 W = 1 J/s.</p></div><button class="play" data-say="p">🔊 Listen</button>
+<p class="tip">⚡ 1 kW = 1000 W • 1 MW = 1 000 000 W • 1 horsepower = 746 W</p><h3>Your stair power 🪜</h3><label for="sm">Your mass (kg)</label><input type="number" id="sm" value="50" inputmode="decimal"><label for="sn">Number of steps</label><input type="number" id="sn" value="25" inputmode="decimal"><label for="sh">Height of one step (cm)</label><input type="number" id="sh" value="20" inputmode="decimal"><label for="stm">Time (s)</label><input type="number" id="stm" value="10" inputmode="decimal"><div id="sp" class="calc" aria-live="polite"></div><p class="warn">Try it only if you are well. Hold the rail and do not push anyone.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. A force of 80 N pulls a box 5 m. Find the work done.</summary><div><p>80 × 5 = <b>400 J</b>.</p></div></details>
+<details><summary>2. Find the work done in lifting a 20 kg load 3 m (g = 10 N/kg).</summary><div><p>200 N × 3 m = <b>600 J</b>.</p></div></details>
+<details><summary>3. Find the kinetic energy of a 1000 kg car at 15 m/s and at 45 m/s.</summary><div><p><b>112 500 J</b> and <b>1 012 500 J</b>: nine times as much.</p></div></details>
+<details><summary>4. A 0.8 kg pendulum bob is 1.2 m above its lowest point. Find its greatest speed.</summary><div><p>mgh = ½mv², so v = √(2 × 10 × 1.2) = <b>4.9 m/s</b>.</p></div></details>
+<details><summary>5. An 80 kg man climbs 25 steps, each 20 cm, in 10 s. Find his power.</summary><div><p>Height 5 m. W = 800 × 5 = 4000 J. P = <b>400 W</b> = 0.4 kW.</p></div></details>
+<details><summary>6. A 0.5 kg ball falls from 2.3 m and loses 3 J at the bounce. How high does it rise?</summary><div><p>PE = 11.5 J. Left 8.5 J. h = 8.5 ÷ 5 = <b>1.7 m</b>.</p></div></details>
+<details><summary>7. A spring with k = 120 N/m is stretched from 0.10 m to 0.20 m, its natural length being 0.10 m. Find the stored energy.</summary><div><p>x = 0.10 m. ½ × 120 × 0.01 = <b>0.6 J</b>.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ List five devices at home and the energy change in each.<br>▫️ Drop a ball and record how high it bounces. Where did the missing energy go?<br>▫️ Find your stair power, then compare walking with going quickly.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_fm=["MECHANICAL\nEnergy of motion (kinetic) or position (potential). A moving hammer.", "HEAT (THERMAL)\nLinked to the motion of particles. A charcoal stove.", "LIGHT\nA form of electromagnetic energy. Sunlight.", "SOUND\nCarried by vibrations. A drum.", "CHEMICAL\nStored in food, fuel and batteries.", "ELECTRICAL\nCarried by electric charges in a circuit.", "NUCLEAR\nStored in the nucleus of atoms."];document.querySelectorAll("[data-fm]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-fm]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("fm").textContent=T_fm[+b.dataset.fm]});
+const n=i=>parseFloat($(i).value);const r=x=>(+x.toFixed(2)).toLocaleString("en-US");
+function wk(){const f=n("wf"),d=n("wd");$("wo9").textContent=f>=0&&d>=0?"W = "+f+" × "+d+" = "+r(f*d)+" J":"Type a force and a distance."}$("wf").oninput=$("wd").oninput=wk;wk();
+function ke(){const m=n("km"),v=n("kv");$("kmv").textContent=m+" kg";$("kvv").textContent=v+" m/s";$("ko").textContent=v+" m/s = "+r(v*3.6)+" km/h\nKE = ½ × "+m+" × "+v+"² = "+r(m*v*v/2)+" J"}$("km").oninput=$("kv").oninput=ke;ke();
+function pe(){const m=n("pm"),h=n("ph");$("peo").textContent=m>=0&&!isNaN(h)?"PE = "+m+" × 10 × "+h+" = "+r(m*10*h)+" J":"Type mass and height."}$("pm").oninput=$("ph").oninput=pe;pe();
+function sp9(){const k=n("sk"),x=n("sx");$("so9").textContent=k>=0&&!isNaN(x)?"PE = ½ × "+k+" × "+x+"² = "+r(k*x*x/2)+" J":"Type k and x."}$("sk").oninput=$("sx").oninput=sp9;sp9();
+function fa(){const d=n("fall"),h=5-d,P=30*h,K=150-P;$("fallv").textContent=d+" m";$("fb").setAttribute("cy",24+d*30);[["bp",P],["bk",K]].forEach(([i,e])=>{$(i).setAttribute("y",170-e);$(i).setAttribute("height",e)});$("fo").textContent="Height = "+h+" m, speed = "+Math.sqrt(20*d).toFixed(1)+" m/s\nPE = "+P+" J\nKE = "+K+" J\nTotal = "+(P+K)+" J"}$("fall").oninput=fa;fa();
+let run=true,t=0,last=null;function pn(now){if(last!==null&&run)t+=(now-last)/1000;last=now;const a=0.8*Math.cos(2.5*t),x=120+130*Math.sin(a),y=10+130*Math.cos(a);$("st9").setAttribute("x2",x);$("st9").setAttribute("y2",y);$("bob").setAttribute("cx",x);$("bob").setAttribute("cy",y);const p=Math.round(100*(1-Math.cos(a))/(1-Math.cos(0.8)));$("pno").textContent="PE "+String(p).padStart(3)+"%  |  KE "+String(100-p).padStart(3)+"%";requestAnimationFrame(pn)}requestAnimationFrame(pn);$("sw").onclick=()=>{run=!run;$("sw").textContent=run?"⏸ Pause":"▶ Swing"};
+function st(){const m=n("sm"),s=n("sn"),h=n("sh"),T=n("stm");if(!(m>0&&s>0&&h>0&&T>0)){$("sp").textContent="Fill all four boxes.";return}const H=s*h/100,W=m*10*H,P=W/T;$("sp").textContent="Height climbed = "+r(H)+" m\nWork = "+r(m*10)+" N × "+r(H)+" m = "+r(W)+" J\nPower = "+r(P)+" W = "+(P/746).toFixed(2)+" hp"}["sm","sn","sh","stm"].forEach(i=>$(i).oninput=st);st();
+pick("g1q","g1b","g1o",["Work done","No work"],[["Lifting a bag onto your head",0],["Pushing a wall that does not move",1],["Holding a book still",1],["An ox pulling a plough forward",0],["Carrying a tray level at steady speed (work by your upward force)",1],["A mango falling (work by gravity)",0]]);
+pick("g2q","g2b","g2o",["Motor","Generator","Microphone","Solar panel"],[["Sunlight into electricity",3],["Turns a fan using electricity",0],["Your voice into electrical signals",2],["A turning turbine makes electricity",1]]);
+quiz("q2","s2",[["Work equals…",["F × d","F ÷ d"],0],["The unit of energy is…",["watt","joule"],1],["KE equals…",["½mv²","mgh"],0],["Gravitational PE equals…",["½kx²","mgh"],1],["Double the speed gives KE…",["4 times","2 times"],0],["At the bottom of its swing a pendulum has most…",["potential energy","kinetic energy"],1],["Energy can be…",["changed in form","destroyed"],0],["Power is…",["work × time","work ÷ time"],1],["1 horsepower is…",["746 W","1000 W"],0],["A generator changes…",["electrical to mechanical","mechanical to electrical"],1]]);
+</script>
+</body>
+</html>
