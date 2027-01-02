@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 2: Computer Systems</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🖥️ ⚙️</div>
+<h1>Computer Systems</h1>
+<p>Computer Science • Form One • Chapter 2</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The class teacher's long night</h2>
+<div id="story"><p>Madam Joyce had marks for 300 students and one night to find every total and average.</p><p>With pen and paper: hours of work, and mistakes. With the school computer: a few seconds.</p><p>The computer did not work alone. It needed <b>hardware</b>, <b>software</b>, <b>data</b> and <b>her</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define a computer and a computer system<br>✅ describe hardware, software, data and users<br>✅ name parts of the system unit<br>✅ trace computer generations<br>✅ classify computers<br>✅ state characteristics of computers</p></section>
+
+<section><h2>1. The computer system 🖥️</h2>
+<div id="co" class="mail"><p>A <b>computer</b> is an electronic device that accepts <b>data</b>, processes it following instructions, stores it, and gives out <b>information</b>.</p></div><button class="play" data-say="co">🔊 Listen</button>
+<div id="sy" class="mail"><p>A <b>computer system</b> is hardware, software, data and users working together.</p></div><button class="play" data-say="sy">🔊 Listen</button>
+<p class="tip">⚡ <b>INPUT → PROCESS → OUTPUT</b>, with STORAGE helping.</p><h3>Turn data into information ✨</h3><p>Type three marks.</p><label for="a1">Mathematics</label><input type="number" id="a1" value="67" inputmode="decimal"><label for="a2">English</label><input type="number" id="a2" value="81" inputmode="decimal"><label for="a3">Computer Science</label><input type="number" id="a3" value="74" inputmode="decimal"><div id="io" class="calc" aria-live="polite"></div><table><tr><th>Part</th><th>Meaning</th><th>Example</th></tr><tr><td>hardware</td><td>parts you can touch</td><td>keyboard</td></tr><tr><td>software</td><td>instructions you cannot touch</td><td>a word processor</td></tr><tr><td>data</td><td>raw facts</td><td>67, 81, 74</td></tr><tr><td>users</td><td>people using the system</td><td>Madam Joyce</td></tr></table><h3>Hardware, software, data or user?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Inside the system unit 🧰</h2>
+<p>The <b>system unit</b> (computer case) holds the main parts. Devices connected from outside are <b>peripherals</b>: monitor, keyboard, mouse, speakers, printer.</p><div class="flow"><button data-pt="0">🟩 Motherboard</button><button data-pt="1">🧠 CPU</button><button data-pt="2">⚡ RAM</button><button data-pt="3">📜 ROM</button><button data-pt="4">💾 HDD / SSD</button><button data-pt="5">🔌 PSU</button><button data-pt="6">🎴 Expansion slots</button><button data-pt="7">🌬️ Cooling</button><button data-pt="8">🔗 Ports</button></div><div id="pt" class="calc" aria-live="polite">Tap a button.</div><p class="warn">⚠️ Do not open a computer that is plugged in. Open one only with your teacher.</p></section>
+
+<section><h2>3. Computer generations 🕰️</h2>
+<div class="flow"><button data-gn="0">1️⃣ First</button><button data-gn="1">2️⃣ Second</button><button data-gn="2">3️⃣ Third</button><button data-gn="3">4️⃣ Fourth</button><button data-gn="4">5️⃣ Fifth</button><button data-gn="5">🔮 Future</button></div><div id="gn" class="calc" aria-live="polite">Tap a button.</div><p class="tip">⚡ <b>"Very Tiny Ideas Make Advances"</b>: Vacuum tubes, Transistors, Integrated circuits, Microprocessors, AI.</p><p><small>The dates overlap because change was gradual.</small></p><h3>Which generation?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>4. Classifying computers 🗂️</h2>
+<h3>By performance</h3><table><tr><th>Type</th><th>Use</th></tr><tr><td>personal (microcomputer)</td><td>one person: desktop, laptop</td></tr><tr><td>workstation</td><td>demanding design and graphics work</td></tr><tr><td>minicomputer</td><td>a medium group of users</td></tr><tr><td>mainframe</td><td>very many users and transactions, e.g. banks</td></tr><tr><td>supercomputer</td><td>the fastest: weather, science</td></tr></table><h3>By size and portability</h3><p>Desktop → laptop → notebook → tablet → palmtop / smartphone.</p><h3>By signal</h3><table><tr><th>Analog</th><th>Digital</th><th>Hybrid</th></tr><tr><td>continuous quantities</td><td>separate digits 0 and 1</td><td>both</td></tr><tr><td>audio mixer</td><td>laptop</td><td>ECG machine, modem</td></tr></table><h3>By purpose</h3><p><b>General-purpose:</b> many jobs (a PC).<br><b>Special-purpose:</b> one job (washing machine controller, EFD receipt machine, traffic lights).</p><h3>Choose the computer</h3><div class="mail"><p id="g3q" class="big"></p></div><div class="pick" id="g3b"></div><p id="g3o" class="big"></p></section>
+
+<section><h2>5. The language of 0 and 1 🔢</h2>
+<p>A digital computer stores everything as <b>bits</b>. Tap the switches on and off.</p><div id="bits" style="display:grid;grid-template-columns:repeat(8,1fr);gap:4px"><button data-v="128" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>128</small></button><button data-v="64" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>64</small></button><button data-v="32" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>32</small></button><button data-v="16" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>16</small></button><button data-v="8" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>8</small></button><button data-v="4" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>4</small></button><button data-v="2" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>2</small></button><button data-v="1" aria-pressed="false" style="padding:10px 0;text-align:center"><b>0</b><br><small>1</small></button></div><div id="bo" class="calc" aria-live="polite"></div><p>8 bits = 1 <b>byte</b>.</p></section>
+
+<section><h2>6. What computers are good at 🏅</h2>
+<div class="flow"><button data-ch="0">🔁 Versatile</button><button data-ch="1">🚀 Speed</button><button data-ch="2">🎯 Accuracy</button><button data-ch="3">💪 Diligence</button><button data-ch="4">🗄️ Storage</button></div><div id="ch" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define a computer system.</summary><div><p>Hardware, software, data and users working together to process and store information.</p></div></details>
+<details><summary>2. Differentiate data from information.</summary><div><p>Data is raw facts, e.g. 67, 81, 74. Information is processed, meaningful data, e.g. the average is 74.</p></div></details>
+<details><summary>3. Give two reasons transistors were better than vacuum tubes.</summary><div><p>Smaller, used less power, produced less heat and lasted longer (any two).</p></div></details>
+<details><summary>4. Why was the microprocessor important?</summary><div><p>It put the CPU on one chip, making computers small and cheap enough for personal use.</p></div></details>
+<details><summary>5. A school with little money wants a computer laboratory. Advise.</summary><div><p>Desktop computers: good value, easy to repair and upgrade, harder to carry away.</p></div></details>
+<details><summary>6. Why is a mobile phone a computer?</summary><div><p>It takes input, processes it with instructions, stores data and gives output.</p></div></details>
+<details><summary>7. Convert the binary number 00001101 to decimal.</summary><div><p>8 + 4 + 1 = <b>13</b>.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Draw your school or home computer system and label hardware, software, data and users.<br>▫️ Make a timeline of the five computer generations.<br>▫️ Find five special-purpose computers around you.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_pt=["MOTHERBOARD\nThe main circuit board that connects all the parts.", "CENTRAL PROCESSING UNIT\nCarries out instructions and does calculations.", "RAM (memory)\nHolds what is being used NOW. Emptied when power goes off.", "ROM\nKeeps start-up instructions even without power. In many modern devices they can be updated.", "STORAGE\nKeeps files and programs for a long time. SSD is faster and has no moving parts.", "POWER SUPPLY UNIT\nChanges mains electricity into the power the parts need.", "EXPANSION SLOTS\nFor adding cards such as graphics or network cards.", "COOLING\nFans and heat sinks stop overheating.", "PORTS\nSockets for monitor, keyboard, mouse and USB devices."];document.querySelectorAll("[data-pt]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-pt]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("pt").textContent=T_pt[+b.dataset.pt]});
+const T_gn=["1940s–1950s • VACUUM TUBES\nHuge, hot, expensive, used much power. Machine language. ENIAC, UNIVAC.", "1950s–1960s • TRANSISTORS\nSmaller, cooler, more reliable. Assembly language, early FORTRAN and COBOL.", "1960s–1970s • INTEGRATED CIRCUITS\nIBM System/360. Operating systems shared between many users.", "1970s onwards • MICROPROCESSORS (VLSI)\nPersonal computers, graphical screens, the mouse becomes popular, the internet grows.", "1980s to present • AI and very advanced chips\nLaptops, smartphones, cloud computing, machine learning.", "BEING DEVELOPED\nQuantum computing, brain-like (neuromorphic) chips, nanotechnology, energy saving."];document.querySelectorAll("[data-gn]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-gn]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("gn").textContent=T_gn[+b.dataset.gn]});
+const T_ch=["VERSATILITY\nDoes many different kinds of task.", "SPEED\nBillions of simple operations each second on a modern computer.", "ACCURACY\nVery accurate when data and instructions are correct. Wrong data in, wrong answer out.", "DILIGENCE\nDoes not get tired or bored.", "STORAGE\nKeeps large amounts of data and finds it again quickly."];document.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ch]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ch").textContent=T_ch[+b.dataset.ch]});
+function io(){const v=["a1","a2","a3"].map(i=>parseFloat($(i).value));if(v.some(x=>!(x>=0&&x<=100))){$("io").textContent="Type marks from 0 to 100.";return}const t=v[0]+v[1]+v[2],a=t/3;$("io").textContent="INPUT (data): "+v.join(", ")+"\nPROCESS: add, then divide by 3\nOUTPUT (information):\nTotal = "+(+t.toFixed(1))+", Average = "+a.toFixed(1)}["a1","a2","a3"].forEach(i=>$(i).oninput=io);io();
+const bt=[...document.querySelectorAll("#bits button")];function bn(){let s="",t=0,p=[];bt.forEach(b=>{const on=b.getAttribute("aria-pressed")==="true";b.firstChild.textContent=on?"1":"0";s+=on?1:0;if(on){t+=+b.dataset.v;p.push(b.dataset.v)}});$("bo").textContent="Binary "+s+"\n= "+(p.join(" + ")||"0")+(p.length>1?" = "+t:"")}bt.forEach(b=>b.onclick=()=>{b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true");bn()});bn();
+pick("g1q","g1b","g1o",["Hardware","Software","Data","User"],[["Monitor",0],["A web browser",1],["A list of students' names and marks",2],["A technician in the computer lab",3],["RAM",0],["An operating system",1]]);
+pick("g2q","g2b","g2o",["First","Second","Third","Fourth"],[["Vacuum tubes",0],["Transistors",1],["Integrated circuits",2],["Microprocessors",3],["ENIAC",0],["Personal computers become common",3]]);
+pick("g3q","g3b","g3o",["Supercomputer","Mainframe","Laptop","Special-purpose"],[["Forecast a country's weather in great detail",0],["Handle a bank's millions of daily transactions",1],["A teacher who works at school and at home",2],["Control a washing machine",3]]);
+quiz("q2","s2",[["Parts you can touch are…",["software","hardware"],1],["Raw facts are…",["data","information"],0],["The 'brain' of the computer is the…",["PSU","CPU"],1],["Memory emptied at power off:",["RAM","ROM"],0],["First generation used…",["transistors","vacuum tubes"],1],["Third generation used…",["integrated circuits","vacuum tubes"],0],["The most powerful computer:",["minicomputer","supercomputer"],1],["An audio mixer in the book is…",["analog","digital"],0],["An EFD machine is…",["general-purpose","special-purpose"],1],["1 byte equals…",["8 bits","2 bits"],0]]);
+</script>
+</body>
+</html>

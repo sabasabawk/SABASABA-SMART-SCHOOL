@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 1: Introduction to Computer Science</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">💻 🚪</div>
+<h1>Introduction to Computer Science</h1>
+<p>Computer Science • Form One • Chapter 1</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The door that knew Amina</h2>
+<div id="story"><p>Amina walked towards the bank. Before she touched it, the <b>door slid open</b>.</p><p>Inside, she washed her hands: water poured with no one turning the tap.</p><p>"Is it magic?" she asked. Her brother smiled. "No. It is a <b>sensor</b>, a <b>computer</b> and a set of <b>instructions</b>. That is Computer Science."</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ explain Computer Science and an algorithm<br>✅ name its branches<br>✅ explain why it matters<br>✅ give uses in daily life<br>✅ tell Computer Science from IT, ICT, IS and Computer Engineering</p></section>
+
+<section><h2>1. What is Computer Science? 💻</h2>
+<div id="cs" class="mail"><p><b>Computer Science</b> is the study of computers and computing: how they work, how we design them, and how we instruct them to solve problems.</p></div><button class="play" data-say="cs">🔊 Listen</button>
+<div id="al" class="mail"><p>An <b>algorithm</b> is a clear, ordered set of steps for solving a problem or doing a task, like a recipe.</p></div><button class="play" data-say="al">🔊 Listen</button>
+<h3>Write an algorithm for making tea ☕</h3><p>Tap the steps in the correct order.</p><div class="flow" id="tea"><button data-n="2">Add tea leaves</button><button data-n="4">Add sugar and stir</button><button data-n="0">Put water in a kettle</button><button data-n="3">Strain into a cup</button><button data-n="1">Boil the water</button></div><div id="teao" class="calc" aria-live="polite">Which comes first?</div><button id="tear">🔄 Start again</button><h3>Be the computer in the automatic door 🚪</h3><p>The rule: <b>IF</b> a person is closer than 2 metres <b>THEN</b> open, <b>ELSE</b> close.</p><label for="dist">Person's distance from the door (m): <b id="distv"></b></label><input type="range" id="dist" min="0" max="5" step="0.5" value="4"><svg viewBox="0 0 335 130" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Automatic sliding door and a person"><rect x="180" y="20" width="100" height="100" fill="#263238"/><rect id="dl" y="20" width="50" height="100" fill="#81d4fa" stroke="#01579b" style="transition:x .5s"/><rect id="dr" y="20" width="50" height="100" fill="#81d4fa" stroke="#01579b" style="transition:x .5s"/><circle cx="230" cy="10" r="6" id="sen" fill="#9e9e9e"/><text id="man" y="112" font-size="54">🚶</text><line x1="0" x2="335" y1="121" y2="121" stroke="#555"/></svg><div id="do" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Branches of Computer Science 🌳</h2>
+<div class="flow"><button data-br="0">🤖 Artificial Intelligence</button><button data-br="1">📊 Data Science</button><button data-br="2">🛠️ Software Engineering</button><button data-br="3">🌐 Networking</button><button data-br="4">🛡️ Cyber Security</button><button data-br="5">🏗️ Architecture</button><button data-br="6">⚛️ Quantum</button></div><div id="br" class="calc" aria-live="polite">Tap a button.</div><h3>Which branch?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>3. Why it matters ⭐</h2>
+<p>▫️ It creates the software we use every day.<br>▫️ It drives new inventions.<br>▫️ It makes work faster and better.<br>▫️ It connects people.<br>▫️ It turns information into good decisions.<br>▫️ It helps keep information safe.<br>▫️ It powers robots and entertainment.<br>▫️ It helps solve big problems in food, health and weather.</p></section>
+
+<section><h2>4. Computer Science around us 🌍</h2>
+<div class="flow"><button data-ap="0">🎓 Education</button><button data-ap="1">🏥 Medicine</button><button data-ap="2">🌽 Agriculture</button><button data-ap="3">🏪 Business</button><button data-ap="4">💰 Banking</button><button data-ap="5">🛡️ Defence</button><button data-ap="6">🏭 Industry</button><button data-ap="7">🌦️ Weather</button><button data-ap="8">🎬 Entertainment</button><button data-ap="9">📱 Communication</button><button data-ap="10">🚌 Transport</button></div><div id="ap" class="calc" aria-live="polite">Tap a button.</div><p class="warn">🔐 Never tell anyone your mobile money PIN or a code sent to your phone, even if they say they are from the company.</p></section>
+
+<section><h2>5. Related fields 🤝</h2>
+<table><tr><th>Field</th><th>Main job</th></tr><tr><td>Computer Science</td><td>how computing works and how to create new solutions</td></tr><tr><td>Information Technology (IT)</td><td>using and managing computers, software and networks in organisations</td></tr><tr><td>ICT</td><td>all technologies for handling and communicating information, including phones, radio and TV</td></tr><tr><td>Information Systems (IS)</td><td>joining people, processes and technology to help an organisation</td></tr><tr><td>Computer Engineering</td><td>designing hardware and the systems that run it</td></tr></table><h3>Who should solve it?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. What is Computer Science?</summary><div><p>The study of computers and computing: how they work, how they are designed and how to instruct them to solve problems.</p></div></details>
+<details><summary>2. What is an algorithm? Give an everyday example.</summary><div><p>An ordered set of steps to solve a problem, for example a recipe for cooking ugali.</p></div></details>
+<details><summary>3. Name four branches of Computer Science.</summary><div><p>AI, data science, software engineering, networking, cyber security (any four).</p></div></details>
+<details><summary>4. Explain two uses of Computer Science in agriculture.</summary><div><p>Soil sensors guide irrigation; drones spray only infected plants.</p></div></details>
+<details><summary>5. What is telemedicine?</summary><div><p>Health services given through computers and networks when doctor and patient are far apart.</p></div></details>
+<details><summary>6. How do Computer Engineering and Computer Science work together?</summary><div><p>Engineers design the hardware; computer scientists design the algorithms and software that use it.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ List ten things at home or school that use a computer.<br>▫️ Write an algorithm for washing your hands, then let a friend follow it exactly. Which step was missing?<br>▫️ Make a colourful poster on one branch of Computer Science.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+let n_tea=0;const B_tea=[...document.querySelectorAll("#tea button")];B_tea.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_tea){n_tea++;b.disabled=true;b.textContent=n_tea+". "+b.textContent;$("teao").textContent=n_tea===B_tea.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("teao").textContent="❌ Not yet. Think: what must happen first?"});$("tear").onclick=()=>{n_tea=0;B_tea.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("teao").textContent="Which comes first?"};
+const T_br=["AI\nMaking machines do tasks that normally need human thinking, such as recognising speech.", "DATA SCIENCE\nFinding useful knowledge in large amounts of data.", "SOFTWARE ENGINEERING\nDesigning, building, testing and maintaining software.", "COMPUTER NETWORKING\nConnecting computers so they can share information.", "CYBER SECURITY\nProtecting computers, networks and data from attack and unauthorised access.", "COMPUTER ARCHITECTURE\nHow the parts of a computer are designed and organised.", "QUANTUM COMPUTING\nUsing the rules of quantum physics to solve certain kinds of problems far faster. Still developing."];document.querySelectorAll("[data-br]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-br]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("br").textContent=T_br[+b.dataset.br]});
+const T_ap=["EDUCATION\nDigital lessons, online classes, quizzes and feedback at your own pace.", "MEDICINE\nDiagnosing disease, keeping records, and telemedicine: a doctor helping a patient who is far away.", "AGRICULTURE\nSensors, GPS and drones for precision farming; farm records; remote monitoring.", "BUSINESS\nOnline selling (e-business), digital marketing, customer records and detecting fraud.", "BANKING\nATMs, online and mobile banking, mobile money such as M-Pesa, Airtel Money, Mixx by Yas and HaloPesa.", "DEFENCE\nAnalysing information, planning, and controlling unmanned drones.", "MANUFACTURING\nRobots, automation, CAD (design) and CAM (making), and simulations.", "METEOROLOGY\nModels using data from satellites, radars and stations to forecast weather and study climate.", "ENTERTAINMENT\nMusic and video editing, animation, games and virtual reality.", "COMMUNICATION\nEmail, messaging, video calls, social media and translation.", "TRANSPORT\nRide-hailing (Uber, Bolt), GPS navigation, e-ticketing and driver safety systems."];document.querySelectorAll("[data-ap]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ap]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ap").textContent=T_ap[+b.dataset.ap]});
+function dr(){const d=+$("dist").value,o=d<2;$("distv").textContent=d+" m";$("dl").setAttribute("x",o?132:180);$("dr").setAttribute("x",o?278:230);$("sen").setAttribute("fill",o?"#43a047":"#9e9e9e");$("man").setAttribute("x",200-d*38);$("do").textContent="INPUT: sensor reads "+d+" m\nPROCESS: is "+d+" < 2 ? "+(o?"YES":"NO")+"\nOUTPUT: "+(o?"OPEN the door":"keep it CLOSED")}$("dist").oninput=dr;dr();
+pick("g1q","g1b","g1o",["AI","Cyber Security","Networking","Data Science"],[["A phone unlocks by recognising a face",0],["Stopping a hacker from stealing passwords",1],["Connecting all the computers in the school lab",2],["Studying thousands of exam results to find weak topics",3],["A firewall blocks an attack",1],["A program that answers spoken questions",0]]);
+pick("g2q","g2b","g2o",["Computer Engineering","IT","Computer Science","Information Systems"],[["Design a new circuit board",0],["Set up and look after the office computers",1],["Invent a faster way to search data",2],["Plan how a hospital's staff, records and software work together",3]]);
+quiz("q2","s2",[["An algorithm is…",["a set of ordered steps","a computer part"],0],["Making machines intelligent is…",["networking","AI"],1],["Protecting data is…",["cyber security","data science"],0],["Doctor helping from far by computer:",["e-ticketing","telemedicine"],1],["CAD is used to…",["design products","forecast rain"],0],["GPS helps with…",["cooking","navigation"],1],["e-business means…",["business done online","repairing computers"],0],["ATM is used in…",["farming only","banking"],1],["Weather forecasts use…",["mathematical models","guessing"],0],["Hardware design is mainly…",["Information Systems","Computer Engineering"],1]]);
+</script>
+</body>
+</html>
