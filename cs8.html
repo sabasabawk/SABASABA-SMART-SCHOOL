@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 8: Problem Solving</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🧩 🔁</div>
+<h1>Problem Solving</h1>
+<p>Computer Science • Form One • Chapter 8</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Mama Neema and the kibubu</h2>
+<div id="story"><p>Neema wants 6,000 shillings for a school calculator. Her mother gives her a <b>kibubu</b> (money box).</p><p>"Put in what you can," her mother says. "Count after every coin. <b>Stop when you reach 6,000.</b>"</p><p>Without knowing it, her mother has written an <b>algorithm</b>, with input, calculation, a decision and a loop.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ distinguish algorithmic and heuristic problems<br>✅ apply the six steps of problem solving<br>✅ state the qualities of a good algorithm<br>✅ draw flowcharts with the correct symbols<br>✅ write pseudocode using sequence, selection and iteration</p></section>
+
+<section><h2>1. Problem solving 🧩</h2>
+<div id="al8" class="mail"><p><b>Problem solving</b> is studying a problem, planning a method and applying it to reach a solution.</p></div><button class="play" data-say="al8">🔊 Listen</button>
+<p>Think of mobile money, online NECTA results and paying bills by phone: each solved a real Tanzanian problem.</p><p><b>Algorithmic problem:</b> clear steps give the answer (finding an average). <b>Heuristic problem:</b> needs experience and trial and error (choosing a business to start).</p><h3>Algorithmic or heuristic?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>The six steps: put them in order</h3><p>Tap the steps in the correct order.</p><div class="flow" id="ps"><button data-n="4">Write and follow the instructions</button><button data-n="1">Understand the problem</button><button data-n="3">Choose the best solution</button><button data-n="0">Identify the problem</button><button data-n="5">Evaluate the result</button><button data-n="2">List possible solutions</button></div><div id="pso" class="calc" aria-live="polite">Which comes first?</div><button id="psr">🔄 Start again</button></section>
+
+<section><h2>2. What is a good algorithm? ⭐</h2>
+<p>An <b>algorithm</b> is a finite set of clear steps that solves a problem.</p><div class="flow"><button data-qa="0">🎯 Finite</button><button data-qa="1">🔍 Clear</button><button data-qa="2">📥 Input</button><button data-qa="3">📤 Output</button><button data-qa="4">✅ Effective</button><button data-qa="5">⚡ Efficient</button><button data-qa="6">📈 Scalable</button></div><div id="qa" class="calc" aria-live="polite">Tap a button.</div></section>
+
+<section><h2>3. Flowcharts 🔷</h2>
+<p>A <b>flowchart</b> is a picture of an algorithm.</p><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><rect x="5" y="5" width="90" height="34" rx="17" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Terminal:</b> Start or Stop</span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><path d="M20 5H98L80 39H2Z" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Input / Output</b></span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><rect x="5" y="5" width="90" height="34" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Process:</b> a calculation</span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><path d="M50 2L96 22L50 42L4 22Z" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Decision:</b> Yes or No</span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><path d="M5 22H88M76 13L92 22L76 31" fill="none" stroke="#1b5e20" stroke-width="3"/></svg><span><b>Flowline:</b> direction</span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><circle cx="50" cy="22" r="17" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Connector:</b> joins parts</span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><path d="M5 5H95V33Q70 24 50 34T5 33Z" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Printed document</b></span></div><div style="display:flex;align-items:center;gap:12px;margin:6px 0"><svg viewBox="0 0 100 44" style="width:80px;height:36px;flex:none;margin:0" aria-hidden="true"><path d="M25 5H55a17 17 0 0 1 0 34H25Z" fill="#e8f5e9" stroke="#1b5e20" stroke-width="2"/></svg><span><b>Delay</b> (wait)</span></div><h3>Which symbol?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>4. Pseudocode ✍️</h2>
+<p><b>Pseudocode</b> writes an algorithm in simple structured English or Kiswahili. A computer cannot run it. Common words: START, INPUT, SET, COMPUTE, PRINT, END.</p><pre style="background:#263238;color:#eceff1;padding:12px;border-radius:10px;white-space:pre-wrap;font-size:13px;line-height:1.5">START
+    INPUT base, height
+    area = 0.5 * base * height
+    PRINT area
+END</pre><table><tr><th>Flowchart</th><th>Pseudocode</th></tr><tr><td>picture</td><td>text</td></tr><tr><td>easy to follow</td><td>easy to edit</td></tr><tr><td>slow to change</td><td>close to program code</td></tr></table><h3>Build pseudocode for an average</h3><p>Tap the steps in the correct order.</p><div class="flow" id="pc"><button data-n="2">sum = x + y</button><button data-n="5">END</button><button data-n="0">START</button><button data-n="4">PRINT average</button><button data-n="1">INPUT x, y</button><button data-n="3">average = sum / 2</button></div><div id="pco" class="calc" aria-live="polite">Which comes first?</div><button id="pcr">🔄 Start again</button></section>
+
+<section><h2>5. Sequence: one step after another ➡️</h2>
+<h3>Run it: sum and average</h3><label for="xa">x</label><input type="number" id="xa" value="70" inputmode="decimal"><label for="xb">y</label><input type="number" id="xb" value="85" inputmode="decimal"><div id="so1" class="calc" aria-live="polite"></div></section>
+
+<section><h2>6. Selection: making decisions 🔀</h2>
+<pre style="background:#263238;color:#eceff1;padding:12px;border-radius:10px;white-space:pre-wrap;font-size:13px;line-height:1.5">INPUT t
+IF t < 10 THEN
+    PRINT "Cold: wear a sweater"
+ELSE IF t <= 25 THEN
+    PRINT "Pleasant: comfortable clothes"
+ELSE
+    PRINT "Hot: light clothes, drink water"
+END IF</pre><label for="tp">Temperature: <b id="tpv">18</b> °C</label><input type="range" id="tp" min="0" max="40" value="18" style="width:100%"><div id="so2" class="calc" aria-live="polite"></div><p class="tip">🔬 Test the <b>edges</b>: 9, 10, 25 and 26. Most mistakes hide there.</p><h3>Divide two numbers safely ➗</h3><label for="da">First number</label><input type="number" id="da" value="20" inputmode="decimal"><label for="db">Divide by</label><input type="number" id="db" value="4" inputmode="decimal"><div id="so3" class="calc" aria-live="polite"></div></section>
+
+<section><h2>7. Iteration: the kibubu loop 🔁</h2>
+<div id="it8" class="mail"><p><b>Iteration</b> means repeating steps while a condition is true. The steps must change something so that the loop can end.</p></div><button class="play" data-say="it8">🔊 Listen</button>
+<svg viewBox="0 0 320 270" style="width:100%;max-width:360px;display:block;margin:auto;background:#fff" role="img" aria-label="kibubu flowchart"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#455a64"/></marker></defs><g stroke="#455a64" stroke-width="2" fill="none" marker-end="url(#ah)"><path d="M130 36V50"/><path d="M130 80V96"/><path d="M130 148V166"/><path d="M130 198V214"/><path d="M130 246V262H14V88H128"/><path d="M200 122H262V166"/><path d="M262 198V224"/></g><text x="140" y="161" font-size="12">Yes</text><text x="222" y="114" font-size="12">No</text><rect x="80" y="6" width="100" height="30" rx="15" id="n0" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="130" y="25" text-anchor="middle" font-size="12">Start</text><rect x="60" y="50" width="140" height="30" id="n1" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="130" y="69" text-anchor="middle" font-size="12">SET total = 0</text><path d="M130 96L200 122L130 148L60 122Z" id="n2" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="130" y="126" text-anchor="middle" font-size="12">total &lt; 6000?</text><path d="M69 166H205L191 198H55Z" id="n3" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="130" y="186" text-anchor="middle" font-size="12">INPUT coin</text><rect x="55" y="214" width="150" height="32" id="n4" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="130" y="234" text-anchor="middle" font-size="12">total = total + coin</text><path d="M219 166H319L305 198H205Z" id="n5" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="262" y="186" text-anchor="middle" font-size="12">PRINT total</text><rect x="220" y="224" width="86" height="30" rx="15" id="n6" fill="#eceff1" stroke="#455a64" stroke-width="2"/><text x="263" y="243" text-anchor="middle" font-size="12">Stop</text></svg><p>Follow the yellow box. Choose a coin to put in.</p><div class="flow"><button data-c="200">+200</button><button data-c="500">+500</button><button data-c="1000">+1000</button><button data-c="2000">+2000</button></div><button id="kr">🔄 Empty the kibubu</button><div id="so4" class="calc" aria-live="polite"></div><pre style="background:#263238;color:#eceff1;padding:12px;border-radius:10px;white-space:pre-wrap;font-size:13px;line-height:1.5">SET total = 0
+WHILE total < 6000
+    INPUT coin
+    total = total + coin
+END WHILE
+PRINT total</pre></section>
+
+<section><h2>8. A famous algorithm: GCD 🧮</h2>
+<p>The <b>greatest common divisor</b> is the largest number that divides two numbers exactly. Euclid's method: divide, keep the remainder, repeat until the remainder is 0.</p><label for="ga">First whole number</label><input type="number" id="ga" value="48" inputmode="decimal"><label for="gb2">Second whole number</label><input type="number" id="gb2" value="18" inputmode="decimal"><div id="so5" class="calc" aria-live="polite"></div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define algorithm.</summary><div><p>A finite set of clear steps that solves a problem.</p></div></details>
+<details><summary>2. Differentiate algorithmic and heuristic problems.</summary><div><p>Algorithmic: solved by definite steps. Heuristic: needs experience and trial and error.</p></div></details>
+<details><summary>3. List the six steps of problem solving.</summary><div><p>Identify, understand, find alternatives, choose the best, carry out instructions, evaluate.</p></div></details>
+<details><summary>4. Why must an algorithm be finite?</summary><div><p>So that it ends and gives a result.</p></div></details>
+<details><summary>5. Write pseudocode to convert Fahrenheit to Celsius.</summary><div><p>START<br>INPUT F<br>C = (F - 32) * 5 / 9<br>PRINT C<br>END</p></div></details>
+<details><summary>6. Write pseudocode for the largest of three numbers.</summary><div><p>START<br>INPUT a, b, c<br>SET max = a<br>IF b &gt; max THEN max = b<br>IF c &gt; max THEN max = c<br>PRINT max<br>END</p></div></details>
+<details><summary>7. Which flowchart symbol shows a decision?</summary><div><p>A diamond.</p></div></details>
+<details><summary>8. Name the three control structures.</summary><div><p>Sequence, selection and iteration.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Write pseudocode and draw a flowchart to find the largest and smallest of four numbers.<br>▫️ Draw a flowchart for withdrawing money from an ATM.<br>▫️ Choose one problem at your school and solve it using the six steps.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+let n_ps=0;const B_ps=[...document.querySelectorAll("#ps button")];B_ps.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_ps){n_ps++;b.disabled=true;b.textContent=n_ps+". "+b.textContent;$("pso").textContent=n_ps===B_ps.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("pso").textContent="❌ Not yet. Think: what must happen first?"});$("psr").onclick=()=>{n_ps=0;B_ps.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("pso").textContent="Which comes first?"};
+let n_pc=0;const B_pc=[...document.querySelectorAll("#pc button")];B_pc.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_pc){n_pc++;b.disabled=true;b.textContent=n_pc+". "+b.textContent;$("pco").textContent=n_pc===B_pc.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("pco").textContent="❌ Not yet. Think: what must happen first?"});$("pcr").onclick=()=>{n_pc=0;B_pc.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("pco").textContent="Which comes first?"};
+const T_qa=["FINITE\nIt must end after a limited number of steps.", "UNAMBIGUOUS\nEach step has only one meaning.", "INPUT\nZero or more values, clearly defined.", "OUTPUT\nAt least one result.", "EFFECTIVE\nEach step can really be carried out.", "EFFICIENT\nUses little time and memory.", "SCALABLE\nStill works well when the data grows."];document.querySelectorAll("[data-qa]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-qa]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("qa").textContent=T_qa[+b.dataset.qa]});
+pick("g1q","g1b","g1o",["Algorithmic","Heuristic"],[["Find the average of 40 marks",0],["Choose which business to start",1],["Sort names in alphabetical order",0],["Settle a quarrel between two friends",1],["Calculate an electricity bill",0],["Write an interesting story",1]]);
+pick("g2q","g2b","g2o",["Oval","Parallelogram","Rectangle","Diamond"],[["INPUT marks",1],["total = a + b",2],["Is marks > 80?",3],["Start",0],["PRINT average",1]]);
+function sq(){const a=parseFloat($("xa").value),c=parseFloat($("xb").value);$("so1").textContent=isNaN(a)||isNaN(c)?"Type both numbers.":"1. INPUT x = "+a+", y = "+c+"\n2. sum = "+(a+c)+"\n3. average = "+(a+c)/2+"\n4. PRINT "+(a+c)/2}$("xa").oninput=$("xb").oninput=sq;sq();
+function we(){const t=+$("tp").value;$("tpv").textContent=t;$("so2").textContent=t<10?"t < 10 is TRUE\n→ Cold: wear a sweater":t<=25?"t < 10 is false\nt <= 25 is TRUE\n→ Pleasant: comfortable clothes":"t < 10 is false\nt <= 25 is false\n→ ELSE: Hot: light clothes, drink water"}$("tp").oninput=we;we();
+function dv(){const a=parseFloat($("da").value),c=parseFloat($("db").value);$("so3").textContent=isNaN(a)||isNaN(c)?"Type both numbers.":c===0?"IF divisor = 0 is TRUE\n→ Cannot divide by zero":"quotient = "+Math.round(a/c*10000)/10000}$("da").oninput=$("db").oninput=dv;dv();
+let T=0;const cb=[...document.querySelectorAll("[data-c]")];function lit(ids){for(let i=0;i<7;i++)$("n"+i).setAttribute("fill",ids.includes("n"+i)?"#ffd54f":"#eceff1")}
+function kr(){T=0;cb.forEach(b=>b.disabled=false);lit(["n2","n3"]);$("so4").textContent="total = 0\n0 < 6000 is TRUE → ask for a coin"}
+cb.forEach(b=>b.onclick=()=>{T+=+b.dataset.c;if(T<6000){lit(["n4","n2","n3"]);$("so4").textContent="total = "+T+"\n"+T+" < 6000 is TRUE → loop again"}else{lit(["n5","n6"]);cb.forEach(x=>x.disabled=true);$("so4").textContent="total = "+T+"\n"+T+" < 6000 is FALSE → leave the loop\n🎉 Target reached!"}});$("kr").onclick=kr;kr();
+function gc(){let a=+$("ga").value,c=+$("gb2").value;if(!(Number.isInteger(a)&&Number.isInteger(c)&&a>0&&c>0&&a<=1e9&&c<=1e9)){$("so5").textContent="Type two whole numbers from 1 to 1,000,000,000.";return}const L=[];while(c){L.push(a+" ÷ "+c+" = "+Math.floor(a/c)+" remainder "+a%c);[a,c]=[c,a%c]}$("so5").textContent=L.join("\n")+"\nGCD = "+a}$("ga").oninput=$("gb2").oninput=gc;gc();
+quiz("q2","s2",[["An algorithm must…",["end","run forever"],0],["Start and Stop use a…",["diamond","oval"],1],["Input uses a…",["parallelogram","circle"],0],["Repeating steps is called…",["selection","iteration"],1],["IF … THEN is…",["selection","sequence"],0],["Pseudocode is run by a computer.",["True","False"],1],["GCD of 48 and 18:",["6","144"],0],["To stop AT 6000, loop while total…",["<= 6000","< 6000"],1],["Trial and error suits … problems.",["heuristic","algorithmic"],0],["Last step of problem solving:",["identify","evaluate"],1]]);
+</script>
+</body>
+</html>
