@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 2: Measurement</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">📏 ⏱️</div>
+<h1>Measurement</h1>
+<p>Physics • Form One • Chapter 2</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The trousers that did not fit</h2>
+<div id="story"><p>Juma asked a tailor for trousers and said, "Make them about this long," showing with his hands.</p><p>They came out far too short! Next time the tailor used a tape: <b>102 cm</b>. Perfect.</p><p>A guess can fool you. A <b>measurement</b> has a number and a unit.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ name fundamental quantities and SI units<br>✅ tell scalar from vector quantities<br>✅ read a metre rule, vernier caliper and micrometer<br>✅ measure time, mass and volume<br>✅ reduce errors</p></section>
+
+<section><h2>1. Number + unit 📏</h2>
+<div id="m" class="mail"><p><b>Measurement</b> is finding the size of a quantity by comparing it with a standard unit. Every measurement needs a <b>number</b> and a <b>unit</b>.</p></div><button class="play" data-say="m">🔊 Listen</button>
+<h3>The seven fundamental quantities</h3><table><tr><th>Quantity</th><th>SI unit</th><th>Symbol</th></tr><tr><td>length</td><td>metre</td><td>m</td></tr><tr><td>mass</td><td>kilogram</td><td>kg</td></tr><tr><td>time</td><td>second</td><td>s</td></tr><tr><td>electric current</td><td>ampere</td><td>A</td></tr><tr><td>temperature</td><td>kelvin</td><td>K</td></tr><tr><td>amount of substance</td><td>mole</td><td>mol</td></tr><tr><td>luminous intensity</td><td>candela</td><td>cd</td></tr></table><p><b>Derived</b> quantities are made from these: area (m²), volume (m³), density (kg/m³), velocity (m/s), force and weight (N).</p><p><b>Scalar:</b> size only (mass, time, distance, speed, energy). <b>Vector:</b> size <b>and</b> direction (force, weight, displacement, velocity).</p><h3>Scalar or vector?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Unit converter 🔁</h3><input type="number" id="cv" value="2.5" inputmode="decimal" aria-label="Number to convert"><select id="cu" aria-label="Unit" style="width:100%;padding:10px;font-size:16px"></select><div id="cvo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Length with a ruler or tape 📐</h2>
+<p>Use a <b>metre rule</b> or ruler for straight lengths, a <b>tape measure</b> for long or curved ones.</p><p>Move the eye and see <b>parallax error</b>:</p><svg viewBox="0 0 220 170" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Eye reading a ruler"><g id="marks"></g><rect x="90" y="65" width="6" height="80" fill="#ef6c00"/><text x="93" y="162" font-size="11" text-anchor="middle">object</text><text x="165" y="162" font-size="11" text-anchor="middle">scale</text><line id="sight" stroke="#c62828" stroke-dasharray="4"/><text id="eye" x="5" font-size="26">👁️</text></svg><label for="eyep">Eye position (effect exaggerated): <b id="eyepv"></b></label><input type="range" id="eyep" min="-25" max="25" step="1" value="15"><div id="eyeo" class="calc" aria-live="polite"></div><p class="tip">🪚 <b>Worn zero end?</b> Start at another mark and subtract: 9.6 cm − 3.2 cm = <b>6.4 cm</b>.</p></section>
+
+<section><h2>3. Vernier caliper 🔩</h2>
+<p>Measures to <b>0.01 cm</b>: outside jaws (diameter of a ball), inside jaws (inside of a tube), depth rod.</p><p class="tip">⚡ <b>Reading = main scale + (matching vernier line × 0.01 cm)</b></p><p>Slide the scale. The <b style="color:#d50000">red line</b> is the one that matches.</p><svg id="vsvg" viewBox="0 0 360 110" style="width:100%;max-width:420px;display:block;margin:auto;background:#fff" role="img" aria-label="Vernier caliper scales"></svg><input type="range" id="ver" min="0" max="500" value="312" aria-label="Move the vernier scale"><div id="vero" class="calc" aria-live="polite"></div><button id="vq">🎲 Test me</button> <button id="va">Show answer</button><h3>Zero error</h3><p class="tip">⚡ <b>Correct reading = observed reading − zero error</b> (keep the sign).</p><label for="obs">Observed reading (cm)</label><input type="number" id="obs" value="3.46" step="0.01" inputmode="decimal"><label for="ze">Zero error (cm)</label><input type="number" id="ze" value="-0.03" step="0.01" inputmode="decimal"><div id="zeo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>4. Micrometer screw gauge 🎯</h2>
+<p>For thin wires and small balls; measures to <b>0.01 mm</b> (0.001 cm). Close it gently with the <b>ratchet</b> until it clicks.</p><p class="tip">⚡ <b>Reading = sleeve + (thimble division × 0.01 mm)</b></p><p>Here one turn moves 0.5 mm and the thimble has 50 divisions. Do not miss the half-millimetre mark below the line.</p><svg id="msvg" viewBox="0 0 360 130" style="width:100%;max-width:420px;display:block;margin:auto;background:#fff" role="img" aria-label="Micrometer scales"></svg><input type="range" id="mic" min="0" max="1000" value="778" aria-label="Turn the thimble"><div id="mico" class="calc" aria-live="polite"></div><button id="mq">🎲 Test me</button> <button id="ma">Show answer</button></section>
+
+<section><h2>5. Time ⏱️</h2>
+<p>SI unit: <b>second</b>. 1 min = 60 s, 1 h = 3600 s, 1 day = 86 400 s. 1 s = 1000 ms. A <b>stopwatch</b> measures an interval.</p><div id="sw" class="big" style="font-size:38px">0.00 s</div><button id="sws">Start</button> <button id="swr">Reset</button><p class="tip">💡 For a pendulum, time <b>20 swings</b> and divide by 20. Your reaction error is then shared among them.</p></section>
+
+<section><h2>6. Mass ⚖️</h2>
+<p><b>Mass</b> is the quantity of matter in a body (kg). It is not the same as <b>weight</b>, the pull of gravity on it (N). 1 t = 1000 kg; 1 kg = 1000 g; 1 g = 1000 mg.</p><p>A <b>triple beam balance</b>: find the mass of the stone. Move the big rider first.</p><svg viewBox="0 0 220 70" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Balance pointer"><path id="beam" d="M30 35 H180" stroke="#555" stroke-width="8"/><path d="M105 65 L95 40 H115Z" fill="#455a64"/><line x1="195" y1="35" x2="215" y2="35" stroke="#000" stroke-width="3"/><text x="4" y="40" font-size="22">🪨</text></svg><label for="b1">100 g beam: <b id="b1v"></b></label><input type="range" id="b1" min="0" max="500" step="100" value="0"><label for="b2">10 g beam: <b id="b2v"></b></label><input type="range" id="b2" min="0" max="90" step="10" value="0"><label for="b3">1 g beam: <b id="b3v"></b></label><input type="range" id="b3" min="0" max="10" step="0.1" value="0"><div id="balo" class="calc" aria-live="polite"></div><button id="newm">🪨 New stone</button><p>A <b>digital balance</b> shows the mass directly. Set it to zero before use.</p></section>
+
+<section><h2>7. Volume 🧊</h2>
+<p>SI unit <b>m³</b>. 1 litre = 1000 cm³ = 1000 mL; 1 cm³ = 1 mL.</p><p><b>Liquids:</b> measuring cylinder, burette, pipette (with a filler, never by mouth). Keep the eye level: read the <b>bottom</b> of the curve for water, the <b>top</b> for mercury (teacher only: mercury is poisonous).</p><h3>Regular solids</h3><select id="shape" aria-label="Shape" style="width:100%;padding:10px;font-size:16px"><option value="0">Block: l × w × h</option><option value="1">Cylinder: π r² h</option><option value="2">Sphere: 4/3 π r³</option></select><label for="d1" id="l1"></label><input type="number" id="d1" value="15"><label for="d2" id="l2"></label><input type="number" id="d2" value="8"><label for="d3" id="l3"></label><input type="number" id="d3" value="7"><div id="volo" class="calc" aria-live="polite"></div><h3>Irregular solids (a stone)</h3><p>Lower it gently on a string. Volume = <b>V₂ − V₁</b>.</p><svg viewBox="0 0 120 200" style="width:100%;max-width:150px;display:block;margin:auto;background:#fff" role="img" aria-label="Measuring cylinder with water and stone"><rect id="wat" x="35" width="50" fill="#90caf9"/><path d="M33 10 V182 H87 V10" fill="none" stroke="#455a64" stroke-width="3"/><line x1="60" y1="0" id="strg" x2="60" stroke="#6d4c41"/><ellipse id="stone" cx="60" rx="18" ry="14" fill="#757575"/><g id="vm" font-size="9"></g></svg><label for="low">Lower the stone: <b id="lowv"></b></label><input type="range" id="low" min="0" max="100" step="1" value="0"><div id="stno" class="calc" aria-live="polite"></div><p>Too big for the cylinder? Use a <b>eureka (overflow) can</b>: catch the water that overflows and measure it. A <b>gas</b> has the volume of its container.</p></section>
+
+<section><h2>8. Errors ❗</h2>
+<p>An <b>error</b> is the difference between the measured value and the true value.</p><div class="flow"><button data-er="0">👁️ Parallax</button><button data-er="1">0️⃣ Zero</button><button data-er="2">🔧 Instrument</button><button data-er="3">🧍 Person</button></div><div id="er" class="calc" aria-live="polite">Tap a button.</div><h3>Choose the instrument</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. State the SI units of mass, length and time.</summary><div><p>Kilogram (kg), metre (m), second (s).</p></div></details>
+<details><summary>2. A vernier caliper shows 1.8 cm on the main scale and the 4th line matches. Find the length.</summary><div><p>1.8 + 4 × 0.01 = <b>1.84 cm</b>.</p></div></details>
+<details><summary>3. A micrometer shows 7.5 mm on the sleeve and 28 on the thimble.</summary><div><p>7.5 + 28 × 0.01 = <b>7.78 mm</b>.</p></div></details>
+<details><summary>4. A vernier reads 3.46 cm and has zero error −0.03 cm. Find the correct reading.</summary><div><p>3.46 − (−0.03) = <b>3.49 cm</b>.</p></div></details>
+<details><summary>5. A stone raises water from 65 cm³ to 81 cm³. Find its volume.</summary><div><p>81 − 65 = <b>16 cm³</b>.</p></div></details>
+<details><summary>6. Find the volume of a cylinder of radius 5 cm and height 14 cm (π = 3.14).</summary><div><p>3.14 × 5 × 5 × 14 = <b>1099 cm³</b>.</p></div></details>
+<details><summary>7. A wire measures 0.35 mm, 0.36 mm and 0.34 mm. Find its diameter.</summary><div><p>(0.35 + 0.36 + 0.34) ÷ 3 = <b>0.35 mm</b>.</p></div></details>
+<details><summary>8. Distinguish mass from weight.</summary><div><p>Mass: quantity of matter, kg, same everywhere. Weight: pull of gravity, N, changes with place.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Measure your exercise book in cm and mm, then find its area.<br>▫️ Measure the volume of a small stone using a marked bottle or cylinder.<br>▫️ Time 20 swings of a pendulum three times and find the average period.<br>▫️ Make a ruler from card and check it against a standard one.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_er=["PARALLAX ERROR\nEye not directly opposite the mark.\nFix: look at 90° to the scale.", "ZERO ERROR\nThe instrument does not read zero before use.\nFix: reset it, or subtract the zero error.", "INSTRUMENTAL ERROR\nFaulty, damaged or badly stored instrument.\nFix: handle with care and check against a standard.", "HUMAN ERROR\nSlow reaction, misreading, wrong recording.\nFix: repeat and find the average."];document.querySelectorAll("[data-er]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-er]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("er").textContent=T_er[+b.dataset.er]});
+const U=[["km to m",1000,"m","km"],["m to cm",100,"cm","m"],["cm to mm",10,"mm","cm"],["kg to g",1000,"g","kg"],["t to kg",1000,"kg","t"],["h to s",3600,"s","h"],["litres to cm³",1000,"cm³","L"],["cm³ to m³",0.000001,"m³","cm³"]];
+U.forEach((u,i)=>$("cu").add(new Option(u[0],i)));function conv(){const u=U[$("cu").value],v=parseFloat($("cv").value);$("cvo").textContent=isNaN(v)?"Type a number.":v+" "+u[3]+" = "+(+(v*u[1]).toPrecision(8))+" "+u[2]}$("cv").oninput=$("cu").onchange=conv;conv();
+let m="";for(let i=0;i<=12;i++)m+='<line x1="150" x2="165" y1="'+(145-i*10)+'" y2="'+(145-i*10)+'" stroke="#333"/><text x="170" y="'+(148-i*10)+'" font-size="9">'+i+'</text>';$("marks").innerHTML=m+'<line x1="150" x2="150" y1="20" y2="150" stroke="#333"/>';
+function eye(){const e=+$("eyep").value,ey=65-e,top=65,slope=(top-ey)/(93-35),ry=top+slope*(150-93),r=(145-ry)/10;$("eye").setAttribute("y",ey+9);$("sight").setAttribute("x1",35);$("sight").setAttribute("y1",ey);$("sight").setAttribute("x2",150);$("sight").setAttribute("y2",ry);$("eyeo").textContent="You read "+r.toFixed(1)+" cm. True length 8.0 cm."+(Math.abs(r-8)<.05?"\n✅ Eye level: no parallax.":"\n❌ Parallax error.")}
+$("eyep").oninput=eye;eye();
+const ln=(x1,y1,x2,y2,c,w)=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+(c||"#222")+'" stroke-width="'+(w||1)+'"/>';
+const tx=(x,y,t,s,c)=>'<text x="'+x+'" y="'+y+'" font-size="'+(s||11)+'" text-anchor="middle" fill="'+(c||"#000")+'">'+t+'</text>';
+let hideV=false,hideM=false;
+function ver(){const r=+$("ver").value,start=Math.max(0,Math.floor(r/10)-3),X=mm=>18+(mm-start)*16;let s='<rect x="0" y="15" width="360" height="35" fill="#eceff1"/>';
+for(let mm=start;mm<=start+21;mm++){s+=ln(X(mm),mm%10===0?28:mm%5===0?34:39,X(mm),50);if(mm%10===0)s+=tx(X(mm),24,mm/10)}s+=tx(345,11,"cm",10);
+s+='<rect x="'+(X(r/10)-6)+'" y="51" width="156" height="36" fill="#fff9c4" stroke="#999"/>';for(let k=0;k<=10;k++){const x=X(r/10+.9*k),on=!hideV&&k===r%10;s+=ln(x,51,x,k%5===0?70:64,on?"#d50000":"#222",on?3:1);if(k%5===0||on)s+=tx(x,83,k,10,on?"#d50000":"#000")}$("vsvg").innerHTML=s;
+const ms=Math.floor(r/10)/10;$("vero").textContent=hideV?"Read it yourself, then tap Show answer.":"Main scale: "+ms.toFixed(1)+" cm\nMatching line: "+(r%10)+" → "+((r%10)/100).toFixed(2)+" cm\nReading = "+(r/100).toFixed(2)+" cm"}
+$("ver").oninput=()=>{hideV=false;ver()};$("vq").onclick=()=>{hideV=true;$("ver").value=20+Math.floor(Math.random()*470);ver()};$("va").onclick=()=>{hideV=false;ver()};ver();
+function zero(){const o=parseFloat($("obs").value),z=parseFloat($("ze").value);$("zeo").textContent=isNaN(o)||isNaN(z)?"Type both values.":"Correct = "+o+" − ("+z+") = "+(o-z).toFixed(2)+" cm"}$("obs").oninput=$("ze").oninput=zero;zero();
+function mic(){const u=+$("mic").value,sl=Math.floor(u/50)*.5,th=u%50,edge=25+u*.22;let s='<rect x="10" y="40" width="'+(edge-10)+'" height="50" fill="#eceff1"/>'+ln(10,65,edge,65);
+for(let h=0;h<=20;h++){const x=25+h*11;if(x>edge+.01)break;if(h%2===0){s+=ln(x,50,x,65);if(h%10===0)s+=tx(x,46,h/2,10)}else s+=ln(x,65,x,76)}
+s+='<rect x="'+edge+'" y="8" width="100" height="114" fill="#cfd8dc" stroke="#455a64"/>';for(let k=-4;k<=4;k++){const v=(th+k+50)%50,y=65-k*12,on=k===0&&!hideM;s+=ln(edge,y,edge+(v%5===0?22:13),y,on?"#d50000":"#222",on?3:1);s+=tx(edge+36,y+4,v,10,on?"#d50000":"#000")}$("msvg").innerHTML=s;
+$("mico").textContent=hideM?"Read it yourself, then tap Show answer.":"Sleeve: "+sl.toFixed(1)+" mm\nThimble: "+th+" × 0.01 = "+(th/100).toFixed(2)+" mm\nReading = "+(u/100).toFixed(2)+" mm"}
+$("mic").oninput=()=>{hideM=false;mic()};$("mq").onclick=()=>{hideM=true;$("mic").value=30+Math.floor(Math.random()*940);mic()};$("ma").onclick=()=>{hideM=false;mic()};mic();
+let run=null,acc=0,t0=0;const show=()=>$("sw").textContent=((acc+(run?performance.now()-t0:0))/1000).toFixed(2)+" s";
+$("sws").onclick=()=>{if(run){clearInterval(run);run=null;acc+=performance.now()-t0;$("sws").textContent="Start"}else{t0=performance.now();run=setInterval(show,50);$("sws").textContent="Stop"}show()};$("swr").onclick=()=>{acc=0;t0=performance.now();show()};
+let mass=343.5;function bal(){const a=+$("b1").value,b=+$("b2").value,c=+$("b3").value,s=+(a+b+c).toFixed(1),d=mass-s,t=Math.max(-14,Math.min(14,d/10||0));$("b1v").textContent=a+" g";$("b2v").textContent=b+" g";$("b3v").textContent=c.toFixed(1)+" g";const tl=Math.abs(d)<.05?0:(d>0?Math.max(3,t):Math.min(-3,t));$("beam").setAttribute("d","M30 "+(35+tl)+" L180 "+(35-tl));
+$("balo").textContent=Math.abs(d)<.05?"✅ Balanced! Mass = "+a+" + "+b+" + "+c.toFixed(1)+" = "+s+" g":d>0?"Riders show "+s+" g: too little. Add more.":"Riders show "+s+" g: too much. Move back."}
+["b1","b2","b3"].forEach(i=>$(i).oninput=bal);$("newm").onclick=()=>{mass=(100+Math.floor(Math.random()*4900))/10;["b1","b2","b3"].forEach(i=>$(i).value=0);bal()};bal();
+function vol(){const k=+$("shape").value,L=[["Length (cm)","Width (cm)","Height (cm)"],["Radius r (cm)","Height h (cm)",""],["Radius r (cm)","",""]][k];[1,2,3].forEach(i=>{$("l"+i).textContent=L[i-1];$("d"+i).style.display=L[i-1]?"":"none"});const a=+$("d1").value,b=+$("d2").value,c=+$("d3").value,v=k===0?a*b*c:k===1?3.14*a*a*b:4/3*3.14*a*a*a;$("volo").textContent="Volume = "+(+v.toFixed(2))+" cm³"+(k?" (π = 3.14)":"")}
+$("shape").onchange=()=>{const k=+$("shape").value;$("d1").value=k?5:15;$("d2").value=k===1?14:8;vol()};["d1","d2","d3"].forEach(i=>$(i).oninput=vol);vol();
+let g="";for(let v=0;v<=100;v+=10)g+=ln(87,180-v*1.6,95,180-v*1.6)+'<text x="98" y="'+(183-v*1.6)+'">'+v+'</text>';$("vm").innerHTML=g;
+function stn(){const p=+$("low").value/100,y=20+p*146,in_=Math.max(0,Math.min(1,(y+14-(180-40*1.6))/44)),v=40+16*in_,top=180-v*1.6;$("stone").setAttribute("cy",y);$("strg").setAttribute("y2",y-14);$("wat").setAttribute("y",top);$("wat").setAttribute("height",180-top);$("lowv").textContent="";$("stno").textContent="V₁ = 40 cm³\nNow = "+v.toFixed(0)+" cm³"+(in_===1?"\nStone volume = 56 − 40 = 16 cm³":in_>0?"\nPush it fully under water.":"")}
+$("low").oninput=stn;stn();
+pick("g1q","g1b","g1o",["Scalar","Vector"],[["Mass of 5 kg",0],["Force of 10 N downward",1],["Time of 8 s",0],["Velocity of 60 km/h north",1],["Temperature",0],["Displacement 3 m east",1],["Speed of 60 km/h",0]]);
+pick("g2q","g2b","g2o",["Tape measure","Metre rule","Vernier caliper","Micrometer","Stopwatch","Balance","Measuring cylinder"],[["Length of a football pitch",0],["Width of a desk",1],["Inside diameter of a test tube",2],["Diameter of a thin wire",3],["Time of a 100 m race",4],["Mass of sugar",5],["Volume of milk",6]]);
+quiz("q2","s2",[["The SI unit of mass is the…",["kilogram","newton"],0],["Which is fundamental?",["volume","time"],1],["A vector has size and…",["direction","colour"],0],["A vernier measures to…",["0.1 cm","0.01 cm"],1],["A micrometer measures to…",["0.01 mm","1 mm"],0],["Wrong eye position causes…",["zero error","parallax error"],1],["1 litre equals…",["1000 cm³","100 cm³"],0],["Read water at the…",["top of the curve","bottom of the curve"],1],["Correct reading = observed reading…",["minus zero error","plus zero error"],0],["Mass is measured with a…",["spring balance","beam balance"],1]]);
+</script>
+</body>
+</html>

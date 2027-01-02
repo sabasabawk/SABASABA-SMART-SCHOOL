@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 1: Introduction to Physics</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">⚛️ 🔭</div>
+<h1>Introduction to Physics</h1>
+<p>Physics • Form One • Chapter 1</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Why did the mango fall?</h2>
+<div id="story"><p>Neema sat under a mango tree. A fruit dropped: <b>thud!</b></p><p>"Why down? Why not up?" she asked. Later she wondered why the sky is blue, how her radio talks, and how a huge ship floats when a small stone sinks.</p><p>Every one of these is a <b>Physics</b> question. In this chapter you learn how physicists find the answers.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define Physics and name its branches<br>✅ link Physics to other subjects and daily life<br>✅ follow the steps of a scientific investigation<br>✅ identify variables and draw a good graph<br>✅ state important laws and principles</p></section>
+
+<section><h2>1. What is Physics? ⚛️</h2>
+<div id="def" class="mail"><p><b>Physics</b> is the branch of science that studies <b>matter</b>, <b>energy</b> and how they interact. A person who studies Physics is a <b>physicist</b>.</p></div><button class="play" data-say="def">🔊 Listen</button>
+<p>The word comes from the Greek <i>physikos</i>, meaning natural. Tap each branch:</p><div class="flow"><button data-br="0">⚙️ Mechanics</button><button data-br="1">🔥 Heat</button><button data-br="2">💡 Light</button><button data-br="3">🧲 Electromagnetism</button><button data-br="4">📱 Electronics</button><button data-br="5">🔭 Astronomy</button><button data-br="6">🌍 Geophysics</button><button data-br="7">⚛️ Atom</button></div><div id="br" class="calc" aria-live="polite">Tap a button.</div><h3>Which branch?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Physics around us 🌍</h2>
+<div class="flow"><button data-ap="0">🏠 Home</button><button data-ap="1">🏥 Hospital</button><button data-ap="2">🚆 Transport</button><button data-ap="3">📡 Communication</button><button data-ap="4">🔋 Energy</button><button data-ap="5">🏭 Industry</button><button data-ap="6">⚽ Sport</button></div><div id="ap" class="calc" aria-live="polite">Tap a button.</div><h3>Physics has friends 🤝</h3><table><tr><th>Subject</th><th>Where they meet</th></tr><tr><td><b>Mathematics</b></td><td>formulae and graphs</td></tr><tr><td><b>Chemistry</b></td><td>instruments, atoms, sprays under pressure</td></tr><tr><td><b>Biology</b></td><td>microscopes, heat in living things</td></tr><tr><td><b>Geography</b></td><td>rain gauge, wind vane, weather</td></tr><tr><td><b>Astronomy</b></td><td>motion of planets</td></tr></table></section>
+
+<section><h2>3. Think like a physicist 🔍</h2>
+<p>The <b>scientific method</b> is a set of steps used to investigate a problem or answer a question.</p><p class="tip">⚡ <b>"Please Help Every Child Present Clear Reports"</b>: Problem, Hypothesis, Experiment, Collect, Present, Conclude, Report.</p><p>A <b>hypothesis</b> is a possible answer that can be tested: <i>"If the string is longer, then one swing takes longer."</i> One experiment does not prove it for ever; results <b>support</b> it or do <b>not support</b> it. If not, think again and test again.</p><h3>Put the steps in order</h3><p id="ordo" class="big">Tap the first step.</p><div class="pick" id="ord"></div><h3>Three kinds of variable</h3><table><tr><th>Variable</th><th>Meaning</th><th>Pendulum</th></tr><tr><td><b>Independent</b></td><td>what <b>you change</b></td><td>length of string</td></tr><tr><td><b>Dependent</b></td><td>what <b>you measure</b>; it responds</td><td>time for 10 swings</td></tr><tr><td><b>Controlled</b></td><td>what you keep the <b>same</b></td><td>bob, starting angle, number of swings</td></tr></table><p class="tip">🧠 <b>I change, D depends, C stays the same.</b></p><h3>Which variable?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>4. Pendulum laboratory 🕰️</h2>
+<p>Change the length and watch. One <b>oscillation</b> is a swing there <b>and back</b>. The <b>period T</b> is the time for one oscillation.</p><svg viewBox="0 0 220 250" style="width:100%;max-width:240px;display:block;margin:auto;background:#fff" role="img" aria-label="Swinging pendulum"><rect x="70" y="5" width="80" height="8" fill="#6d4c41"/><line id="str" x1="110" y1="13" x2="110" y2="150" stroke="#333" stroke-width="2"/><circle id="bob" cx="110" cy="150" r="12" fill="#c62828"/></svg><label for="len">Length l: <b id="lenv"></b></label><input type="range" id="len" min="0.2" max="2" step="0.1" value="1"><div id="peno" class="calc" aria-live="polite"></div><button id="rec">📍 Record this point on the graph</button><svg viewBox="0 0 230 180" style="width:100%;max-width:330px;display:block;margin:auto;background:#fff" role="img" aria-label="Graph of period squared against length"><path d="M35 10 V150 H220" fill="none" stroke="#333" stroke-width="1.5"/><g font-size="10"><text x="120" y="175">l (m)</text><text x="2" y="10">T² (s²)</text><text x="31" y="163">0</text><text x="122" y="163">1</text><text x="212" y="163">2</text><text x="20" y="84">4</text><text x="20" y="18">8</text></g><g id="pts"></g></svg><p>Record several lengths. The points lie on a <b>straight line through the origin</b>: T² is proportional to l. For small swings, the mass of the bob does not change T.</p></section>
+
+<section><h2>5. Draw a graph that earns marks 📈</h2>
+<p>✅ Title: "A graph of … against …"<br>✅ Independent variable on the <b>x-axis</b>, dependent on the <b>y-axis</b><br>✅ Label each axis with its <b>unit</b><br>✅ Easy, even scale that fills the paper<br>✅ Plot points with × or ⊙<br>✅ Draw the <b>best-fit</b> line or curve. Do not join dot to dot.<br>✅ Slope = change in y ÷ change in x</p><p class="tip">🏹 <b>SALT-B:</b> Scale, Axes, Label (units), Title, Best fit.</p><h3>Reaction time ⚡</h3><p>Tap Start. Tap again <b>as soon as</b> the box turns green.</p><button id="rx" style="min-height:90px;font-size:20px">Start</button><div id="rxo" class="calc" aria-live="polite"></div><p><small>Screens add a small delay, so treat the result as an estimate. Why do five tries give different times?</small></p></section>
+
+<section><h2>6. Theories, laws and principles 📜</h2>
+<p>A <b>theory</b> explains why something happens, supported by much evidence. A <b>law</b> describes what happens under certain conditions, often with mathematics. A <b>principle</b> is a basic rule that explains how something works.</p><div class="flow"><button data-lw="0">🧲 Theory of gravity</button><button data-lw="1">🌀 Hooke's law</button><button data-lw="2">🚢 Law of flotation</button><button data-lw="3">🛁 Archimedes</button><button data-lw="4">💪 Pascal</button><button data-lw="5">♻️ Energy</button></div><div id="lw" class="calc" aria-live="polite">Tap a button.</div><h3>Stretch a spring</h3><label for="load">Force: <b id="loadv"></b></label><input type="range" id="load" min="0" max="5" step="1" value="2"><svg viewBox="0 0 120 190" style="width:100%;max-width:150px;display:block;margin:auto;background:#fff" role="img" aria-label="Spring with a load"><rect x="25" y="4" width="70" height="7" fill="#6d4c41"/><polyline id="spr" fill="none" stroke="#1565c0" stroke-width="3"/><rect id="wt" x="42" width="36" height="26" fill="#ef6c00"/></svg><div id="spro" class="calc" aria-live="polite"></div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define Physics.</summary><div><p>The branch of science that studies matter, energy and their interaction.</p></div></details>
+<details><summary>2. State the difference between a hypothesis and a law.</summary><div><p>A hypothesis is a testable prediction not yet confirmed. A law describes behaviour confirmed by many observations.</p></div></details>
+<details><summary>3. A student changes the height of a ramp and measures how far a toy car goes. Name the variables.</summary><div><p>Independent: height of ramp. Dependent: distance travelled. Controlled: same car, starting point and surface.</p></div></details>
+<details><summary>4. A metal spoon in hot tea gets warm; a wooden one hardly does. Write a hypothesis.</summary><div><p>If a spoon is made of metal, then its handle will warm faster than a wooden one, because metal conducts heat better.</p></div></details>
+<details><summary>5. Give three reasons to study Physics.</summary><div><p>To understand nature; to get skills for careers such as engineering; to understand and use appliances safely.</p></div></details>
+<details><summary>6. A punctured bottle is squeezed and water squirts from all holes. Which principle?</summary><div><p>Pascal's principle: the pressure is passed to all parts of the water.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ List five things at home that use Physics and say how.<br>▫️ Make a pendulum with string and a stone. Time 10 swings for three lengths and draw a graph.<br>▫️ Write one question about your environment and a hypothesis for it.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_br=["MECHANICS\nForces and motion, at rest or moving, including fluids.", "HEAT\nTemperature, expansion, changes of state, conduction, convection, radiation.", "LIGHT\nHow light travels (in straight lines in a uniform medium) and how we see.", "ELECTROMAGNETISM\nElectric and magnetic fields: generators, motors.", "ELECTRONICS\nCircuits with diodes, transistors and chips: phones, computers.", "ASTRONOMY\nStars, planets and galaxies.", "GEOPHYSICS\nThe physics of the Earth: its inside, surface and surroundings.", "ATOMIC PHYSICS\nParticles of the atom, their energy and radiation."];document.querySelectorAll("[data-br]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-br]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("br").textContent=T_br[+b.dataset.br]});
+const T_ap=["HOME\nLevers, hinges, pulleys, pumps, cookers, LED bulbs.", "HOSPITAL\nX-ray and ultrasound machines, incubators, syringes.", "TRANSPORT\nMotion, friction, balance and floating: SGR trains, ships, aeroplanes.", "COMMUNICATION\nRadio masts, satellites, phones, the internet.", "ENERGY\nBatteries, generators, solar cells.", "INDUSTRY\nCranes, sawmills, spanners, safe bridges and roads.", "SPORT AND FUN\nKicking a ball, cycling, bouncing castles, music players."];document.querySelectorAll("[data-ap]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-ap]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("ap").textContent=T_ap[+b.dataset.ap]});
+const T_lw=["THEORY OF GRAVITY\nObjects with mass attract one another. The Earth pulls things towards it; gravity keeps planets in orbit and causes tides.", "HOOKE'S LAW\nProvided the elastic limit is not exceeded, the extension of a spring is directly proportional to the force applied.", "LAW OF FLOTATION\nA floating object displaces its own weight of the fluid in which it floats.", "ARCHIMEDES' PRINCIPLE\nA body wholly or partly in a fluid experiences an upthrust equal to the weight of the fluid it displaces.", "PASCAL'S PRINCIPLE\nPressure applied to an enclosed fluid is passed equally to all parts of the fluid and the container walls.", "CONSERVATION OF ENERGY\nEnergy is neither created nor destroyed; it changes from one form to another."];document.querySelectorAll("[data-lw]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-lw]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("lw").textContent=T_lw[+b.dataset.lw]});
+const ST=["Identify the problem", "Form a hypothesis", "Do the experiment", "Collect and analyse data", "Present and interpret data", "Draw a conclusion", "Report the results"];
+let n=0;[3,0,6,2,5,1,4].forEach(i=>{const b=document.createElement("button");b.textContent=ST[i];$("ord").appendChild(b);b.onclick=()=>{if(i===n){n++;b.disabled=true;b.textContent=n+". "+ST[i];$("ordo").textContent=n===ST.length?"🎉 Correct order!":"✅ Good. Next?"}else $("ordo").textContent="❌ Not yet. Think about step "+(n+1)+"."}});
+const ag=document.createElement("button");ag.textContent="↻ Start again";$("ord").appendChild(ag);ag.onclick=()=>{n=0;[...$("ord").children].forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d\. /,"")});$("ordo").textContent="Tap the first step."};
+let L=1,T=2;function pen(){L=+$("len").value;T=2*Math.PI*Math.sqrt(L/9.81);$("lenv").textContent=L.toFixed(1)+" m";$("peno").textContent="Period T ≈ "+T.toFixed(2)+" s\nTime for 10 oscillations ≈ "+(10*T).toFixed(1)+" s\nT² ≈ "+(T*T).toFixed(2)+" s²"}
+$("len").oninput=pen;pen();
+(function swing(ms){const a=.35*Math.cos(2*Math.PI*ms/1000/T),l=60+L*80,x=110+l*Math.sin(a),y=13+l*Math.cos(a);$("str").setAttribute("x2",x);$("str").setAttribute("y2",y);$("bob").setAttribute("cx",x);$("bob").setAttribute("cy",y);requestAnimationFrame(swing)})(0);
+$("rec").onclick=()=>{const x=35+L*90,y=150-T*T*17;$("pts").innerHTML+='<circle cx="'+x+'" cy="'+y+'" r="3.5" fill="#c62828"/>'};
+let state=0,t0=0,tm,tries=[];$("rx").onclick=()=>{const b=$("rx");if(state===0){state=1;b.textContent="Wait…";b.style.background="#c62828";b.style.color="#fff";tm=setTimeout(()=>{state=2;t0=performance.now();b.textContent="TAP NOW!";b.style.background="#2e7d32"},1200+Math.random()*2500)}
+else{clearTimeout(tm);if(state===1)$("rxo").textContent="Too early! Wait for green.";else{tries.push((performance.now()-t0)/1000);tries=tries.slice(-5);$("rxo").textContent="Your last tries (s): "+tries.map(v=>v.toFixed(2)).join(", ")+"\nAverage: "+(tries.reduce((a,c)=>a+c)/tries.length).toFixed(2)+" s"}state=0;b.textContent="Start";b.style.background="";b.style.color=""}};
+function spring(){const f=+$("load").value,end=50+f*18;$("loadv").textContent=f+" N";let p="60,11";for(let i=1;i<12;i++)p+=" "+(i%2?40:80)+","+(11+i*(end-11)/12);p+=" 60,"+end;$("spr").setAttribute("points",p);$("wt").setAttribute("y",end);$("spro").textContent="Force "+f+" N → extension "+(2*f)+" cm\n(extension ÷ force = 2 cm/N, always the same)"}
+$("load").oninput=spring;spring();
+pick("g1q","g1b","g1o",["Mechanics","Heat","Light","Electronics","Astronomy"],[["Why a bicycle stops when you brake",0],["Why ice melts",1],["How a rainbow forms",2],["How a transistor works",3],["Movement of Jupiter",4]]);
+pick("g2q","g2b","g2o",["Independent","Dependent","Controlled"],[["Amount of water you give each plant (you choose different amounts)",0],["Height the plants reach",1],["Same type of soil for all plants",2],["Length of pendulum you change",0],["Time you measure for 10 swings",1],["Same toy car in every trial",2]]);
+quiz("q2","s2",[["Physics studies matter and…",["energy","grammar"],0],["Study of forces and motion:",["optics","mechanics"],1],["A testable prediction is a…",["hypothesis","report"],0],["What you change is the…",["dependent variable","independent variable"],1],["On a graph, the independent variable goes on the…",["x-axis","y-axis"],0],["One oscillation is a swing…",["one way only","there and back"],1],["A longer pendulum has a…",["longer period","shorter period"],0],["Hooke's law is about…",["floating","stretching"],1],["Energy is…",["changed from one form to another","created from nothing"],0],["The first step of the scientific method is…",["conclusion","identifying the problem"],1]]);
+</script>
+</body>
+</html>
