@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 3: Introduction to Force</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">💪 🧲</div>
+<h1>Introduction to Force</h1>
+<p>Physics • Form One • Chapter 3</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The car that would not start</h2>
+<div id="story"><p>Mr Mushi's car stopped in the middle of the road. He pushed alone: it did not move.</p><p>Three students came to help. "<b>One, two, three, PUSH!</b>" The car rolled, slowly, then faster.</p><p>When they let go, it slowed and stopped. What started it? What stopped it? The answer is <b>force</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define force and its SI unit<br>✅ state the effects of forces<br>✅ name fundamental and contact forces<br>✅ calculate weight and coefficient of friction<br>✅ find the resultant of forces along a line</p></section>
+
+<section><h2>1. What is a force? 💪</h2>
+<div id="f" class="mail"><p>A <b>force</b> is a <b>push</b> or a <b>pull</b> on an object. It has size and direction, so it is a vector. Its SI unit is the <b>newton (N)</b>.</p></div><button class="play" data-say="f">🔊 Listen</button>
+<p><b>1 N</b> gives a mass of 1 kg an acceleration of 1 m/s².</p><h3>A force can…</h3><p>▫️ start or stop motion<br>▫️ speed up or slow down<br>▫️ change direction<br>▫️ change shape or size<br>▫️ turn or twist</p><h3>Push and pull laboratory</h3><p>A box on a very smooth floor. Choose the two forces.</p><svg viewBox="0 0 300 90" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Box pushed by two forces"><line x1="0" y1="72" x2="300" y2="72" stroke="#555" stroke-width="3"/><g id="bx"><rect x="125" y="27" width="50" height="45" fill="#ef6c00"/><line id="al" y1="50" y2="50" stroke="#c62828" stroke-width="5"/><line id="ar" y1="50" y2="50" stroke="#1565c0" stroke-width="5"/></g></svg><label for="fl">⬅️ Force to the left: <b id="flv"></b></label><input type="range" id="fl" min="0" max="50" step="1" value="35"><label for="fr">➡️ Force to the right: <b id="frv"></b></label><input type="range" id="fr" min="0" max="50" step="1" value="30"><div id="neto" class="calc" aria-live="polite"></div><p class="tip">⚡ Same direction: <b>add</b>. Opposite: <b>subtract</b>, and the bigger one wins. <b>Balanced</b> forces do not change the motion: a still object stays still, a moving one keeps the same velocity.</p></section>
+
+<section><h2>2. Measuring force, weight and gravity 🌍</h2>
+<div id="w" class="mail"><p><b>Weight</b> is the pull of gravity on an object: <b>W = m × g</b>. On Earth g is about <b>10 N/kg</b>.</p></div><button class="play" data-say="w">🔊 Listen</button>
+<p>A <b>spring balance</b> measures force. Hang a mass and travel:</p><label for="pl">Place</label><select id="pl" style="width:100%;padding:10px;font-size:16px"><option value="10">Earth (g = 10)</option><option value="1.6667">Moon (g ≈ 1.67)</option><option value="0">Deep space, far from planets (g ≈ 0)</option></select><label for="ms">Mass: <b id="msv"></b></label><input type="range" id="ms" min="0" max="3" step="0.1" value="1"><svg viewBox="0 0 120 200" style="width:100%;max-width:140px;display:block;margin:auto;background:#fff" role="img" aria-label="Spring balance"><path d="M60 0 V10" stroke="#333" stroke-width="3"/><rect x="45" y="10" width="30" height="120" rx="6" fill="#e3f2fd" stroke="#455a64"/><g id="sc" font-size="9"></g><line id="ptr" x1="61" x2="75" stroke="#c62828" stroke-width="3"/><line id="rod" x1="60" x2="60" y1="130" stroke="#455a64" stroke-width="3"/><rect id="hang" x="40" width="40" height="28" fill="#8d6e63"/></svg><div id="wo" class="calc" aria-live="polite"></div><table><tr><th>Mass</th><th>Weight</th></tr><tr><td>quantity of matter</td><td>pull of gravity</td></tr><tr><td>kilogram (kg)</td><td>newton (N)</td></tr><tr><td>same everywhere</td><td>changes with place</td></tr><tr><td>beam balance</td><td>spring balance</td></tr><tr><td>scalar</td><td>vector</td></tr></table><p class="warn">🧑‍🚀 Astronauts orbiting the Earth still have weight: gravity holds them in orbit. They <b>feel</b> weightless because they and the spacecraft are falling together.</p></section>
+
+<section><h2>3. Types of forces 🧲</h2>
+<h3>Four fundamental forces</h3><div class="flow"><button data-fu="0">🌍 Gravitational</button><button data-fu="1">⚡ Electromagnetic</button><button data-fu="2">💥 Strong</button><button data-fu="3">☢️ Weak</button></div><div id="fu" class="calc" aria-live="polite">Tap a button.</div><p class="tip">⚡ <b>"Strong Elephants Walk Gently"</b>: Strong, Electromagnetic, Weak, Gravitational, from strongest to weakest.</p><h3>Contact forces (they need touching)</h3><div class="flow"><button data-co="0">🧱 Friction</button><button data-co="1">🪂 Air resistance</button><button data-co="2">🍯 Viscous</button><button data-co="3">🪢 Tension</button><button data-co="4">🛟 Buoyant</button><button data-co="5">📚 Normal</button><button data-co="6">🌀 Torsion</button><button data-co="7">🏹 Elastic</button><button data-co="8">↔️ Stretch, squeeze</button></div><div id="co" class="calc" aria-live="polite">Tap a button.</div><p>Gravity and magnetism act <b>at a distance</b> (non-contact).</p><h3>Which force?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p><h3>Contact or non-contact?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>4. Friction laboratory 🧱</h2>
+<p>Pull the brick. It starts to move only when the pull is greater than the largest friction.</p><label for="surf">Surface</label><select id="surf" style="width:100%;padding:10px;font-size:16px"><option value="0.2">Polished wood (μ = 0.2)</option><option value="0.4">Rough wood (μ = 0.4)</option><option value="0.7">Sandpaper (μ = 0.7)</option></select><label for="bm">Mass of brick: <b id="bmv"></b></label><input type="range" id="bm" min="1" max="10" step="1" value="8"><label for="pull">Your pull: <b id="pullv"></b></label><input type="range" id="pull" min="0" max="80" step="1" value="10"><svg viewBox="0 0 300 80" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Brick pulled on a surface"><rect x="0" y="62" width="300" height="12" id="gnd" fill="#d7ccc8"/><g id="brick"><rect x="30" y="28" width="70" height="34" fill="#b71c1c"/><line x1="100" y1="45" x2="150" y2="45" stroke="#333" stroke-width="3"/><path d="M150 38 l14 7 -14 7z" fill="#333"/></g></svg><div id="fro" class="calc" aria-live="polite"></div><p class="tip">⚡ <b>μ = friction force ÷ normal force</b>. On a flat surface with a level pull, normal force = weight = mg. μ has no unit.</p><p><b>Example:</b> mass 8 kg, friction 26 N. Normal force = 8 × 10 = 80 N. μ = 26 ÷ 80 = <b>0.325</b>.</p><p>✅ Friction helps us walk, brake and light a match. ❌ It wastes energy as heat and wears tyres and engines. Reduce it with oil, grease, rollers or smoother surfaces.</p></section>
+
+<section><h2>5. Viscosity race 🍯</h2>
+<p>Which reaches the bottom first? <small>(Slowed model.)</small></p><svg viewBox="0 0 210 170" style="width:100%;max-width:300px;display:block;margin:auto;background:#fff" role="img" aria-label="Balls falling in water, oil and honey"><g stroke="#455a64" stroke-width="2"><rect x="15" y="10" width="45" height="130" fill="#bbdefb"/><rect x="82" y="10" width="45" height="130" fill="#fff59d"/><rect x="149" y="10" width="45" height="130" fill="#ffb300"/></g><circle class="dr" cx="37" cy="18" r="8" fill="#333"/><circle class="dr" cx="104" cy="18" r="8" fill="#333"/><circle class="dr" cx="171" cy="18" r="8" fill="#333"/><g font-size="12" text-anchor="middle"><text x="37" y="158">water</text><text x="104" y="158">cooking oil</text><text x="171" y="158">honey</text></g></svg><button id="race">▶ Drop the balls</button><p>The more <b>viscous</b> the liquid, the slower things move through it.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define force and give its SI unit.</summary><div><p>A push or a pull on an object; newton (N).</p></div></details>
+<details><summary>2. A box is pulled left with 35 N and right with 30 N. What happens?</summary><div><p>Net force 5 N to the left, so a still box on a smooth floor starts moving left.</p></div></details>
+<details><summary>3. Find the weight of a 200 g object on Earth and on the Moon (Moon gravity is one sixth).</summary><div><p>Earth: 0.2 × 10 = <b>2 N</b>. Moon: 2 ÷ 6 = <b>0.33 N</b>.</p></div></details>
+<details><summary>4. A student weighs 600 N. Find the mass (g = 10 N/kg).</summary><div><p>600 ÷ 10 = <b>60 kg</b>.</p></div></details>
+<details><summary>5. A box of mass 80 kg moves at constant velocity against friction of 200 N. Find the pull and μ.</summary><div><p>Constant velocity: pull = friction = <b>200 N</b>. μ = 200 ÷ 800 = <b>0.25</b>.</p></div></details>
+<details><summary>6. Why does a parachute slow a fall?</summary><div><p>Its large area gives large air resistance, opposing gravity.</p></div></details>
+<details><summary>7. Why does an object seem lighter in water?</summary><div><p>Water pushes up on it (upthrust). Its weight itself has not changed.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ List ten pushes and pulls you did today and the effect of each.<br>▫️ Pull a shoe across two floors with a rubber band. On which floor does the band stretch more?<br>▫️ Rub a balloon or plastic pen with dry cloth and bring it near paper bits. Explain.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_fu=["GRAVITATIONAL\nAttracts any two masses. Always attractive. Very long range. The WEAKEST of the four.", "ELECTROMAGNETIC\nBetween charges and magnets. Attracts or repels. Long range. Holds atoms together in molecules.", "STRONG NUCLEAR\nHolds protons and neutrons together in the nucleus. Extremely strong, very short range.", "WEAK NUCLEAR\nActs in some nuclear changes, such as radioactive decay. Shortest range."];document.querySelectorAll("[data-fu]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-fu]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("fu").textContent=T_fu[+b.dataset.fu]});
+const T_co=["FRICTION\nOpposes sliding between surfaces in contact.", "AIR RESISTANCE\nAir opposes motion through it. Bigger for higher speed and larger area.", "VISCOUS FORCE\nResistance inside a fluid to flowing. Honey has more than water.", "TENSION\nThe pull in a stretched rope, string or wire.", "BUOYANT FORCE (UPTHRUST)\nThe upward push of a fluid on an object in it.", "NORMAL FORCE\nSupport from a surface, at 90° to it.", "TORSIONAL FORCE\nArises when an object is twisted.", "ELASTIC (RESTORING) FORCE\nA stretched or squeezed material pulls or pushes back to its shape.", "STRETCHING: pulls the ends apart.\nCOMPRESSION: pushes the ends together."];document.querySelectorAll("[data-co]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-co]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("co").textContent=T_co[+b.dataset.co]});
+function net(){const l=+$("fl").value,r=+$("fr").value,n=r-l;$("flv").textContent=l+" N";$("frv").textContent=r+" N";$("al").setAttribute("x1",125);$("al").setAttribute("x2",125-l*2);$("ar").setAttribute("x1",175);$("ar").setAttribute("x2",175+r*2);
+$("neto").textContent=n===0?"BALANCED: resultant 0 N. No change of motion.":"UNBALANCED: "+Math.max(l,r)+" − "+Math.min(l,r)+" = "+Math.abs(n)+" N to the "+(n>0?"RIGHT":"LEFT")}
+$("fl").oninput=$("fr").oninput=net;net();
+let s="";for(let i=0;i<=30;i+=5)s+='<text x="50" y="'+(23+i*3.4)+'">'+i+'</text>';$("sc").innerHTML=s;
+function w(){const m=+$("ms").value,g=+$("pl").value,W=m*g,y=20+Math.min(30,W)*3.4,h=135+Math.min(30,W)*1.2;$("msv").textContent=m.toFixed(1)+" kg";$("ptr").setAttribute("y1",y);$("ptr").setAttribute("y2",y);$("rod").setAttribute("y2",h);$("hang").setAttribute("y",h);$("wo").textContent="Mass = "+m.toFixed(1)+" kg (does not change)\nWeight = "+m.toFixed(1)+" × "+(+g.toFixed(2))+" = "+W.toFixed(1)+" N"}
+$("ms").oninput=$("pl").onchange=w;w();
+let pos=0,tm=null;function fr(){const mu=+$("surf").value,m=+$("bm").value,p=+$("pull").value,max=+(mu*m*10).toFixed(1),move=p>max;$("bmv").textContent=m+" kg";$("pullv").textContent=p+" N";
+$("gnd").setAttribute("fill",mu<.3?"#d7ccc8":mu<.5?"#a1887f":"#6d4c41");
+$("fro").textContent="Normal force = "+m*10+" N\nLargest friction = "+mu+" × "+m*10+" = "+max+" N\n"+(move?"🏃 MOVES: pull "+p+" N beats friction.\nResultant = "+(p-max).toFixed(1)+" N":"✋ STILL: friction balances your pull ("+p+" N).");
+if(move&&!tm)tm=setInterval(()=>{pos=pos>190?0:pos+3;$("brick").setAttribute("transform","translate("+pos+",0)")},60);if(!move){clearInterval(tm);tm=null;pos=0;$("brick").setAttribute("transform","")}}
+$("surf").onchange=$("bm").oninput=$("pull").oninput=fr;fr();
+let rc=null;$("race").onclick=()=>{cancelAnimationFrame(rc);const t0=performance.now();const dur=[900,2600,7000];(function step(t){let busy=false;document.querySelectorAll(".dr").forEach((c,i)=>{const f=Math.min(1,Math.max(0,(t-t0)/dur[i]));c.setAttribute("cy",18+f*112);if(f<1)busy=true});if(busy)rc=requestAnimationFrame(step)})(t0)};
+pick("g1q","g1b","g1o",["Friction","Tension","Buoyant","Gravity","Elastic","Normal"],[["A mango falls",3],["A rope pulls a bucket from a well",1],["A cork floats up in water",2],["A bicycle's brake pads grip the wheel",0],["A catapult rubber snaps back",4],["A table holds up a book",5]]);
+pick("g2q","g2b","g2o",["Contact","Non-contact"],[["Kicking a ball",0],["A magnet pulling a pin without touching",1],["Earth pulling the Moon",1],["Sliding a desk",0],["Twisting a cloth",0],["A rubbed balloon attracting paper bits",1]]);
+quiz("q2","s2",[["Force is measured in…",["newtons","kilograms"],0],["Weight is…",["the quantity of matter","the pull of gravity"],1],["W equals…",["m × g","m ÷ g"],0],["On the Moon your mass is…",["smaller","the same"],1],["Two forces of 10 N in opposite directions give…",["0 N","20 N"],0],["The weakest fundamental force is…",["strong","gravitational"],1],["Friction acts…",["against sliding","with sliding"],0],["μ has unit…",["newton","no unit"],1],["Which is more viscous?",["honey","water"],0],["Which is non-contact?",["friction","magnetic force"],1]]);
+</script>
+</body>
+</html>
