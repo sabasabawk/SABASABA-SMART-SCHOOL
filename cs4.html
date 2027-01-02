@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 4: Computer Software</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">💿 📁</div>
+<h1>Computer Software</h1>
+<p>Computer Science • Form One • Chapter 4</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 A body without a mind</h2>
+<div id="story"><p>The new school computer arrived. The students pressed the power button.</p><p>It had a screen, a keyboard and a fast processor, but no <b>software</b>. It could do nothing useful.</p><p>Hardware is the body. <b>Software</b> tells it what to do.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define software and explain its importance<br>✅ tell system software from application software<br>✅ state the work of an operating system<br>✅ manage files and folders<br>✅ install software safely</p></section>
+
+<section><h2>1. What is software? 💿</h2>
+<div id="sw" class="mail"><p><b>Software</b> is a set of programs and related data that tells a computer what to do. You cannot touch it.</p></div><button class="play" data-say="sw">🔊 Listen</button>
+<p>It automates work, can be updated, handles large amounts of data, connects people and helps create new services.</p><table><tr><th>System software</th><th>Application software</th></tr><tr><td>runs and manages the computer</td><td>does a job for the user</td></tr><tr><td>operating system, utilities, drivers</td><td>word processor, spreadsheet, browser</td></tr></table><h3>System or application?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. The operating system 🧭</h2>
+<div id="osd" class="mail"><p>An <b>operating system (OS)</b> is system software that manages the hardware and other programs, and lets the user work with the computer.</p></div><button class="play" data-say="osd">🔊 Listen</button>
+<div class="flow"><button data-os="0">⚙️ Processes</button><button data-os="1">🧠 Memory</button><button data-os="2">📁 Files</button><button data-os="3">🖨️ Devices</button><button data-os="4">🔔 Interrupts</button><button data-os="5">🚨 Errors</button><button data-os="6">🔐 Security</button></div><div id="os" class="calc" aria-live="polite">Tap a button.</div><h3>Kinds of OS</h3><table><tr><th>Kind</th><th>Meaning</th><th>Example</th></tr><tr><td>single-user, single-task</td><td>one person, one job at a time</td><td>MS-DOS</td></tr><tr><td>single-user, multi-tasking</td><td>one person, many programs</td><td>a Windows or macOS computer as usually used</td></tr><tr><td>multi-user</td><td>many people share one system at once</td><td>UNIX, Windows Server</td></tr></table><h3>Platforms</h3><table><tr><th>OS</th><th>Made by / note</th></tr><tr><td>Windows</td><td>Microsoft; most common on PCs</td></tr><tr><td>macOS</td><td>Apple; Apple computers</td></tr><tr><td>Linux</td><td>free and open source: Ubuntu, Linux Mint, Fedora</td></tr><tr><td>UNIX</td><td>from Bell Labs, late 1960s; servers</td></tr></table><p class="tip">📱 Phones use Android or iOS.</p><p class="warn">Windows 10 stopped receiving normal free security updates in October 2025. Newer is Windows 11; Linux is a free choice for older computers.</p></section>
+
+<section><h2>3. Files and folders 📁</h2>
+<p>A <b>file</b> is data saved under a name. A <b>folder</b> holds files. The <b>extension</b> shows the type.</p><table><tr><th>Extension</th><th>Type</th></tr><tr><td>.txt</td><td>plain text</td></tr><tr><td>.docx</td><td>Word document</td></tr><tr><td>.xlsx</td><td>spreadsheet</td></tr><tr><td>.pptx</td><td>presentation</td></tr><tr><td>.pdf</td><td>portable document</td></tr><tr><td>.jpg .png</td><td>picture</td></tr></table><h3>What kind of file?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p><h3>Practice file manager 🗂️</h3><label for="ft">Create a new…</label><select id="ft" style="width:100%;padding:10px;font-size:16px"><option value="folder">Folder</option><option value=".docx">Word document</option><option value=".xlsx">Spreadsheet</option><option value=".pptx">Presentation</option></select><label for="fn">Name</label><input type="text" id="fn" value="My_work" style="width:100%;box-sizing:border-box;padding:10px;font-size:16px"><button id="mk">➕ Create</button><h3>📂 Desktop</h3><div id="desk"></div><h3>🗑️ Recycle Bin</h3><div id="bin"></div><button id="emp">Empty Recycle Bin</button><div id="fm" class="calc" aria-live="polite"></div><p class="tip">⚡ Right-click → New to create; F2 to rename; Delete sends to the Recycle Bin. Files deleted from a flash drive usually do <b>not</b> go there.</p></section>
+
+<section><h2>4. Utilities and drivers 🧰</h2>
+<table><tr><th>Utility</th><th>Job</th></tr><tr><td>disk cleaner</td><td>removes unneeded files</td></tr><tr><td>defragmenter</td><td>reorganises a hard disk (not needed for an SSD)</td></tr><tr><td>backup</td><td>keeps a second copy</td></tr><tr><td>data recovery</td><td>tries to get back lost files</td></tr><tr><td>antivirus</td><td>finds and removes malware</td></tr><tr><td>compression</td><td>makes files smaller</td></tr></table><p>A <b>device driver</b> lets the OS work with a particular device.</p></section>
+
+<section><h2>5. Application software 📝</h2>
+<table><tr><th>Type</th><th>Examples</th><th>Use</th></tr><tr><td>word processor</td><td>MS Word, LibreOffice Writer</td><td>letters, notes</td></tr><tr><td>spreadsheet</td><td>MS Excel, LibreOffice Calc</td><td>marks, budgets</td></tr><tr><td>presentation</td><td>PowerPoint, Google Slides</td><td>slides</td></tr><tr><td>database</td><td>Access, MySQL, Oracle</td><td>organised records</td></tr><tr><td>web browser</td><td>Chrome, Firefox</td><td>websites</td></tr></table><h3>Mini spreadsheet 📊</h3><p>Change a mark and watch totals and positions recalculate.</p><table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th>Name</th><th>Maths</th><th>English</th><th>Total</th><th>Pos</th></tr><tr><td>Asha</td><td><input type="number" class="mk0" value="78" aria-label="Asha Maths" style="width:56px;padding:6px;font-size:16px"></td><td><input type="number" class="mk0" value="66" aria-label="Asha English" style="width:56px;padding:6px;font-size:16px"></td><td id="t0"></td><td id="p0"></td></tr><tr><td>Juma</td><td><input type="number" class="mk1" value="59" aria-label="Juma Maths" style="width:56px;padding:6px;font-size:16px"></td><td><input type="number" class="mk1" value="81" aria-label="Juma English" style="width:56px;padding:6px;font-size:16px"></td><td id="t1"></td><td id="p1"></td></tr><tr><td>Neema</td><td><input type="number" class="mk2" value="91" aria-label="Neema Maths" style="width:56px;padding:6px;font-size:16px"></td><td><input type="number" class="mk2" value="72" aria-label="Neema English" style="width:56px;padding:6px;font-size:16px"></td><td id="t2"></td><td id="p2"></td></tr></table><div id="av" class="calc" aria-live="polite"></div></section>
+
+<section><h2>6. Installing software safely 📥</h2>
+<div id="in" class="mail"><p><b>Installation</b> copies and sets up a program so that it is ready to use. <b>Uninstalling</b> removes it.</p></div><button class="play" data-say="in">🔊 Listen</button>
+<h3>Put the steps in order</h3><p>Tap the steps in the correct order.</p><div class="flow" id="ins"><button data-n="2">Run the installer</button><button data-n="5">Update and test the program</button><button data-n="0">Get the installer from a trusted source</button><button data-n="3">Read and accept the licence</button><button data-n="1">Check the system requirements</button><button data-n="4">Choose options and wait</button></div><div id="inso" class="calc" aria-live="polite">Which comes first?</div><button id="insr">🔄 Start again</button><p class="warn">🏴‍☠️ Cracked or pirated software often carries viruses and breaks the law. LibreOffice is free from libreoffice.org.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define computer software.</summary><div><p>A set of programs and data that tells a computer what to do.</p></div></details>
+<details><summary>2. Give two differences between system and application software.</summary><div><p>System software runs the computer (e.g. Windows); application software does user tasks (e.g. Word).</p></div></details>
+<details><summary>3. State four functions of an operating system.</summary><div><p>Managing processes, memory, files, devices, errors and security (any four).</p></div></details>
+<details><summary>4. What is a device driver?</summary><div><p>Software that lets the operating system communicate with a device.</p></div></details>
+<details><summary>5. How do you restore a deleted file on Windows?</summary><div><p>Open the Recycle Bin, select the file and choose Restore.</p></div></details>
+<details><summary>6. Why check system requirements before installing?</summary><div><p>To be sure the computer and OS can run the program.</p></div></details>
+<details><summary>7. What is the difference between .docx and .xlsx?</summary><div><p>.docx is a word processor document; .xlsx is a spreadsheet.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Create a folder with your name and three files in it, then delete and restore one.<br>▫️ Make a class marks table in a spreadsheet and find totals and averages.<br>▫️ List the system and application software on one computer.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+let n_ins=0;const B_ins=[...document.querySelectorAll("#ins button")];B_ins.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_ins){n_ins++;b.disabled=true;b.textContent=n_ins+". "+b.textContent;$("inso").textContent=n_ins===B_ins.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("inso").textContent="❌ Not yet. Think: what must happen first?"});$("insr").onclick=()=>{n_ins=0;B_ins.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("inso").textContent="Which comes first?"};
+const T_os=["PROCESS MANAGEMENT\nStarts, stops and shares the CPU among running programs.", "MEMORY MANAGEMENT\nGives each program memory and takes it back.", "FILE MANAGEMENT\nCreates, saves, deletes and protects files.", "DEVICE MANAGEMENT\nTalks to hardware through drivers.", "INTERRUPT MANAGEMENT\nResponds when a device needs attention.", "ERROR HANDLING\nDetects problems and tries to keep the system working.", "SECURITY\nPasswords and permissions keep out people who should not enter."];document.querySelectorAll("[data-os]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-os]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("os").textContent=T_os[+b.dataset.os]});
+let D=[{n:"Timetable.pdf"}],R=[];
+function dr(){const mk=(id,a,btn,fn)=>{const e=$(id);e.textContent="";if(!a.length){e.textContent="(empty)";return}a.forEach((f,i)=>{const d=document.createElement("div");d.style.cssText="display:flex;justify-content:space-between;align-items:center;gap:8px";const s=document.createElement("span");s.textContent=(f.n.includes(".")?"📄 ":"📁 ")+f.n;const b=document.createElement("button");b.textContent=btn;b.style.width="auto";b.onclick=()=>fn(i);d.append(s,b);e.append(d)})};
+mk("desk",D,"Delete",i=>{const f=D.splice(i,1)[0];R.push(f);$("fm").textContent=f.n+" moved to the Recycle Bin.";dr()});mk("bin",R,"Restore",i=>{const f=R[i];if(D.some(x=>x.n===f.n)){$("fm").textContent="A file with that name is already on the Desktop.";return}R.splice(i,1);D.push(f);$("fm").textContent=f.n+" restored.";dr()})}
+$("mk").onclick=()=>{const nm=$("fn").value.trim(),t=$("ft").value;if(!nm||/[\\\/:*?"<>|]/.test(nm)){$("fm").textContent="Type a name without \\ / : * ? \" < > |";return}const n=t==="folder"?nm:nm+t;if(D.some(x=>x.n===n)){$("fm").textContent="That name already exists here.";return}D.push({n});$("fm").textContent=n+" created.";dr()};
+$("emp").onclick=()=>{$("fm").textContent=R.length?"Recycle Bin emptied. Those files are gone from it for good.":"The Recycle Bin is already empty.";R=[];dr()};dr();$("fm").textContent="Create, delete and restore.";
+function ss(){const T=[0,1,2].map(i=>[...document.querySelectorAll(".mk"+i)].reduce((s,x)=>s+(parseFloat(x.value)||0),0));T.forEach((t,i)=>{$("t"+i).textContent=t;$("p"+i).textContent=1+T.filter(x=>x>t).length});$("av").textContent="=AVERAGE(totals) → "+(T.reduce((a,c)=>a+c,0)/3).toFixed(1)}document.querySelectorAll("[class^=mk]").forEach(x=>x.oninput=ss);ss();
+pick("g1q","g1b","g1o",["System","Application"],[["Linux Mint",0],["A spreadsheet",1],["A printer driver",0],["A web browser",1],["Disk cleaner",0],["A school games program",1]]);
+pick("g2q","g2b","g2o",[".docx",".xlsx",".jpg",".pdf"],[["A class photo",2],["A typed letter you will still edit",0],["A budget with formulas",1],["A form that must look the same everywhere",3]]);
+quiz("q2","s2",[["Software is…",["intangible programs","the metal case"],0],["Windows is…",["application software","system software"],1],["An OS manages…",["hardware and programs","only printers"],0],["Linux is…",["paid only","free and open source"],1],["Many users at once:",["multi-user OS","single-task OS"],0],["Spreadsheet extension:",[".pptx",".xlsx"],1],["Deleted files on a PC first go to…",["Recycle Bin","RAM"],0],["A driver helps the OS use a…",["folder","device"],1],["A backup is…",["a second copy","a virus"],0],["Install software from…",["any pop-up advert","a trusted source"],1]]);
+</script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Science Chapter 3: Computer Hardware</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">⌨️ 🖨️</div>
+<h1>Computer Hardware</h1>
+<p>Computer Science • Form One • Chapter 3</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The computer that would not remember</h2>
+<div id="story"><p>Baraka typed his essay for one hour. Then the power went off.</p><p>When the computer started again, the essay was <b>gone</b>. "But I typed it!" he cried.</p><p>It was only in <b>RAM</b>. He had not saved it to <b>storage</b>. Know your hardware, and you will never lose your work this way.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ group hardware into input, processing, storage and output<br>✅ use the main keys of a keyboard<br>✅ explain the work of the CU and ALU<br>✅ compare primary and secondary storage<br>✅ choose suitable output devices</p></section>
+
+<section><h2>1. Four jobs of hardware 🧩</h2>
+<div id="h" class="mail"><p><b>Computer hardware</b> is all the parts of a computer that you can see and touch.</p></div><button class="play" data-say="h">🔊 Listen</button>
+<div class="flow"><button data-pa="0">⌨️ Input</button><button data-pa="1">🧠 Processing</button><button data-pa="2">💾 Storage</button><button data-pa="3">🖥️ Output</button></div><div id="pa" class="calc" aria-live="polite">Tap a button.</div><h3>Input or output?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>2. Input: the keyboard ⌨️</h2>
+<p>A standard keyboard is called <b>QWERTY</b> after its first six letters. Type on this one:</p><div id="screen" class="calc" aria-live="polite" style="min-height:70px">▏</div><div id="kb" style="display:grid;grid-template-columns:repeat(10,1fr);gap:3px"><button data-k="1" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">1</button><button data-k="2" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">2</button><button data-k="3" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">3</button><button data-k="4" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">4</button><button data-k="5" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">5</button><button data-k="6" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">6</button><button data-k="7" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">7</button><button data-k="8" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">8</button><button data-k="9" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">9</button><button data-k="0" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">0</button><button data-k="q" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">Q</button><button data-k="w" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">W</button><button data-k="e" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">E</button><button data-k="r" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">R</button><button data-k="t" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">T</button><button data-k="y" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">Y</button><button data-k="u" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">U</button><button data-k="i" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">I</button><button data-k="o" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">O</button><button data-k="p" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">P</button><button data-k="a" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">A</button><button data-k="s" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">S</button><button data-k="d" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">D</button><button data-k="f" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">F</button><button data-k="g" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">G</button><button data-k="h" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">H</button><button data-k="j" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">J</button><button data-k="k" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">K</button><button data-k="l" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">L</button><button data-k="back" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">⌫</button><button data-k="caps" style="padding:9px 0;text-align:center;grid-column:span 2;margin:0">Caps</button><button data-k="z" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">Z</button><button data-k="x" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">X</button><button data-k="c" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">C</button><button data-k="v" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">V</button><button data-k="b" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">B</button><button data-k="n" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">N</button><button data-k="m" style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">M</button><button data-k="." style="padding:9px 0;text-align:center;grid-column:span 1;margin:0">.</button><button data-k="shift" style="padding:9px 0;text-align:center;grid-column:span 2;margin:0">⇧ Shift</button><button data-k=" " style="padding:9px 0;text-align:center;grid-column:span 6;margin:0">Space</button><button data-k="enter" style="padding:9px 0;text-align:center;grid-column:span 2;margin:0">Enter</button></div><div id="kh" class="calc">Try Shift once, then Caps Lock.</div><table><tr><th>Keys</th><th>Job</th></tr><tr><td>alphanumeric</td><td>letters and numbers</td></tr><tr><td>modifier: Shift, Ctrl, Alt</td><td>change what another key does</td></tr><tr><td>function F1 to F12</td><td>depends on the program</td></tr><tr><td>cursor: arrows, Home, End, Page Up/Down</td><td>move the insertion point</td></tr><tr><td>special: Esc, Tab, Caps Lock, Num Lock</td><td>special actions</td></tr></table><h3>Shortcuts worth learning ⚡</h3><table><tr><th>Keys (Windows)</th><th>Does</th></tr><tr><td>Ctrl + C / Ctrl + V</td><td>copy / paste</td></tr><tr><td>Ctrl + Z</td><td>undo</td></tr><tr><td>Ctrl + S</td><td>save</td></tr><tr><td>Alt + Tab</td><td>switch windows</td></tr><tr><td>Alt + F4</td><td>close the window</td></tr><tr><td>Ctrl + Alt + Delete</td><td>security screen, with Task Manager</td></tr></table></section>
+
+<section><h2>3. More input devices 🖱️</h2>
+<div class="flow"><button data-in="0">🖱️ Mouse</button><button data-in="1">📄 Scanner</button><button data-in="2">🕹️ Joystick</button><button data-in="3">📷 Camera</button><button data-in="4">🎤 Microphone</button><button data-in="5">👆 Touch screen</button></div><div id="in" class="calc" aria-live="polite">Tap a button.</div><h3>Ports and cables 🔌</h3><table><tr><th>Port</th><th>Used for</th></tr><tr><td>USB</td><td>mouse, keyboard, printer, flash drive</td></tr><tr><td>HDMI</td><td>picture and sound to a screen</td></tr><tr><td>VGA</td><td>older monitors and projectors</td></tr><tr><td>RJ45</td><td>network cable</td></tr><tr><td>audio jack</td><td>speakers, headphones, microphone</td></tr></table><p>A new device may need a <b>driver</b>: connect it, switch on, let the computer find it, or download the driver from the maker's official website, then test.</p></section>
+
+<section><h2>4. Processing: the CPU 🧠</h2>
+<div id="cpu" class="mail"><p>The <b>Control Unit</b> fetches and interprets instructions and directs the other parts. The <b>Arithmetic and Logic Unit</b> does calculations and comparisons.</p></div><button class="play" data-say="cpu">🔊 Listen</button>
+<h3>Watch an instruction run: 7 + 5</h3><svg viewBox="0 0 320 150" style="width:100%;max-width:360px;display:block;margin:auto;background:#fff" role="img" aria-label="CPU and memory"><g fill="#eceff1" stroke="#455a64" stroke-width="2"><rect id="bM" x="5" y="45" width="85" height="60"/><rect id="bC" x="120" y="5" width="90" height="55"/><rect id="bA" x="120" y="90" width="90" height="55"/><rect id="bO" x="240" y="45" width="75" height="60"/></g><path d="M90 60L120 35M165 60V90M90 90L120 115M210 115L240 90" stroke="#455a64" stroke-width="2" fill="none"/><g text-anchor="middle" font-size="13"><text x="47" y="80">Memory</text><text x="165" y="37">CU</text><text x="165" y="122">ALU</text><text x="277" y="80">Output</text></g></svg><button id="step">▶ Next step</button><div id="so" class="calc" aria-live="polite"></div><h3>ALU logic lab 🔦</h3><p>Tap the switches A and B.</p><div class="flow"><button id="la" aria-pressed="false">A = 0</button><button id="lb" aria-pressed="false">B = 0</button></div><div id="lo" class="calc" aria-live="polite"></div><p class="warn">⚠️ Fitting a CPU: power off and unplugged, wear an antistatic strap, hold it by the edges, never force it, add thermal paste and the heat sink. Do it only with your teacher.</p></section>
+
+<section><h2>5. Memory and storage 💾</h2>
+<table><tr><th>Primary</th><th>Secondary</th></tr><tr><td>CPU uses it directly</td><td>keeps files for later</td></tr><tr><td>faster, smaller</td><td>slower, larger</td></tr><tr><td>RAM, ROM</td><td>HDD, SSD, flash, CD/DVD/Blu-ray</td></tr></table><table><tr><th>Memory</th><th>Remember</th></tr><tr><td>registers</td><td>tiny, inside the CPU, fastest</td></tr><tr><td>cache</td><td>very fast; holds what the CPU uses often</td></tr><tr><td>RAM</td><td>working memory; volatile (lost at power off). DRAM is main memory; SRAM is used for cache</td></tr><tr><td>ROM</td><td>keeps start-up instructions; non-volatile</td></tr></table><h3>Fitting RAM: put the steps in order 🔧</h3><p>Tap the steps in the correct order.</p><div class="flow" id="ram"><button data-n="3">Open the side panel</button><button data-n="4">Line up the notch and press straight down until the clips click</button><button data-n="1">Shut down and unplug</button><button data-n="0">Check that the module suits the motherboard</button><button data-n="2">Put on an antistatic strap</button></div><div id="ramo" class="calc" aria-live="polite">Which comes first?</div><button id="ramr">🔄 Start again</button><p><small>Desktop modules go straight in. Laptop modules go in at a slant, then press down.</small></p></section>
+
+<section><h2>6. Storage devices and sizes 📏</h2>
+<div class="flow"><button data-st="0">🧲 Hard disk</button><button data-st="1">⚡ SSD</button><button data-st="2">🔑 Flash drive</button><button data-st="3">📱 Memory card</button><button data-st="4">💿 CD</button><button data-st="5">📀 DVD</button><button data-st="6">🔵 Blu-ray</button></div><div id="st" class="calc" aria-live="polite">Tap a button.</div><p>1 byte = 8 bits. In this book: <b>1 KB = 1024 B, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB</b>, then PB (petabyte).</p><h3>How many photos fit? 📸</h3><label for="gb">Size of memory card (GB)</label><input type="number" id="gb" value="8" inputmode="decimal"><label for="mb">Size of one photo (MB)</label><input type="number" id="mb" value="4" inputmode="decimal"><div id="fo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>7. Output devices 🖨️</h2>
+<p><b>Monitor:</b> builds pictures from tiny dots called <b>pixels</b>. A Full HD screen has 1920 × 1080, about two million. Old <b>CRT</b> monitors are large, heavy and use much power. Flat <b>LCD</b> screens are thin, light and now affordable.</p><table><tr><th>Printer</th><th>How</th><th>Good for</th></tr><tr><td>dot matrix (impact)</td><td>pins strike a ribbon</td><td>receipts with carbon copies</td></tr><tr><td>inkjet</td><td>sprays ink</td><td>colour, photos</td></tr><tr><td>laser</td><td>toner fused by heat</td><td>fast office printing</td></tr><tr><td>thermal</td><td>heat marks special paper</td><td>shop and EFD receipts</td></tr></table><p><b>Plotter:</b> very large, precise drawings and posters. <b>Projector:</b> picture on a wall. <b>Speakers:</b> sound.</p><h3>Which output device?</h3><div class="mail"><p id="g2q" class="big"></p></div><div class="pick" id="g2b"></div><p id="g2o" class="big"></p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define computer hardware.</summary><div><p>All the physical parts of a computer that can be seen and touched.</p></div></details>
+<details><summary>2. State the work of the CU and the ALU.</summary><div><p>CU: fetches and interprets instructions and controls the other parts. ALU: arithmetic and logical operations.</p></div></details>
+<details><summary>3. Differentiate RAM from ROM.</summary><div><p>RAM is volatile working memory; ROM keeps its contents without power and holds start-up instructions.</p></div></details>
+<details><summary>4. Give two advantages of an SSD over a hard disk.</summary><div><p>Faster and no moving parts, so it resists knocks (also quieter, less power).</p></div></details>
+<details><summary>5. How many MB are in 4 GB?</summary><div><p>4 × 1024 = <b>4096 MB</b>.</p></div></details>
+<details><summary>6. Which printer suits a shop that needs carbon copies?</summary><div><p>A dot matrix (impact) printer.</p></div></details>
+<details><summary>7. Give two reasons LCD replaced CRT.</summary><div><p>Lighter and thinner; uses less power.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Label the ports on a school computer.<br>▫️ Practise five keyboard shortcuts until you need no mouse for them.<br>▫️ Find the RAM and storage size of a phone or computer (look in Settings).</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+let n_ram=0;const B_ram=[...document.querySelectorAll("#ram button")];B_ram.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_ram){n_ram++;b.disabled=true;b.textContent=n_ram+". "+b.textContent;$("ramo").textContent=n_ram===B_ram.length?"🎉 Your algorithm is correct!":"✅ Good. What next?"}else $("ramo").textContent="❌ Not yet. Think: what must happen first?"});$("ramr").onclick=()=>{n_ram=0;B_ram.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("ramo").textContent="Which comes first?"};
+const T_pa=["INPUT\nSends data INTO the computer: keyboard, mouse, scanner.", "PROCESSING\nThe CPU follows instructions. It has a Control Unit (CU) and an Arithmetic and Logic Unit (ALU).", "STORAGE\nKeeps data and programs: RAM and ROM (primary), disks and flash (secondary).", "OUTPUT\nGives results to the user: monitor, printer, speakers."];document.querySelectorAll("[data-pa]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-pa]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("pa").textContent=T_pa[+b.dataset.pa]});
+const T_in=["MOUSE\nMoves the pointer; click, double-click, right-click, drag.", "SCANNER\nTurns paper into a digital copy.\nHand-held (barcodes) • Flatbed (pages, books) • Sheet-fed (loose sheets) • Drum (very high quality).", "JOYSTICK\nA pivoting stick for games, cranes, wheelchairs and drones.", "DIGITAL CAMERA\nStores pictures as files. See and share at once; no film chemicals.", "MICROPHONE\nCaptures sound.", "TOUCH SCREEN\nInput and output in one. Most phones sense the electricity of your finger (capacitive). Some screens use infrared beams."];document.querySelectorAll("[data-in]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-in]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("in").textContent=T_in[+b.dataset.in]});
+const T_st=["HDD\nSpinning magnetic plates. Large and cheap. Can be damaged by knocks.", "SSD\nNo moving parts. Faster, quieter, tougher; costs more per GB.", "USB FLASH DRIVE\nSmall and portable. Easy to lose and can carry viruses: scan it.", "MEMORY CARD\nFor phones and cameras.", "CD\nAbout 700 MB. CD-ROM read only; CD-R write once; CD-RW rewrite.", "DVD\n4.7 GB single layer; 8.5 GB dual layer.", "BLU-RAY\n25 GB single layer; 50 GB dual layer."];document.querySelectorAll("[data-st]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-st]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("st").textContent=T_st[+b.dataset.st]});
+let T="",sh=false,cp=false;const H={back:"Backspace removes the character before the cursor.",enter:"Enter starts a new line.",shift:"Shift changes ONE next letter.",caps:"Caps Lock stays on until you tap it again."};
+const kbs=[...document.querySelectorAll("#kb button")];kbs.forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k==="shift")sh=!sh;else if(k==="caps")cp=!cp;else if(k==="back")T=T.slice(0,-1);else if(k==="enter")T+="\n";else{let c=k;if(/[a-z]/.test(k)&&k.length===1)c=(sh!==cp)?k.toUpperCase():k;else if(k==="1"&&sh)c="!";T+=c;sh=false}
+kbs.forEach(x=>{if(x.dataset.k==="shift")x.setAttribute("aria-pressed",sh);if(x.dataset.k==="caps")x.setAttribute("aria-pressed",cp)});$("screen").textContent=T+"▏";$("screen").style.whiteSpace="pre-wrap";$("kh").textContent=H[k]||("You pressed a key: it sends a code to the computer."+(cp?" Caps Lock is ON.":""))});
+const ST=[["bM","FETCH: the CU takes the instruction 'add 7 and 5' from memory."],["bC","DECODE: the CU works out what the instruction means."],["bA","EXECUTE: the ALU calculates 7 + 5 = 12."],["bM","STORE: the answer 12 goes back to memory."],["bO","OUTPUT: 12 appears on the screen. The cycle repeats."]];let si=-1;$("step").onclick=()=>{si=(si+1)%ST.length;["bM","bC","bA","bO"].forEach(i=>$(i).setAttribute("fill",i===ST[si][0]?"#ffd54f":"#eceff1"));$("so").textContent="Step "+(si+1)+" of 5\n"+ST[si][1]};$("so").textContent="Tap Next step.";
+function lg(){const a=$("la").getAttribute("aria-pressed")==="true",b=$("lb").getAttribute("aria-pressed")==="true";$("la").textContent="A = "+(a?1:0);$("lb").textContent="B = "+(b?1:0);$("lo").textContent="A AND B = "+(a&&b?1:0)+"   (both must be 1)\nA OR B  = "+(a||b?1:0)+"   (at least one is 1)\nNOT A   = "+(a?0:1)+"   (the opposite)"}["la","lb"].forEach(i=>$(i).onclick=()=>{$(i).setAttribute("aria-pressed",$(i).getAttribute("aria-pressed")!=="true");lg()});lg();
+function ft(){const g=parseFloat($("gb").value),m=parseFloat($("mb").value);$("fo").textContent=g>0&&m>0?g+" GB = "+g*1024+" MB\nAbout "+Math.floor(g*1024/m).toLocaleString("en-US")+" photos\n(a little less in real life)":"Type both sizes."}$("gb").oninput=$("mb").oninput=ft;ft();
+pick("g1q","g1b","g1o",["Input","Output"],[["Keyboard",0],["Printer",1],["Microphone",0],["Speakers",1],["Scanner",0],["Projector",1]]);
+pick("g2q","g2b","g2o",["Laser printer","Plotter","Speakers","Projector"],[["200 copies of an exam, fast",0],["A building plan one metre wide",1],["Play the national anthem",2],["Show a lesson to the whole class",3]]);
+quiz("q2","s2",[["A scanner is…",["an input device","an output device"],0],["QWERTY is a…",["printer","keyboard layout"],1],["Comparisons are done by the…",["ALU","hard disk"],0],["Instructions are interpreted by the…",["ALU","Control Unit"],1],["Volatile memory:",["RAM","ROM"],0],["Fastest memory:",["hard disk","registers"],1],["No moving parts:",["SSD","HDD"],0],["1 KB equals…",["1000 bits","1024 bytes"],1],["A single-layer DVD holds about…",["4.7 GB","700 MB"],0],["Tiny dots on a screen:",["bytes","pixels"],1]]);
+</script>
+</body>
+</html>
