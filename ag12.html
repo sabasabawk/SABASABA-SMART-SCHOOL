@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agriculture Chapter 12: Management of Broiler Chickens</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🍗 📈</div>
+<h1>Management of Broiler Chickens</h1>
+<p>Agriculture • Form One • Chapter 12</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 Christmas chickens</h2>
+<div id="story"><p>Rose wanted to sell 50 chickens at Christmas. She bought chicks in early November.</p><p>She counted back from the selling day, ordered feed early and found a hotel before the birds were big.</p><p>A broiler is fast business: <b>sell on time</b>, because every extra week eats money.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ plan a broiler batch<br>✅ brood and feed broilers<br>✅ choose a stocking rate<br>✅ calculate feed conversion and profit<br>✅ slaughter, cut and store meat hygienically</p></section>
+
+<section><h2>1. The meat bird 🍗</h2>
+<div id="b1" class="mail"><p><b>Broilers</b> are chickens raised for meat. They are usually sold at <b>3 to 8 weeks</b>, weighing about <b>1.5 to 2 kg</b> or as buyers want.</p></div><button class="play" data-say="b1">🔊 Listen</button>
+<p>Choose the chicks and the selling weight by the <b>market</b> and by where healthy day-old chicks are available.</p><h3>Plan your batch 📅</h3><label for="sd">Selling day</label><input type="date" id="sd" value="2027-12-20"><label for="ag">Age at selling (weeks): <b id="agv">6</b> </label><input type="range" id="ag" min="4" max="8" value="6" style="width:100%"><div id="pl" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Brooding 🔥</h2>
+<p>Prepare as for layer chicks: clean house, dry litter, warm brooder, feed and water. Broilers eat freely (<b>ad libitum</b>). The book advises <b>23 hours of light and 1 hour of darkness</b>, so birds are not shocked when power fails.</p><p class="tip">💡 Many modern guides give a longer dark rest after the first week. Follow your chick supplier.</p></section>
+
+<section><h2>3. Feeding 🌽</h2>
+<div class="flow"><button data-sc="0">3️⃣ Three feeds</button><button data-sc="1">2️⃣ Two feeds</button></div><div id="sc" class="calc" aria-live="polite">Tap a button.</div><h3>What feed today? 🧮</h3><label for="dy">Age in days</label><input type="number" id="dy" value="18" inputmode="decimal"><label for="pn">Your plan</label><select id="pn" style="width:100%;padding:10px;font-size:16px"><option value="3">Three feeds</option><option value="2">Two feeds</option></select><div id="ft" class="calc" aria-live="polite"></div><p>Keep clean water always. Mixing your own feed needs a <b>feed expert's</b> formula, including vitamins and minerals.</p></section>
+
+<section><h2>4. Space 📏</h2>
+<table><tr><th>Sale weight</th><th>Birds per m² (book table)</th></tr><tr><td>1.4 kg</td><td>18</td></tr><tr><td>1.8 kg</td><td>14</td></tr><tr><td>2.3 kg</td><td>11</td></tr><tr><td>2.7 kg</td><td>8</td></tr><tr><td>3.2 kg</td><td>6</td></tr></table><h3>How many birds fit? 🧮</h3><label for="hl">House length (m)</label><input type="number" id="hl" value="6" inputmode="decimal"><label for="hw">House width (m)</label><input type="number" id="hw" value="4" inputmode="decimal"><label for="wt">Sale weight</label><select id="wt" style="width:100%;padding:10px;font-size:16px"><option value="18">1.4 kg</option><option value="14">1.8 kg</option><option value="11">2.3 kg</option><option value="8">2.7 kg</option><option value="6">3.2 kg</option></select><div id="hb" class="calc" aria-live="polite"></div><p class="tip">🌡️ Treat the table as a maximum. In a hot, open house keep fewer birds: the book also advises <b>10 to 12 per m²</b> for 1.5 to 2.5 kg birds.</p></section>
+
+<section><h2>5. Keep them healthy 💉</h2>
+<table><tr><th>Age</th><th>Vaccine</th></tr><tr><td>Day 3 to 7</td><td>Newcastle</td></tr><tr><td>Day 14</td><td>Gumboro</td></tr><tr><td>Day 21</td><td>Newcastle</td></tr><tr><td>Day 28</td><td>Gumboro, if birds will stay longer</td></tr></table><p>Use boots and work clothes kept for the farm, a footbath, and few visitors. Clean and disinfect between batches.</p><h3>Which problem needs action? 🚨</h3><h3>What would you do?</h3><div class="mail"><p id="gaq" class="big"></p></div><div class="pick" id="gab"></div><p id="gao" class="big"></p><p class="warn">⚠️ Vaccines follow your <b>veterinary officer's</b> schedule. After any medicine, wait the full withdrawal period on the label before slaughter.</p></section>
+
+<section><h2>6. Is it paying? 💰</h2>
+<h3>Feed conversion ratio (FCR)</h3><p><b>FCR = kg of feed eaten ÷ kg of live weight.</b> A lower number is better.</p><label for="fk">Total feed eaten (kg)</label><input type="number" id="fk" value="170" inputmode="decimal"><label for="bs">Birds sold</label><input type="number" id="bs" value="48" inputmode="decimal"><label for="wk">Average weight (kg)</label><input type="number" id="wk" value="1.9" inputmode="decimal"><div id="fc" class="calc" aria-live="polite"></div><h3>Batch profit 🧮</h3><label for="nc">Chicks bought</label><input type="number" id="nc" value="50" inputmode="decimal"><label for="cp">Price per chick (TSh)</label><input type="number" id="cp" value="2000" inputmode="decimal"><label for="fc2">Total feed cost (TSh)</label><input type="number" id="fc2" value="250000" inputmode="decimal"><label for="ot">Other costs (TSh)</label><input type="number" id="ot" value="50000" inputmode="decimal"><label for="so">Birds sold</label><input type="number" id="so" value="48" inputmode="decimal"><label for="sp">Price per bird (TSh)</label><input type="number" id="sp" value="9000" inputmode="decimal"><div id="pf" class="calc" aria-live="polite"></div><p class="tip">Prices shown are examples. Type the prices of your area.</p></section>
+
+<section><h2>7. From farm to table 🔪</h2>
+<p>Hold birds about <b>12 hours without feed but with water</b>. Move them calmly, in cool hours, in airy crates that are not crowded. Slaughter must be quick, with a very sharp knife, by a <b>trained adult</b>, following the customer's religious and market rules.</p><h3>Put processing in order</h3><p>Tap the steps in the correct order.</p><div class="flow" id="sl"><button data-n="3">Remove internal organs</button><button data-n="0">Remove feed, keep water</button><button data-n="4">Wash and chill</button><button data-n="1">Slaughter quickly and bleed</button><button data-n="5">Pack and label</button><button data-n="2">Scald in hot water and pluck</button></div><div id="slo" class="calc" aria-live="polite">Which comes first?</div><button id="slr">🔄 Start again</button><p class="warn">⚠️ Raw chicken carries germs. Wash hands, knives and boards with soap. Keep raw meat away from cooked food. Chill at once (about <b>0 to 4 °C</b>), and cook until no pink remains and juices run clear.</p><h3>Name the cut</h3><div class="mail"><p id="gbq" class="big"></p></div><div class="pick" id="gbb"></div><p id="gbo" class="big"></p><p>Sell live birds, whole carcasses or cuts. Check local permits and food rules. Only say "organic" if you can prove it. Keep records of deaths, feed, treatments, purchases and sales.</p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. What is a broiler?</summary><div><p>A chicken raised for meat.</p></div></details>
+<details><summary>2. Outline the two-feed plan.</summary><div><p>Starter from day 1 to 21, finisher from day 22 to market.</p></div></details>
+<details><summary>3. Why do larger birds need more space?</summary><div><p>They occupy more floor; crowding causes stress, disease and poor growth.</p></div></details>
+<details><summary>4. Feed eaten is 180 kg and live weight sold is 100 kg. Find the FCR.</summary><div><p>180 ÷ 100 = <b>1.8</b>.</p></div></details>
+<details><summary>5. Why is feed removed before slaughter?</summary><div><p>To empty the gut and reduce contamination of the meat.</p></div></details>
+<details><summary>6. Give three biosecurity measures.</summary><div><p>Footbath, farm clothes, limit visitors, clean between batches (any three).</p></div></details>
+<details><summary>7. How would you keep meat safe if power fails?</summary><div><p>Keep it in insulated boxes with enough clean ice, sell or cook quickly, discard spoiled meat.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Plan a batch of 30 broilers: dates, feed and expected profit.<br>▫️ Ask a seller which weight sells best in your market.<br>▫️ With an adult, name the cuts of a dressed chicken.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const addD=(v,n)=>{const d=new Date(v+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"})};
+const nf=x=>(+x.toFixed(2)).toLocaleString("en-US"),val=i=>Number($(i).value);
+const T_sc=["THREE FEED PLAN\nStarter: days 1 to 14\nGrower: weeks 3 and 4\nFinisher: week 5 to sale\n➕ balanced growth  ➖ can cost more", "TWO FEED PLAN\nStarter: days 1 to 21\nFinisher: day 22 to sale\n➕ can be cheaper  ➖ may not meet needs as well"];document.querySelectorAll("[data-sc]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-sc]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("sc").textContent=T_sc[+b.dataset.sc]});
+let n_sl=0;const B_sl=[...document.querySelectorAll("#sl button")];B_sl.forEach(b=>b.onclick=()=>{if(+b.dataset.n===n_sl){n_sl++;b.disabled=true;b.textContent=n_sl+". "+b.textContent;$("slo").textContent=n_sl===B_sl.length?"🎉 Correct order!":"✅ Good. What next?"}else $("slo").textContent="❌ Not yet. Think: what must happen first?"});$("slr").onclick=()=>{n_sl=0;B_sl.forEach(b=>{b.disabled=false;b.textContent=b.textContent.replace(/^\d+\. /,"")});$("slo").textContent="Which comes first?"};
+function pl(){const v=$("sd").value,w=val("ag");$("agv").textContent=w;$("pl").textContent=v?"🐥 Get day-old chicks about "+addD(v,-w*7)+"\n🧹 Have the house ready by "+addD(v,-w*7-14):"Choose a date."}$("sd").oninput=$("ag").oninput=pl;pl();
+function ft(){const d=val("dy"),p=$("pn").value;if(!(Number.isInteger(d)&&d>=1&&d<=70)){$("ft").textContent="Type a day from 1 to 70.";return}$("ft").textContent="Day "+d+": "+(p==="2"?(d<=21?"Starter":"Finisher"):(d<=14?"Starter":d<=28?"Grower":"Finisher"))}$("dy").oninput=ft;$("pn").onchange=ft;ft();
+function hb(){const l=val("hl"),w=val("hw"),r=Number($("wt").value);if(!(l>0&&w>0)){$("hb").textContent="Type the length and width.";return}const a=l*w;$("hb").textContent="Area: "+nf(a)+" m²\nBook maximum: "+nf(Math.floor(a*r))+" birds"+(r>10?"\nHot open house: about "+nf(Math.floor(a*10))+" birds":"")}$("hl").oninput=$("hw").oninput=hb;$("wt").onchange=hb;hb();
+function fc(){const f=val("fk"),n=val("bs"),w=val("wk");if(!(f>0&&n>0&&w>0)){$("fc").textContent="Type all three numbers.";return}$("fc").textContent="Live weight: "+nf(n*w)+" kg\nFCR: "+nf(f/(n*w))+" kg feed for 1 kg of bird"}["fk","bs","wk"].forEach(i=>$(i).oninput=fc);fc();
+function pf(){const [n,c,f,o,s,p]=["nc","cp","fc2","ot","so","sp"].map(val);if(!(n>0&&c>=0&&f>=0&&o>=0&&s>=0&&s<=n&&p>=0)){$("pf").textContent="Check the numbers. Birds sold cannot be more than chicks bought.";return}const cost=n*c+f+o,d=s*p-cost;$("pf").textContent="Lost birds: "+(n-s)+"\nCosts: TSh "+nf(cost)+"\nSales: TSh "+nf(s*p)+"\n"+(d>0?"✅ Profit: TSh "+nf(d):d<0?"❌ Loss: TSh "+nf(-d):"Break even.")}["nc","cp","fc2","ot","so","sp"].forEach(i=>$(i).oninput=pf);pf();
+pick("gaq","gab","gao",["Call a vet now", "Fix the litter", "Add ventilation"],[["Several birds die suddenly", 0], ["Litter is wet and caked around drinkers", 1], ["The house smells strongly of ammonia and is stuffy", 2]]);
+pick("gbq","gbb","gbo",["Drumstick", "Thigh", "Breast", "Wing"],[["The lower part of the leg", 0], ["The upper part of the leg", 1], ["The large white meat on the front", 2], ["It has a drumette, a middle joint and a tip", 3]]);
+quiz("q2","s2",[["Broilers are kept for…", ["meat", "eggs"], 0], ["Usual selling age:", ["12 months", "3 to 8 weeks"], 1], ["In the three-feed plan, day 10 is…", ["starter", "finisher"], 0], ["In the two-feed plan, day 25 is…", ["starter", "finisher"], 1], ["Bigger birds need…", ["more space", "less space"], 0], ["A better FCR is…", ["2.8", "1.7"], 1], ["Before slaughter give…", ["water, no feed", "feed, no water"], 0], ["Newcastle vaccine protects against…", ["worms", "a virus disease"], 1], ["Fresh meat should be kept…", ["cold", "in the sun"], 0], ["After medicine…", ["sell at once", "wait the withdrawal period"], 1]]);
+</script>
+</body>
+</html>
