@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 8: Linear Motion</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">🏎️ 📈</div>
+<h1>Linear Motion</h1>
+<p>Physics • Form One • Chapter 8</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The daladala and the goat</h2>
+<div id="story"><p>A daladala was coming down the road. Suddenly a goat stepped out!</p><p>The driver saw it... thought... then braked. The bus kept moving and stopped <b>just</b> in time.</p><p>How far did it travel while he was thinking? How far while braking? <b>Linear motion</b> answers both.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ tell distance from displacement, speed from velocity<br>✅ calculate acceleration<br>✅ read motion graphs<br>✅ use the three equations of motion<br>✅ solve free fall and stopping distance problems</p></section>
+
+<section><h2>1. Distance, displacement, speed, velocity 🚶</h2>
+<div id="dd" class="mail"><p><b>Distance</b> is the length of the path travelled. <b>Displacement</b> is the straight distance from start to finish, with its direction.</p></div><button class="play" data-say="dd">🔊 Listen</button>
+<table><tr><th>Scalar (size only)</th><th>Vector (size and direction)</th></tr><tr><td>distance</td><td>displacement</td></tr><tr><td>speed = distance ÷ time</td><td>velocity = displacement ÷ time</td></tr></table><h3>Walk east, then back</h3><label for="we">Walk east (m): <b id="wev"></b></label><input type="range" id="we" min="0" max="100" step="5" value="80"><label for="ww">Then walk west (m): <b id="wwv"></b></label><input type="range" id="ww" min="0" max="100" step="5" value="30"><label for="wt">Total time (s): <b id="wtv"></b></label><input type="range" id="wt" min="10" max="200" step="10" value="100"><svg viewBox="0 0 260 70" style="width:100%;max-width:320px;display:block;margin:auto;background:#fff" role="img" aria-label="Path walked east and back west"><line x1="30" y1="45" x2="230" y2="45" stroke="#bbb" stroke-width="2"/><line id="e1" x1="130" y1="25" y2="25" stroke="#1565c0" stroke-width="5"/><line id="e2" y1="36" y2="36" stroke="#c62828" stroke-width="5"/><circle cx="130" cy="45" r="5"/><circle id="me" cy="45" r="8" fill="#ef6c00"/><text x="130" y="66" font-size="11" text-anchor="middle">start</text></svg><div id="wko" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Acceleration 🏎️</h2>
+<div id="ac" class="mail"><p><b>Acceleration</b> is the rate of change of velocity: <b>a = (v − u) ÷ t</b>. Its unit is m/s².</p></div><button class="play" data-say="ac">🔊 Listen</button>
+<label for="au">Initial velocity u (m/s)</label><input type="number" id="au" value="5" inputmode="decimal"><label for="av">Final velocity v (m/s)</label><input type="number" id="av" value="20" inputmode="decimal"><label for="at8">Time t (s)</label><input type="number" id="at8" value="3" inputmode="decimal"><div id="aco" class="calc" aria-live="polite"></div><p class="tip">⚡ Choose one direction as positive. Slowing down means acceleration is <b>opposite</b> to the velocity. From 15 m/s east to 5 m/s west, the body first slows, stops, then speeds up westward.</p></section>
+
+<section><h2>3. Motion graphs 📈</h2>
+<table><tr><th>Graph</th><th>Slope gives</th><th>Area gives</th></tr><tr><td>distance–time</td><td>speed</td><td>—</td></tr><tr><td>displacement–time</td><td>velocity</td><td>—</td></tr><tr><td>velocity–time</td><td>acceleration</td><td>displacement</td></tr></table><p class="warn">Distance travelled can only stay the same or increase. A line going <b>down</b> belongs on a <b>displacement</b>–time graph.</p><h3>Build a car journey</h3><label for="ga">Acceleration (m/s²): <b id="gav"></b></label><input type="range" id="ga" min="1" max="6" step="1" value="4"><label for="t1">Time speeding up (s): <b id="t1v"></b></label><input type="range" id="t1" min="1" max="10" step="1" value="5"><label for="t2">Time at steady speed (s): <b id="t2v"></b></label><input type="range" id="t2" min="0" max="30" step="1" value="20"><label for="t3">Time braking to rest (s): <b id="t3v"></b></label><input type="range" id="t3" min="1" max="10" step="1" value="3"><svg viewBox="0 0 300 170" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Velocity time graph of a car journey"><path d="M30 10 V145 H295" fill="none" stroke="#333" stroke-width="2"/><polygon id="vt" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/><text id="vmx" x="34" font-size="11"></text><text x="34" y="12" font-size="11">v (m/s)</text><text x="255" y="162" font-size="11">time (s)</text></svg><div id="go" class="calc" aria-live="polite"></div></section>
+
+<section><h2>4. The three equations of motion 🧮</h2>
+<div id="eq" class="mail"><p>For steady acceleration in a straight line: <b>v = u + at</b>, <b>s = ut + ½at²</b>, and <b>v² = u² + 2as</b>.</p></div><button class="play" data-say="eq">🔊 Listen</button>
+<p class="tip">⚡ No <b>s</b>? use v = u + at. No <b>v</b>? use s = ut + ½at². No <b>t</b>? use v² = u² + 2as.</p><label for="eu">u (m/s)</label><input type="number" id="eu" value="0" inputmode="decimal"><label for="ea">a (m/s², negative if slowing)</label><input type="number" id="ea" value="2" inputmode="decimal"><label for="et">t (s)</label><input type="number" id="et" value="6" inputmode="decimal"><div id="eo" class="calc" aria-live="polite"></div><p><b>Example:</b> from rest at 2 m/s² for 6 s (36 m, reaching 12 m/s), steady for 30 s (360 m), then stops in 5 s (30 m). Total <b>426 m</b>.</p></section>
+
+<section><h2>5. Stopping distance 🛑</h2>
+<div id="sd" class="mail"><p><b>Stopping distance</b> = thinking distance + braking distance = <b>u × t + u² ÷ (2a)</b>. Here t is the reaction time and a is the size of the deceleration.</p></div><button class="play" data-say="sd">🔊 Listen</button>
+<label for="su">Speed (km/h): <b id="suv"></b></label><input type="range" id="su" min="10" max="120" step="5" value="50"><label for="sr">Reaction time (s): <b id="srv"></b></label><input type="range" id="sr" min="0.2" max="2.5" step="0.1" value="0.8"><label for="road">Road</label><select id="road" style="width:100%;padding:10px;font-size:16px"><option value="7">Dry tarmac (a = 7 m/s²)</option><option value="4">Wet road (a = 4)</option><option value="3">Loose gravel or mud (a = 3)</option></select><svg viewBox="0 0 300 50" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Stopping distance bar"><rect id="th" x="5" y="12" height="24" fill="#fbc02d"/><rect id="br" y="12" height="24" fill="#c62828"/></svg><div id="sdo" class="calc" aria-live="polite"></div><p class="warn">📱 A phone call or tiredness makes the reaction time longer. Doubling the speed doubles the thinking distance and makes the braking distance <b>four</b> times longer.</p><h3>Test your reaction 📏</h3><p>A friend drops a ruler between your fingers. Type how far it fell before you caught it.</p><label for="rl">Distance fallen (cm)</label><input type="number" id="rl" value="20" inputmode="decimal"><div id="rlo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>6. Motion under gravity 🏀</h2>
+<div id="g" class="mail"><p>Near the Earth, a freely falling body accelerates downward at <b>g</b>, about <b>10 m/s²</b>, if air resistance is ignored.</p></div><button class="play" data-say="g">🔊 Listen</button>
+<table><tr><th>Falling from rest</th><th>Thrown upward</th></tr><tr><td>v = gt</td><td>v = u − gt</td></tr><tr><td>h = ½gt²</td><td>h = ut − ½gt²</td></tr><tr><td>v² = 2gh</td><td>v² = u² − 2gh</td></tr></table><label for="bu">Throw a ball up at (m/s): <b id="buv"></b></label><input type="range" id="bu" min="5" max="40" step="1" value="20"><svg viewBox="0 0 120 190" style="width:100%;max-width:150px;display:block;margin:auto;background:#fff" role="img" aria-label="Ball thrown upward"><line x1="10" y1="180" x2="110" y2="180" stroke="#5d4037" stroke-width="3"/><line id="mx" x1="30" x2="90" stroke="#999" stroke-dasharray="4 3"/><circle id="ball" cx="60" cy="171" r="9" fill="#c62828"/></svg><button id="thr">▶ Throw</button><div id="bo" class="calc" aria-live="polite"></div><h3>Find g with a pendulum 🕰️</h3><p><b>g = 4π²l ÷ T²</b>. Time 20 swings, then T = time ÷ 20.</p><label for="pl8">Length l (m)</label><input type="number" id="pl8" value="0.9" inputmode="decimal"><label for="p20">Time for 20 swings (s)</label><input type="number" id="p20" value="38" inputmode="decimal"><div id="pgo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. A girl runs twice round a 500 m track. Find her distance and displacement.</summary><div><p>Distance <b>1000 m</b>; displacement <b>0 m</b>.</p></div></details>
+<details><summary>2. A car goes from 5 m/s to 20 m/s in 3 s. Find a.</summary><div><p>(20 − 5) ÷ 3 = <b>5 m/s²</b>.</p></div></details>
+<details><summary>3. A car starts from rest, accelerates at 4 m/s² for 5 s, moves steadily for 20 s, then stops in 3 s. Find the total distance.</summary><div><p>v = 20 m/s. 50 + 400 + 30 = <b>480 m</b>.</p></div></details>
+<details><summary>4. A car at 20 m/s brakes at 10 m/s². Find the braking distance.</summary><div><p>20² ÷ (2 × 10) = <b>20 m</b>.</p></div></details>
+<details><summary>5. The same driver takes 0.7 s to react. Find the stopping distance.</summary><div><p>Thinking 20 × 0.7 = 14 m. Total = 14 + 20 = <b>34 m</b>.</p></div></details>
+<details><summary>6. An object is thrown up at 50 m/s. Find the time to the top, the greatest height and the time in the air.</summary><div><p>t = <b>5 s</b>; h = <b>125 m</b>; <b>10 s</b>. It returns at 50 m/s downward.</p></div></details>
+<details><summary>7. A ball dropped from a building lands after 5 s. Find the height and final speed.</summary><div><p>h = ½ × 10 × 25 = <b>125 m</b>; v = <b>50 m/s</b>.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Measure 50 m. Time yourself walking and running it, then find each average speed.<br>▫️ Do the ruler drop test five times and find your average reaction time.<br>▫️ Make a pendulum with thread and a small stone, and find g.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const n=i=>parseFloat($(i).value);const f=x=>+x.toFixed(2);
+function wk(){const e=n("we"),w=n("ww"),t=n("wt"),d=e-w;$("wev").textContent=e+" m";$("wwv").textContent=w+" m";$("wtv").textContent=t+" s";$("e1").setAttribute("x2",130+e);$("e2").setAttribute("x1",130+e);$("e2").setAttribute("x2",130+d);$("me").setAttribute("cx",130+d);const dir=d>0?" east":d<0?" west":"";$("wko").textContent="Distance = "+(e+w)+" m\nDisplacement = "+Math.abs(d)+" m"+dir+"\nAverage speed = "+f((e+w)/t)+" m/s\nAverage velocity = "+f(Math.abs(d)/t)+" m/s"+dir}$("we").oninput=$("ww").oninput=$("wt").oninput=wk;wk();
+function ac(){const u=n("au"),v=n("av"),t=n("at8");$("aco").textContent=!isNaN(u)&&!isNaN(v)&&t>0?"a = ("+v+" − "+u+") ÷ "+t+" = "+f((v-u)/t)+" m/s²":"Type u, v and a time above zero."}$("au").oninput=$("av").oninput=$("at8").oninput=ac;ac();
+function gr(){const a=n("ga"),t1=n("t1"),t2=n("t2"),t3=n("t3"),v=a*t1,T=t1+t2+t3,X=t=>30+t/T*260,Y=145-v/60*125;$("gav").textContent=a;["t1","t2","t3"].forEach(i=>$(i+"v").textContent=$(i).value+" s");$("vt").setAttribute("points",X(0)+",145 "+X(t1)+","+Y+" "+X(t1+t2)+","+Y+" "+X(T)+",145");$("vmx").textContent=v+" m/s";$("vmx").setAttribute("y",Math.max(24,Y-4));const s1=v*t1/2,s2=v*t2,s3=v*t3/2;$("go").textContent="Top speed = "+a+" × "+t1+" = "+v+" m/s\nDistance = "+s1+" + "+s2+" + "+s3+" = "+(s1+s2+s3)+" m\nBraking deceleration = "+f(v/t3)+" m/s²"}["ga","t1","t2","t3"].forEach(i=>$(i).oninput=gr);gr();
+function eq(){const u=n("eu"),a=n("ea"),t=n("et");if(isNaN(u)||isNaN(a)||!(t>=0)){$("eo").textContent="Fill all three boxes.";return}const v=u+a*t,s=u*t+a*t*t/2;$("eo").textContent="v = "+u+" + ("+a+" × "+t+") = "+f(v)+" m/s\ns = ut + ½at² = "+f(s)+" m\nCheck: v² = "+f(v*v)+", u² + 2as = "+f(u*u+2*a*s)+(u*v<0?"\n⚠️ The body stopped and reversed, so s is displacement.":"")}$("eu").oninput=$("ea").oninput=$("et").oninput=eq;eq();
+function sd(){const k=n("su"),t=n("sr"),a=+$("road").value,u=k/3.6,th=u*t,br=u*u/(2*a),S=290/260;$("suv").textContent=k+" km/h";$("srv").textContent=t+" s";$("th").setAttribute("width",th*S);$("br").setAttribute("x",5+th*S);$("br").setAttribute("width",Math.min(290,br*S));$("sdo").textContent="Speed = "+u.toFixed(1)+" m/s\n🟨 Thinking: "+th.toFixed(1)+" m\n🟥 Braking: "+br.toFixed(1)+" m\nSTOPPING: "+(th+br).toFixed(1)+" m"}$("su").oninput=$("sr").oninput=$("road").onchange=sd;sd();
+function rl(){const c=n("rl");$("rlo").textContent=c>0?"t = √(2 × "+c/100+" ÷ 10) = "+Math.sqrt(2*c/100/10).toFixed(2)+" s":"Type a distance."}$("rl").oninput=rl;rl();
+let raf=null;const H=u=>u*u/20,Y=h=>171-h*2;function bb(){const u=n("bu");cancelAnimationFrame(raf);$("buv").textContent=u+" m/s";$("ball").setAttribute("cy",171);$("mx").setAttribute("y1",Y(H(u))-9);$("mx").setAttribute("y2",Y(H(u))-9);$("bo").textContent="Time to top = u ÷ g = "+f(u/10)+" s\nGreatest height = u² ÷ 2g = "+f(H(u))+" m\nTime in the air = "+f(u/5)+" s"}$("bu").oninput=bb;bb();
+$("thr").onclick=()=>{const u=n("bu"),t0=performance.now();cancelAnimationFrame(raf);(function st(now){const t=Math.min((now-t0)/1000,u/5);$("ball").setAttribute("cy",Y(Math.max(0,u*t-5*t*t)));if(t<u/5)raf=requestAnimationFrame(st)})(t0)};
+function pg(){const l=n("pl8"),t=n("p20")/20;if(!(l>0&&t>0)){$("pgo").textContent="Type both values.";return}const g=4*Math.PI*Math.PI*l/(t*t);$("pgo").textContent="T = "+t.toFixed(3)+" s\ng = "+g.toFixed(2)+" m/s²\nPercentage error from 9.81 = "+(Math.abs(9.81-g)/9.81*100).toFixed(1)+"%"}$("pl8").oninput=$("p20").oninput=pg;pg();
+quiz("q2","s2",[["Which is a vector?",["distance","velocity"],1],["After a round trip the displacement is…",["zero","the path length"],0],["Unit of acceleration:",["m/s","m/s²"],1],["Slope of a velocity–time graph:",["acceleration","distance"],0],["Area under a velocity–time graph:",["speed","displacement"],1],["v equals…",["u + at","u − s"],0],["At the highest point, a thrown ball's velocity is…",["10 m/s","zero"],1],["At the highest point its acceleration is…",["g downward","zero"],0],["Doubling speed makes braking distance…",["2 times","4 times"],1],["A dropped object falls in 2 s a height of…",["20 m","40 m"],0]]);
+</script>
+</body>
+</html>

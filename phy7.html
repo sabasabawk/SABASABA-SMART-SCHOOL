@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Chapter 7: Pressure</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#F3F8F4;color:#12291f;line-height:1.55}
+header{background:#0B5D3B;color:#fff;padding:24px 16px;text-align:center}
+header a{color:#FFC83D}
+main{max-width:640px;margin:auto;padding:12px}
+section{background:#fff;border-radius:16px;padding:4px 16px 14px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h2{color:#0B5D3B;font-size:20px;border-bottom:4px solid #FFC83D;padding-bottom:6px}
+h3{color:#C25A0A;margin-bottom:4px}
+.story{background:#FFF6DC}.tip{background:#E5F4EA;border-left:6px solid #0B5D3B;padding:10px;border-radius:8px}
+.warn{background:#FDECE8;border-left:6px solid #C0392B;padding:10px;border-radius:8px}
+.mail{border:1px solid #cbd8cf;border-radius:12px;padding:10px 12px;background:#FAFCFF;margin:8px 0}
+.mail p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #cbd8cf;padding:8px;text-align:left;vertical-align:top}th{background:#0B5D3B;color:#fff}
+button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px;background:#fff;color:#12291f}
+.ok{background:#CDEFD6}.no{background:#F9D5CF}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9bb5a5;border-radius:10px}
+.play{background:#0B5D3B;color:#fff;text-align:center;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:#0B5D3B;padding:8px 0}
+td button{margin:0;padding:8px;font-size:15px}
+.big{font-size:19px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.grid button{text-align:center;margin:0;padding:14px 4px;font-size:15px}
+.card{text-align:center;font-size:20px;min-height:90px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pick button{text-align:center;margin:0}
+.scene{text-align:center;font-size:30px}
+</style>
+<style>details summary{min-height:32px}.calc{font-family:monospace;font-size:17px;background:#fffdf3;border-left:6px solid #FFC83D;border-radius:8px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.o{text-decoration:overline;text-decoration-thickness:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+input{font-size:20px;text-align:center}label{font-size:14px;font-weight:bold}
+.set{border-radius:18px;padding:8px;margin:6px 0;text-align:center;border:2px solid #0B5D3B}
+svg{width:100%;height:auto}select{width:100%;font-size:20px;padding:10px;border:1px solid #9bb5a5;border-radius:10px;text-align:center}</style><style>.flow{display:grid;grid-template-columns:1fr 1fr;gap:6px}button[aria-pressed=true]{background:#0B5D3B!important;color:#fff!important}input[type=range]{width:100%}.checks label{display:block;padding:10px;margin:6px 0;border:1px solid #cde;border-radius:10px;background:#fff}.checks input{width:auto;margin-right:8px;transform:scale(1.3)}</style></head>
+<body>
+<header>
+<div style="font-size:40px">👠 🚗</div>
+<h1>Pressure</h1>
+<p>Physics • Form One • Chapter 7</p>
+<a href="notes.html">← Back to Notes</a>
+</header>
+<main>
+
+<section class="story"><h2>👋 The shoe that sank</h2>
+<div id="story"><p>At the wedding, Aunt Rehema walked across the wet garden in sharp high heels. Down they sank!</p><p>Her son walked beside her in wide flat sandals, and stayed on top, although he was <b>heavier</b>.</p><p>The secret is not only the force. It is <b>where the force is spread</b>: that is <b>pressure</b>.</p></div><button class="play" data-say="story">🔊 Listen</button>
+</section>
+
+<section><h2>🎯 By the end you will be able to</h2>
+<p>✅ define pressure and calculate it<br>✅ find pressure in liquids<br>✅ state and use Pascal's principle<br>✅ explain atmospheric pressure and barometers<br>✅ explain siphons, pumps and syringes</p></section>
+
+<section><h2>1. What is pressure? 👠</h2>
+<div id="p" class="mail"><p><b>Pressure</b> is the force acting at right angles on each unit of area: <b>P = F ÷ A</b>. The SI unit is the <b>pascal (Pa)</b>, equal to 1 N/m².</p></div><button class="play" data-say="p">🔊 Listen</button>
+<p class="tip">⚡ Small area → BIG pressure (knife, nail, needle). Large area → small pressure (tractor tyre, building foundation, school bag strap).</p><h3>Turn the block</h3><p>The block weighs 3 N and measures 10 × 5 × 4 cm.</p><label for="face">Face on the table</label><select id="face" style="width:100%;padding:10px;font-size:16px"><option value="10,5,4">10 cm × 5 cm</option><option value="10,4,5">10 cm × 4 cm</option><option value="5,4,10">5 cm × 4 cm</option></select><svg viewBox="0 0 220 130" style="width:100%;max-width:280px;display:block;margin:auto;background:#fff" role="img" aria-label="Block resting on a soft surface"><rect id="blk7" fill="#8d6e63" stroke="#4e342e"/><path id="soft7" fill="#a5d6a7"/></svg><div id="po" class="calc" aria-live="polite"></div><h3>Calculator 🧮</h3><label for="pf">Force (N)</label><input type="number" id="pf" value="20" inputmode="decimal"><label for="pa">Area (m²)</label><input type="number" id="pa" value="1e-06" inputmode="decimal"><div id="pco" class="calc" aria-live="polite"></div></section>
+
+<section><h2>2. Pressure in liquids 💧</h2>
+<div id="l" class="mail"><p>Pressure in a liquid is <b>P = h × ρ × g</b>. It increases with depth and density, acts in all directions, and is the same at the same depth. It does not depend on the shape of the container.</p></div><button class="play" data-say="l">🔊 Listen</button>
+<label for="hd">Depth below the surface (m): <b id="hdv"></b></label><input type="range" id="hd" min="0" max="30" step="1" value="10"><label for="lq7">Liquid</label><select id="lq7" style="width:100%;padding:10px;font-size:16px"><option value="1000">Fresh water (1000)</option><option value="1030">Sea water (1030)</option><option value="700">Petrol (700)</option><option value="13600">Mercury (13600)</option></select><div id="lo" class="calc" aria-live="polite"></div><h3>The leaking can</h3><p>Three holes in a can full of water. Change where the can stands.</p><label for="stand">The can is…</label><select id="stand" style="width:100%;padding:10px;font-size:16px"><option value="0">on the ground</option><option value="150">on a high stand</option></select><svg viewBox="0 0 320 270" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Water jets from three holes in a can"><rect x="10" y="10" width="60" height="100" fill="#90caf9" stroke="#455a64" stroke-width="3"/><rect id="std" x="25" width="30" fill="#8d6e63" y="110"/><line id="gr" x1="0" x2="320" stroke="#5d4037" stroke-width="3"/><g id="jets" fill="none" stroke="#1565c0" stroke-width="3"></g></svg><div id="jo" class="calc" aria-live="polite"></div><p>🏞️ Dam walls are thick at the bottom because pressure is greatest there.<br>🫙 Water stands at the same level in all joined tubes, whatever their shapes.<br>🛟 A submerged object has more pressure under it than above it. That difference is <b>upthrust</b>.</p></section>
+
+<section><h2>3. Pascal's principle and the hydraulic press 🚗</h2>
+<div id="pc" class="mail"><p><b>Pascal's principle:</b> pressure applied to an enclosed fluid is passed on equally to every part of the fluid and the walls of its container.</p></div><button class="play" data-say="pc">🔊 Listen</button>
+<p class="tip">⚡ <b>F₁ ÷ A₁ = F₂ ÷ A₂</b>. A small force on a small piston gives a big force on a big piston. The price: the small piston moves further.</p><h3>Lift the car</h3><label for="f1">Your push on the small piston (N): <b id="f1v"></b></label><input type="range" id="f1" min="50" max="1000" step="50" value="500"><label for="ar2">Big piston is this many times larger: <b id="ar2v"></b></label><input type="range" id="ar2" min="1" max="20" step="1" value="10"><svg viewBox="0 0 300 150" style="width:100%;max-width:340px;display:block;margin:auto;background:#fff" role="img" aria-label="Hydraulic press lifting a car"><path d="M30 40 V130 H270 V80 H170 V110 H70 V40Z" fill="#fff59d"/><path d="M30 30 V130 H270 V60 M70 30 V110 H170 V60" fill="none" stroke="#455a64" stroke-width="3"/><rect id="ps1" x="32" width="36" height="8" fill="#c62828" y="40"/><g id="ps2"><rect x="172" y="80" width="96" height="8" fill="#c62828"/><text id="car" x="220" y="76" text-anchor="middle" font-size="34">🚗</text></g></svg><div id="hyo" class="calc" aria-live="polite"></div><p><b>Used in:</b> car brakes, jacks, diggers, cranes and presses that pack cotton bales.</p></section>
+
+<section><h2>4. Atmospheric pressure 🌍</h2>
+<div id="at" class="mail"><p>The <b>atmosphere</b> is the layer of air around the Earth. Its weight causes <b>atmospheric pressure</b>, about 101 300 Pa at sea level.</p></div><button class="play" data-say="at">🔊 Listen</button>
+<p class="tip">⚡ 1 atm = 760 mmHg = 101 325 Pa</p><h3>Climb up</h3><label for="alt">Place</label><select id="alt" style="width:100%;padding:10px;font-size:16px"><option value="106.7">Dead Sea, 430 m below sea level</option><option value="101.3">Sea level, Dar es Salaam coast</option><option value="50">Top of Kilimanjaro, 5895 m</option><option value="33.7">Top of Everest, 8849 m</option></select><div id="alo" class="calc" aria-live="polite"></div><h3>Proof that air pushes</h3><p>🥛 Fill a glass with water, cover with card, hold the card and turn it over, then let go. The card stays: air pushes up.<br>🥫 Teacher only: steam drives air from a can; it is sealed, cooled, and the air outside crushes it.<br>⚪ Magdeburg hemispheres cannot easily be pulled apart once the air is pumped out.</p><h3>Barometers</h3><table><tr><th>Type</th><th>How it works</th></tr><tr><td>Simple mercury</td><td>air holds up a column about 76 cm high</td></tr><tr><td>Fortin</td><td>improved mercury barometer with adjustable level and vernier scale</td></tr><tr><td>Aneroid</td><td>no liquid: a sealed metal box squashes and moves a pointer</td></tr></table><label for="mm">Mercury column (mm)</label><input type="number" id="mm" value="760" inputmode="decimal"><div id="mmo" class="calc" aria-live="polite"></div><p class="warn">☠️ Mercury is poisonous. Do not handle it; learn the mercury barometer from diagrams.</p></section>
+
+<section><h2>5. The manometer 🧪</h2>
+<p>A U-tube holding a liquid. One arm joins a gas supply, the other is open.<br><b>Gas pressure = atmospheric pressure + hρg</b></p><label for="mh">Level difference h (cm of water): <b id="mhv"></b></label><input type="range" id="mh" min="0" max="50" step="1" value="20"><svg viewBox="0 0 160 160" style="width:100%;max-width:200px;display:block;margin:auto;background:#fff" role="img" aria-label="Manometer U tube"><path d="M50 20 V132 Q80 160 110 132 V20" fill="none" stroke="#455a64" stroke-width="22"/><path d="M50 20 V132 Q80 160 110 132 V20" fill="none" stroke="#fff" stroke-width="18"/><rect id="m1" x="42" width="16" fill="#42a5f5"/><rect id="m2" x="102" width="16" fill="#42a5f5"/><path d="M50 132 Q80 160 110 132" fill="none" stroke="#42a5f5" stroke-width="16"/><text x="50" y="12" text-anchor="middle" font-size="11">gas ⬇</text><text x="110" y="12" text-anchor="middle" font-size="11">open</text></svg><div id="mo" class="calc" aria-live="polite"></div></section>
+
+<section><h2>6. Devices that use air pressure 🔧</h2>
+<div class="flow"><button data-dv="0">🥤 Straw</button><button data-dv="1">💉 Syringe</button><button data-dv="2">🌀 Siphon</button><button data-dv="3">🚰 Lift pump</button><button data-dv="4">⛲ Force pump</button><button data-dv="5">🚲 Bicycle pump</button><button data-dv="6">🧹 Vacuum cleaner</button></div><div id="dv" class="calc" aria-live="polite">Tap a button.</div><h3>High or low pressure needed?</h3><div class="mail"><p id="g1q" class="big"></p></div><div class="pick" id="g1b"></div><p id="g1o" class="big"></p></section>
+
+<section><h2>✍🏾 Exam practice</h2>
+<p class="tip">🥇 <b>Full marks formula:</b> Define → Explain → Give an example.</p><p>Answer on paper first. Then tap.</p><details><summary>1. Define pressure and give its SI unit.</summary><div><p>Force acting normally per unit area; pascal (N/m²).</p></div></details>
+<details><summary>2. A 3 N block rests on a face 5 cm × 4 cm. Find the pressure.</summary><div><p>A = 0.002 m². P = 3 ÷ 0.002 = <b>1500 Pa</b>.</p></div></details>
+<details><summary>3. Find the water pressure 20 m below the surface, and the total pressure if air pressure is 103 000 Pa.</summary><div><p>P = 20 × 1000 × 10 = <b>200 000 Pa</b>. Total = <b>303 000 Pa</b>.</p></div></details>
+<details><summary>4. Pistons have areas 0.0003 m² and 0.02 m². The small one is pushed with 120 N. Find the force on the large one.</summary><div><p>F₂ = 120 × 0.02 ÷ 0.0003 = <b>8000 N</b>.</p></div></details>
+<details><summary>5. A barometer reads 0.50 m of mercury. What height of water gives the same pressure (RD of mercury 13.6)?</summary><div><p>0.50 × 13.6 = <b>6.8 m</b>.</p></div></details>
+<details><summary>6. A manometer with mercury (14 000 kg/m³) shows h = 72 mm. Air pressure is 100 kPa. Find the gas pressure.</summary><div><p>0.072 × 14 000 × 10 = 10 080 Pa. Gas = <b>about 110 kPa</b>.</p></div></details>
+<details><summary>7. Why are tractor tyres wide?</summary><div><p>A large area gives low pressure, so the tractor does not sink into soft soil.</p></div></details>
+</section>
+
+<section><h2>❓ Check yourself</h2>
+<div id="q2"></div><p id="s2" class="big"></p></section>
+
+<section><h2>📝 Your task</h2>
+<p>▫️ Press one finger on the blunt end of a pencil and one on the sharp end, gently. Explain what you feel.<br>▫️ Make three holes in a plastic bottle and fill it with water. Compare the jets.<br>▫️ Siphon water from a high bucket to a low one with clean tubing. Do not suck on a tube used for fuel or chemicals.</p></section>
+
+<p style="text-align:center"><a href="notes.html">← Back to Notes</a></p>
+</main>
+<script>
+function say(t,r){
+ if(!window.speechSynthesis){alert("Sound is not available on this device. Ask someone to read it aloud.");return}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=r||0.85;speechSynthesis.speak(u)}
+document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+ const k=b.dataset.say,el=document.getElementById(k);
+ say(el?el.textContent:k,Number(b.dataset.rate)||0)});
+
+function quiz(box,out,Q){
+ let score=0,done=0;
+ Q.forEach(([q,a,c],i)=>{
+  const d=document.createElement("div");d.innerHTML="<p><b>"+(i+1)+". "+q+"</b></p>";
+  const bs=a.map((t,j)=>{const b=document.createElement("button");b.textContent=t;d.appendChild(b);
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[c].className="ok";bs[c].textContent+=" ✅";
+    if(j===c)score++;else{b.className="no";b.textContent+=" ❌"}
+    done++;if(done===Q.length)document.getElementById(out).textContent="Your score: "+score+"/"+Q.length};return b});
+  document.getElementById(box).appendChild(d)})}
+
+
+
+
+
+
+
+
+const $=i=>document.getElementById(i);
+function pick(q,box,out,A,P){let k=0,sc=0;const next=()=>{$(q).textContent=k<P.length?P[k][0]:"Finished!"};
+ A.forEach((n,a)=>{const b=document.createElement("button");b.textContent=n;$(box).appendChild(b);
+  b.onclick=()=>{if(k>=P.length){k=0;sc=0;$(out).textContent="";next();return}const r=P[k][1];if(a===r)sc++;$(out).textContent=(a===r?"✅ Correct: ":"❌ No, it is ")+A[r];k++;next();if(k===P.length)$(out).textContent+=". Score: "+sc+"/"+P.length+". Tap to play again."}});next()}
+const T_dv=["DRINKING STRAW\nSucking lowers the pressure inside. The air on the drink pushes it up.", "SYRINGE\nPull the plunger: pressure inside falls and liquid is pushed in.\nPush: pressure inside rises and liquid goes out.", "SIPHON\nA filled tube carries liquid over a rim to a LOWER level. It must be filled first, and the outlet must be below the liquid surface.", "LIFT PUMP\nRaising the piston lowers pressure below it, so air pressure pushes water up through a valve.\nLimit: the pump must be less than about 10 m above the water.", "FORCE PUMP\nWater enters on the up stroke and is forced out on the down stroke. It can push water HIGH above the pump. The suction side still has the 10 m limit.", "BICYCLE PUMP\nPushing the piston compresses air until it opens the tyre valve.", "VACUUM CLEANER\nA fan lowers pressure inside; outside air rushes in carrying dust."];document.querySelectorAll("[data-dv]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-dv]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("dv").textContent=T_dv[+b.dataset.dv]});
+const n=i=>parseFloat($(i).value);const r=x=>(+x.toFixed(2)).toLocaleString("en-US");
+function fc(){const [l,w,h]=$("face").value.split(",").map(Number),A=l*w/10000,P=3/A,s=P/150,bw=l*12,bh=h*8;$("blk7").setAttribute("x",110-bw/2);$("blk7").setAttribute("width",bw);$("blk7").setAttribute("y",100-bh+s);$("blk7").setAttribute("height",bh);$("soft7").setAttribute("d","M0 100 H"+(110-bw/2)+" v"+s+" h"+bw+" v"+(-s)+" H220 V130 H0Z");$("po").textContent="Area = "+A+" m²\nPressure = 3 ÷ "+A+" = "+r(P)+" Pa"}$("face").onchange=fc;fc();
+function pc(){const f=n("pf"),a=n("pa");$("pco").textContent=f>=0&&a>0?"P = "+f+" ÷ "+a+" = "+r(f/a)+" Pa":"Type a force, and an area above zero."}$("pf").oninput=$("pa").oninput=pc;pc();
+function lp(){const h=n("hd"),d=+$("lq7").value;$("hdv").textContent=h+" m";$("lo").textContent="P = "+h+" × "+d+" × 10 = "+r(h*d*10)+" Pa\nWith air on top (101 300): "+r(h*d*10+101300)+" Pa"}$("hd").oninput=$("lq7").onchange=lp;lp();
+function jt(){const st=+$("stand").value,ground=110+st;$("gr").setAttribute("y1",ground);$("gr").setAttribute("y2",ground);$("std").setAttribute("height",st);let s="",res=[];[["Top",35],["Middle",60],["Bottom",95]].forEach(([nm,y])=>{const d=y-10,f=ground-y,R=2*Math.sqrt(d*f);let p="M70 "+y;for(let i=1;i<=20;i++){const x=R*i/20;p+=" L"+(70+x).toFixed(1)+" "+(y+f*(i/20)*(i/20)).toFixed(1)}s+='<path d="'+p+'"/>';res.push([nm,R])});$("jets").innerHTML=s;const far=res.reduce((a,c)=>c[1]>a[1]+1?c:a)[0];$("jo").textContent="Fastest jet: BOTTOM (deepest, most pressure).\nLands furthest: "+far.toUpperCase()+" hole."+(st?"":"\nOn the ground the bottom jet has little room to fall.")}$("stand").onchange=jt;jt();
+function hy(){const f=n("f1"),k=n("ar2"),F=f*k;$("f1v").textContent=f+" N";$("ar2v").textContent=k;$("ps1").setAttribute("y",40+40*f/1000);const up=F>=5000;$("ps2").setAttribute("transform","translate(0,"+(up?-25:0)+")");$("hyo").textContent="F₂ = "+f+" × "+k+" = "+r(F)+" N\n"+(up?"✅ The 5000 N car is LIFTED.":"❌ Not enough to lift a 5000 N car.")}$("f1").oninput=$("ar2").oninput=hy;hy();
+function al(){const p=+$("alt").value;$("alo").textContent="Air pressure ≈ "+p+" kPa\n"+(p<60?"Less air above: breathing is harder.":"Normal or high pressure.")}$("alt").onchange=al;$("alt").value="101.3";al();
+function mm(){const h=n("mm");$("mmo").textContent=h>0?"P = "+(h/1000)+" × 13600 × 9.8 = "+r(Math.round(h/1000*13600*9.8))+" Pa":"Type a height."}$("mm").oninput=mm;mm();
+function mn(){const h=n("mh");$("mhv").textContent=h+" cm";const a=80-h,c=80+h;$("m1").setAttribute("y",c);$("m1").setAttribute("height",133-c);$("m2").setAttribute("y",a);$("m2").setAttribute("height",133-a);$("mo").textContent="Extra pressure = "+(h/100)+" × 1000 × 10 = "+h*100+" Pa\nGas pressure = "+r(101300+h*100)+" Pa"}$("mh").oninput=mn;mn();
+pick("g1q","g1b","g1o",["High","Low"],[["A knife cutting meat",0],["Foundations of a tall building",1],["An injection needle",0],["Wide straps on a school bag",1],["Football boot studs gripping soil",0],["Sleepers under a railway",1]]);
+quiz("q2","s2",[["Pressure equals…",["F ÷ A","F × A"],0],["1 Pa equals…",["1 N/m","1 N/m²"],1],["Liquid pressure increases with…",["depth","shape of container"],0],["P in a liquid is…",["m/V","hρg"],1],["Pascal's principle is used in…",["car brakes","a compass"],0],["Up a mountain, air pressure…",["increases","decreases"],1],["An aneroid barometer contains…",["no liquid","water"],0],["A siphon outlet must be…",["higher than the liquid surface","lower than the liquid surface"],1],["760 mmHg is about…",["101 kPa","10 kPa"],0],["To reduce pressure, make the area…",["smaller","larger"],1]]);
+</script>
+</body>
+</html>
